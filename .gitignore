@@ -2,6 +2,7 @@
 /*
 !/series/
 !/.gitignore
+!/README.md
 
 # --- Within series/, ignore planning notes but keep code, data, workbooks ---
 series/**/README.md
