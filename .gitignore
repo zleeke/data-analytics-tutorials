@@ -1,0 +1,33 @@
+# --- Track only the series/ folder; ignore everything else at the root ---
+/*
+!/series/
+!/.gitignore
+
+# --- Within series/, ignore planning notes but keep code, data, workbooks ---
+series/**/README.md
+series/**/script.md
+
+# --- Secrets (in case any ever land inside series/) ---
+credentials.json
+token.pickle
+
+# --- OS / Office / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+~$*
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# --- Temp files ---
+*.tmp
+*.bak
