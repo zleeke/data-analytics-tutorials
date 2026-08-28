@@ -31,3 +31,19 @@ ENV/
 # --- Temp files ---
 *.tmp
 *.bak
+
+# --- Videos and Thumbnails ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.flv
+*.wmv
+*.webm
+*.gif
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.ico

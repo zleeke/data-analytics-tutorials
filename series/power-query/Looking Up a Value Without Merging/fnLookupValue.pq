@@ -24,9 +24,9 @@ let
             Documentation.FieldDescription = "Value to return when no match is found. Defaults to null if omitted.",
             Documentation.SampleValues = {"Defaults to null if omitted"}
         ])
-    ) as table meta [
+    ) as any meta [
         Documentation.Name = "fnLookupValue",
-        Documentation.Description = "Performs a VLOOKUP/XLOOKUP-style lookup against another table without merging queries. Converts Lookup Table into an in-memory record (via Record.FromTable), keyed on Key Column, then uses Record.FieldOrDefault to safely return the matching Value Column value - or Default Value if there's no match."
+        Documentation.Description = "Performs a VLOOKUP/XLOOKUP-style lookup against another table without merging queries. Converts Lookup Table into an in-memory record (via Record.FromTable), keyed on Lookup Column, then uses Record.FieldOrDefault to safely return the matching Return Column value - or Default Value if there's no match."
     ],
 
     fnLookupValueImpl = (valueToFind as any, lookupTable as table, lookupColumn as text, returnColumn as text, optional defaultValue as any) as any =>
