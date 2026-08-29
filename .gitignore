@@ -51,3 +51,6 @@ ENV/
 *.bmp
 *.tiff
 *.ico
+
+# --- Local DuckDB databases ---
+*.duckdb
