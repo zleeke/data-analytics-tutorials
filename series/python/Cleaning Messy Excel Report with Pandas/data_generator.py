@@ -1,89 +1,3 @@
-"""
-Generates synthetic schedule adherence data for the "Cleaning Messy Excel Data
-with Pandas" video, matching the shape of example_data.xlsx.
-
-Data covers 5 employees, each working a 5x8 (Monday-Friday, 8-hour shift) week.
-
-Every employee has two 15-minute breaks and a 45-minute lunch each day, always
-in this order: a break in the first half of the day, then lunch, then a
-second break in the afternoon.
-
-Each row pairs a scheduled activity block (Phones, Tasks, Lunch, Break) with an
-actual call-state event (Available, Talking, Hold, Wrap-Up, Task Work,
-Soft Logout, Unplanned Activity, or blank if not logged in) that overlapped it.
-Scheduled blocks are always contiguous for a given employee/day (one activity's
-scheduled_end_time is the next activity's scheduled_start_time). Actual activity blocks are also contiguous, unless the employee fully logs out of their queue manager system during the day and then logs back in before the end of the day.
-
-Actual call states follow a realistic state machine instead of random picks:
-- Phones: Available -> Talking -> (Hold <-> Talking) -> Wrap-Up -> Available (Employees can sometimes put themselves in Soft Logout or Unplanned Activity when scheduled for phones (always happens during Available or Wrap-Up call state) but this is rare)
-- Tasks: Task Work (Employees can sometimes put themselves in Unplanned Activity or Soft Logout when scheduled for tasks, but this is rare)
-- Break/Lunch: the employee sits in the matching "Break"/"Lunch" state. Sometimes there might be a brief deviation into Unplanned Activity or Soft Logout, but this is rare.
-No state repeats back-to-back.
-
-These are the real-world scenarios that need to be deliberately injected:
-1) Not logged in at the start of the day: the employee logs in late, leaving a blank gap (no
-   actual_activity, blank start/end) at the start of the day.
-
-Example:
-
-   | employee_id | employee_name   | scheduled_activity | scheduled_start_time | scheduled_end_time  | actual_activity | actual_start_time   | actual_end_time     |
-   |-------------|------------------|---------------------|-----------------------|----------------------|-----------------|----------------------|----------------------|
-   | EMP_006     | Connie Lawrence  | Phones              | 2026-07-01 08:00:00   | 2026-07-01 10:00:00  |                 |                      |                      |
-   | EMP_006     | Connie Lawrence  | Phones              | 2026-07-01 08:00:00   | 2026-07-01 10:00:00  | Soft Logout     | 2026-07-01 08:07:00  | 2026-07-01 08:09:19  |
-
-2) Not logged in at the end of the day: the employee logs out early, leaving a blank gap (no actual_activity, blank start/end) at the end of the day.
-
-Example:
-
-   | employee_id | employee_name   | scheduled_activity | scheduled_start_time | scheduled_end_time  | actual_activity | actual_start_time   | actual_end_time     |
-   |-------------|------------------|---------------------|-----------------------|----------------------|-----------------|----------------------|----------------------|
-   | EMP_011     | Marcus Diaz      | Tasks               | 2026-07-01 15:30:00   | 2026-07-01 16:00:00  | Task Work       | 2026-07-01 15:31:12  | 2026-07-01 15:44:47  |
-   | EMP_011     | Marcus Diaz      | Tasks               | 2026-07-01 15:30:00   | 2026-07-01 16:00:00  |                 |                      |                      |
-
-3) Mid-day logout: the employee logs out and then logs back in before the end of the day, leaving a blank gap (no actual_activity, blank start/end) in the middle of the day.
-
-Example:
-
-   | employee_id | employee_name   | scheduled_activity | scheduled_start_time | scheduled_end_time  | actual_activity | actual_start_time   | actual_end_time     |
-   |-------------|------------------|---------------------|-----------------------|----------------------|-----------------|----------------------|----------------------|
-   | EMP_014     | Priya Nair       | Tasks               | 2026-07-01 12:45:00   | 2026-07-01 15:15:00  | Task Work       | 2026-07-01 12:46:03  | 2026-07-01 13:31:55  |
-   | EMP_014     | Priya Nair       | Tasks               | 2026-07-01 12:45:00   | 2026-07-01 15:15:00  |                 |                      |                      |
-   | EMP_014     | Priya Nair       | Tasks               | 2026-07-01 12:45:00   | 2026-07-01 15:15:00  | Soft Logout     | 2026-07-01 13:47:10  | 2026-07-01 13:51:34  |
-
-4) Early/late login: the employee's actual login is never exactly
-   at their scheduled shift start - always some minutes early or late.
-
-Example:
-
-   | employee_id | employee_name   | scheduled_activity | scheduled_start_time | scheduled_end_time  | actual_activity | actual_start_time   | actual_end_time     |
-   |-------------|------------------|---------------------|-----------------------|----------------------|-----------------|----------------------|----------------------|
-   | EMP_002     | Jordan Blake     | Phones              | 2026-07-01 08:00:00   | 2026-07-01 10:00:00  | Soft Logout     | 2026-07-01 07:51:42  | 2026-07-01 07:54:09  |
-
-5) Late carryover: an employee stays in a call state past the end of its
-   scheduled block, so that block's own actual_end_time is later than its
-   scheduled_end_time. That call state stays with the block it was scheduled
-   under - it is not duplicated under the next scheduled block. The next
-   block's own actual event simply can't start until the employee actually
-   switches into it, which may be after that next block's scheduled_start_time.
-
-Example:
-
-   | employee_id | employee_name   | scheduled_activity | scheduled_start_time | scheduled_end_time  | actual_activity | actual_start_time   | actual_end_time     |
-   |-------------|------------------|---------------------|-----------------------|----------------------|-----------------|----------------------|----------------------|
-   | EMP_009     | Renee Castillo   | Phones              | 2026-07-01 10:15:00   | 2026-07-01 12:00:00  | Wrap-Up         | 2026-07-01 11:58:00  | 2026-07-01 12:12:00  |
-   | EMP_009     | Renee Castillo   | Lunch               | 2026-07-01 12:00:00   | 2026-07-01 12:45:00  | Lunch           | 2026-07-01 12:12:00  | 2026-07-01 12:44:50  |
-
-On top of these scenarios, once the actual timeline drifts away from the
-schedule - via the day's login offset, an overflow, or a gap - later blocks
-continue from wherever the actual timeline currently sits rather than
-snapping back to the schedule. actual_start_time/actual_end_time are always
-contiguous with the surrounding rows (one event's end is the next event's
-start) except across the blank-gap scenarios above, and only equal their
-scheduled counterparts by coincidence.
-
-Writes messy_schedule_adherence.xlsx in this same folder.
-"""
-
 import itertools
 import random
 from datetime import datetime, time, timedelta
@@ -120,7 +34,12 @@ BLOCK_TEMPLATE = [
 
 # The state an employee lands in when they start a block with no carryover,
 # and the state Break/Lunch/Tasks fall back into after a rare deviation ends.
-FRESH_STATE = {"Phones": "Available", "Tasks": "Task Work", "Break": "Break", "Lunch": "Lunch"}
+FRESH_STATE = {
+    "Phones": "Available"
+    , "Tasks": "Task Work"
+    , "Break": "Break"
+    , "Lunch": "Lunch"
+    }
 
 # Soft Logout/Unplanned Activity are rare deviations from any activity's
 # primary flow, not part of the expected normal cycle.
