@@ -80,6 +80,7 @@ Power Query evaluates a sequence of named steps. In pandas, you usually transfor
 
 ```python
 # Power Query concept: PriorStepName -> NextStepName
+# Most pandas methods return a new DataFrame, so assign the next step back to df.
 df = df.drop_duplicates()
 df = df.rename(columns={"Old Name": "new_name"})
 ```
@@ -105,6 +106,8 @@ df.head()
 In a Python script, a bare `df.head()` calculates the result but does not display it. Ask Python to show the result explicitly:
 
 ```python
+# In a script, print() is needed because Python does not automatically display
+# the result of an expression the way a Power Query preview does.
 df = pd.read_excel("data/report.xlsx", sheet_name="Data")
 print(df.head())
 ```
@@ -134,6 +137,8 @@ A Power Query custom function accepts inputs, performs steps, and returns a resu
 Here is a small Python function that cleans one text value:
 
 ```python
+# The indented lines belong to the function; Python uses indentation instead of
+# a separate end keyword or a brace-delimited block.
 def clean_text(value):
     cleaned_value = str(value).strip().title()
     return cleaned_value
@@ -142,6 +147,7 @@ def clean_text(value):
 The function is defined here, but its code does not run until you call it:
 
 ```python
+# Defining a function stores the recipe. This call is what runs the recipe.
 cleaned_name = clean_text("  alice smith  ")
 print(cleaned_name)
 # Alice Smith
@@ -158,12 +164,18 @@ Power Query's equivalent idea would be similar to:
 For a pandas column, use the function on each value with `.apply()`:
 
 ```python
+# apply() passes each cell value to clean_text and returns a new Series.
+# It is the closest match here to invoking a Power Query function per value.
 df["customer_name"] = df["customer_name"].apply(clean_text)
 ```
 
 However, pandas string methods are usually preferred for common text cleaning because they work on the whole Series at once:
 
 ```python
+# A backslash is not needed for this multi-line expression because the
+# parentheses keep the expression open across lines.
+# .str exposes pandas' vectorized string methods for an entire Series. The
+# chained calls are successive transformations of the same column.
 df["customer_name"] = (
     df["customer_name"]
       .astype("string")
@@ -221,6 +233,8 @@ The typical workflow is:
 Power Query lists files in a folder. Python's standard library can do the same:
 
 ```python
+# Path objects represent filesystem paths. glob() returns an iterator, so list()
+# materializes it when we want to inspect or reuse all matching paths.
 folder = Path("data")
 files = list(folder.glob("*.csv"))
 
@@ -237,6 +251,8 @@ files = list(Path("data").rglob("*.csv"))
 Read every CSV and combine the results, similar to combining files in Power Query:
 
 ```python
+# The list comprehension runs once per file and creates one DataFrame per file.
+# assign() adds the file name without changing the source DataFrame in place.
 files = Path("data").glob("*.csv")
 
 frames = [
@@ -324,11 +340,14 @@ When files contain different amounts of report titles or blank rows, do not hard
 
 ```python
 # Start with one file. Read every row as data so pandas does not guess the header position.
+# header=None preserves the junk rows so we can locate the real header ourselves.
 file_path = Path("data/report.xlsx")
 raw_df = pd.read_excel(file_path, header=None)
 
 # Check every cell for a known header label and identify its row number.
 matching_rows = raw_df.apply(
+    # apply() runs this function once per column; any(axis=1) then combines the
+    # per-cell results into one True/False value for each row.
     lambda column: column.astype("string").str.strip().eq("Start")
 ).any(axis=1)
 
@@ -338,6 +357,7 @@ if not matching_rows.any():
 header_row = matching_rows.idxmax()
 
 # Reload the same file, skipping its junk rows and using the discovered row as the header.
+# After skiprows, the first remaining row is row 0 from pandas' new perspective.
 df = pd.read_excel(
     file_path,
     skiprows=header_row,
@@ -385,12 +405,85 @@ df = pd.read_excel(
 If the data is already loaded without headers:
 
 ```python
+# iloc[1:] selects every row by position except the first. reset_index() then
+# gives the remaining rows a fresh 0, 1, 2... index.
 df = pd.read_excel("data/report.xlsx", header=None)
 df.columns = df.iloc[0]
 df = df.iloc[1:].reset_index(drop=True)
 ```
 
 ### `Table.TransformColumnTypes()` -> `astype()` and `pd.to_datetime()`
+
+#### Python and pandas data types
+
+There are two related ideas to keep separate:
+
+- **Python types** describe individual values, such as one string or one integer.
+- **pandas dtypes** describe how an entire Series (DataFrame column) is stored and processed.
+
+Power Query assigns a data type to each column. Pandas also works column by column, but it uses NumPy and pandas dtypes underneath. The common equivalents are:
+
+| Python value type | pandas column dtype | Power Query equivalent | Typical use |
+|---|---|---|---|
+| `str` | `string` | `type text` | Names, codes, descriptions |
+| `int` | `Int64` | `Int64.Type` | Whole numbers that may be missing |
+| `float` | `float64` | `type number` | Decimal values |
+| `bool` | `boolean` | `type logical` | True/False flags, including missing values |
+| `datetime.date` | `object` or `date`-like values | `type date` | Dates without a time |
+| `datetime.datetime` | `datetime64[ns]` | `type datetime` | Dates with times |
+| `datetime.time` | `object` | `type time` | Times without a date |
+| `timedelta` | `timedelta64[ns]` | `type duration` | Elapsed time |
+| `bytes` | `object` | No direct common equivalent | Binary data |
+| `None` or `pd.NA` | Nullable pandas dtype | `null` value | Missing data |
+| Mixed Python values | `object` | Usually a mixed or untyped column | Values needing inspection and cleaning |
+
+`object` is a fallback dtype, not a promise that the column contains text. It means pandas is storing general Python objects, which may be strings, numbers, dates, or mixed values. For a text column, convert it to pandas' nullable `string` dtype. For numeric and date columns, convert them to the specific dtype the data requires.
+
+Python also has `list`, `tuple`, `dict`, and `set` types. These can be useful for individual Python values, but they are not typical tabular column types and do not have direct Power Query column-type equivalents. A column containing them will generally have dtype `object`; normalize or expand those values before exporting tabular data.
+
+Check the type of one Python value with `type()`:
+
+```python
+value = 42
+print(type(value))
+# <class 'int'>
+```
+
+Check a pandas Series (a DataFrame column) with `.dtype`:
+
+```python
+print(df["amount"].dtype)
+```
+
+Check every column with `.dtypes`:
+
+```python
+print(df.dtypes)
+```
+
+For a more readable overview, `info()` shows each column, its non-missing count, and its dtype:
+
+```python
+df.info()
+```
+
+Use pandas' type-checking functions when a validation should work across compatible dtype variations:
+
+```python
+assert pd.api.types.is_string_dtype(df["customer_name"])
+assert pd.api.types.is_numeric_dtype(df["amount"])
+assert pd.api.types.is_integer_dtype(df["quantity"])
+assert pd.api.types.is_bool_dtype(df["is_active"])
+assert pd.api.types.is_datetime64_any_dtype(df["order_date"])
+```
+
+These checks inspect the Series' dtype rather than checking whether one particular cell happens to contain a value of the expected Python type. To inspect individual values in a mixed column, use `map(type)`:
+
+```python
+print(df["mixed_column"].map(type).value_counts())
+```
+
+The result shows how many values have each Python type, which can help explain why pandas assigned the column an `object` dtype.
 
 Convert one column:
 
@@ -405,6 +498,8 @@ df["quantity"] = df["quantity"].astype("Int64")
 Convert several columns:
 
 ```python
+# astype() returns a converted DataFrame; the dictionary maps column names to
+# pandas dtypes, similar to setting several column types in one PQ step.
 df = df.astype({
     "customer_id": "string",
     "quantity": "Int64",
@@ -417,6 +512,8 @@ Use `DataFrame.rename()` with a dictionary mapping the existing column names to 
 Parse dates and times:
 
 ```python
+# errors="coerce" converts values that cannot be parsed to NaT instead of
+# stopping the whole transformation with an exception.
 df["order_date"] = pd.to_datetime(
     df["order_date"],
     errors="coerce"
@@ -457,9 +554,56 @@ Create a column from existing columns:
 df["total"] = df["quantity"] * df["unit_price"]
 ```
 
+Pandas usually infers the data type of a new column from the expression used to create it. When the output needs a predictable type, convert the new column explicitly after creating it:
+
+```python
+# The calculation may produce a floating-point column. astype() makes the
+# intended output type explicit, similar to setting a type in Power Query.
+df["total"] = (
+    df["quantity"] * df["unit_price"]
+).astype("float64")
+
+# Use pandas' nullable Int64 type when the new integer column may contain
+# missing values. Regular int64 cannot represent missing values.
+df["year"] = df["order_date"].dt.year.astype("Int64")
+
+# Convert a new text column to pandas' nullable string type.
+df["customer_name_clean"] = df["customer_name"].str.strip().astype("string")
+```
+
+You can also apply the conversion inside `assign()` when creating several columns:
+
+```python
+df = df.assign(
+    total=lambda table: (
+        table["quantity"] * table["unit_price"]
+    ).astype("float64"),
+    year=lambda table: table["order_date"].dt.year.astype("Int64")
+)
+```
+
+Check the entire DataFrame's data types with `dtypes`, or inspect one column with `dtype`:
+
+```python
+print(df.dtypes)
+print(df["total"].dtype)
+```
+
+For a programmatic check, compare the column's dtype with a pandas type-checking function:
+
+```python
+assert pd.api.types.is_float_dtype(df["total"])
+assert pd.api.types.is_integer_dtype(df["year"])
+assert pd.api.types.is_string_dtype(df["customer_name_clean"])
+```
+
+This confirms the type that pandas actually applied rather than relying on the type you intended to apply.
+
 Use `assign()` when building a readable chain or several derived columns:
 
 ```python
+# A lambda receives the current DataFrame as table. This lets each new column
+# refer to columns already present in that assign() call.
 df = df.assign(
     total=lambda table: table["quantity"] * table["unit_price"],
     year=lambda table: table["order_date"].dt.year
@@ -471,6 +615,8 @@ For row-by-row logic, use `np.select()` or vectorized conditions when possible. 
 ```python
 import numpy as np
 
+# np.select() evaluates conditions in order. The first true condition wins;
+# default supplies the value when none of the conditions is true.
 df["size_band"] = np.select(
     [df["amount"] < 100, df["amount"] < 500],
     ["small", "medium"],
@@ -503,6 +649,37 @@ df["description"].str.split(" - ", n=1).str[1]
 df["description"].str.partition(" - ")[2]
 ```
 
+### Reorder names separated by a comma
+
+To change names from `lastname, firstname` to `firstname lastname`, split each value at the first comma and combine the two pieces in the opposite order:
+
+```python
+name_parts = df["name"].astype("string").str.split(",", n=1)
+
+# [0] is the text before the comma (last name); [1] is the text after it
+# (first name). Strip each piece before joining them with a space.
+df["name"] = (
+    name_parts.str[1].str.strip()
+    + " "
+    + name_parts.str[0].str.strip()
+)
+```
+
+For example, `"Smith, Alice"` becomes `"Alice Smith"`. `n=1` ensures that only the first comma is used as the separator, and the `string` dtype preserves missing values. The same transformation can be written as one expression:
+
+```python
+df["name"] = (
+    df["name"]
+      .astype("string")
+      .str.split(",", n=1)
+      .str[::-1]
+      .str.join(" ")
+      .str.strip()
+)
+```
+
+Here, `.str[::-1]` reverses the two-item lists, and `.str.join(" ")` joins the reversed pieces with a space. The step-by-step version is often easier to debug because each part can be inspected separately.
+
 ### Text extraction -> `.str.split()`, `.str.partition()`, and `.str.extract()`
 
 Pandas provides vectorized string operations that are similar to Power Query's delimiter functions. Use `.str` methods when transforming an entire DataFrame column.
@@ -512,6 +689,8 @@ Pandas provides vectorized string operations that are similar to Power Query's d
 Return the text before the first occurrence of a delimiter:
 
 ```python
+# split() returns a Series of lists. The second .str accessor applies indexing
+# to each list, so [0] means the first piece from every row.
 df["category"] = (
         df["description"]
             .astype("string")
@@ -527,6 +706,8 @@ For example, `"Hardware - Keyboard"` becomes `"Hardware"`. The `n=1` argument li
 Return the text after the first occurrence of a delimiter:
 
 ```python
+# split() returns a Series of lists. The second .str accessor applies indexing
+# to each list, so [1] means the second piece from every row.
 df["item"] = (
         df["description"]
             .astype("string")
@@ -552,6 +733,8 @@ df["item"] = (
 Use `.str.extract()` with a regular expression to return text between two delimiters:
 
 ```python
+# The regex matches the delimiters outside the capture group; extract() returns
+# only the captured text between them.
 df["order_id"] = (
         df["description"]
             .astype("string")
@@ -649,9 +832,7 @@ df["status"] = df["status"].replace({
 })
 ```
 
-```python
 Replace values across the whole DataFrame:
-```
 
 ```python
 df = df.replace("Unknown", pd.NA)
@@ -682,12 +863,46 @@ df["phone"] = (
 Filter with a Boolean condition:
 
 ```python
+# A Boolean mask is one True/False value per row. loc uses that mask to keep
+# matching rows, while copy() creates an independent DataFrame for later edits.
 df = df.loc[df["status"] == "Active"].copy()
 ```
+
+#### Why use `.copy()` after filtering?
+
+The filter creates a DataFrame containing only the matching rows. Adding `.copy()` tells pandas that this filtered result is now an independent table that you plan to transform. This is similar to treating a filtered Power Query result as the input to a new named step.
+
+Without `.copy()`, pandas may return a view that is still connected to the original DataFrame, or a separate copy. That ambiguity can produce a `SettingWithCopyWarning` when you later add or change a column, because pandas cannot be certain which table you intended to modify:
+
+```python
+# The filtered result may be a view rather than an independent DataFrame.
+active_rows = df.loc[df["status"] == "Active"]
+active_rows["reviewed"] = True
+```
+
+Use `.copy()` when the filtered result will become a new working table:
+
+```python
+# active_rows is independent, so later transformations apply only to it.
+active_rows = df.loc[df["status"] == "Active"].copy()
+active_rows["reviewed"] = True
+```
+
+If you only need to inspect the filtered rows and will not modify them, `.copy()` is usually unnecessary:
+
+```python
+active_rows = df.loc[df["status"] == "Active"]
+print(active_rows.head())
+```
+
+The practical rule is: use `.copy()` when a filtered or selected DataFrame becomes a new table that you will add to or transform. It makes your intent explicit and prevents confusing chained-assignment warnings.
 
 Filter text:
 
 ```python
+# Use & and | for element-by-element Boolean logic across a Series. Each
+# comparison needs parentheses because Python's operator precedence differs
+# from the way a Power Query filter expression is written.
 df = df.loc[
     df["description"]
       .astype("string")
@@ -707,6 +922,8 @@ df = df.loc[
 Filter a range or membership list:
 
 ```python
+# between() includes both endpoints by default, while isin() tests membership
+# in a list of allowed values.
 df = df.loc[df["amount"].between(100, 500)].copy()
 df = df.loc[df["region"].isin(["NE", "SE"])].copy()
 ```
@@ -913,8 +1130,12 @@ df = df.reset_index(drop=True)
 Power Query's nested join and pandas' merge both match rows using key columns:
 
 ```python
+# many_to_one documents and checks the expected grain: many left rows may match
+# one right row. indicator adds a merge-status column for unmatched-key checks.
 customers = pd.read_csv("data/customers.csv")
 
+# left_on and right_on are used when the key columns have different names in
+# the two DataFrames.
 result = orders.merge(
     customers,
     on="customer_id",
@@ -968,6 +1189,8 @@ result = left.merge(
 Power Query expands selected fields from a nested table. In pandas, select the right-hand columns before or after the merge:
 
 ```python
+# A merge produces ordinary columns, not a nested table. Select the right-hand
+# fields before merging when you want the pandas equivalent of ExpandTableColumn.
 customer_fields = customers[["customer_id", "segment", "region"]]
 
 result = orders.merge(
@@ -989,6 +1212,8 @@ result = result[
 For a one-to-one lookup from a unique key, `map()` can be simpler than `merge()`:
 
 ```python
+# set_index makes customer_id the lookup key; map then returns the matching
+# segment for each order key and leaves unmatched keys as missing values.
 segment_by_customer = customers.set_index("customer_id")["segment"]
 orders["segment"] = orders["customer_id"].map(segment_by_customer)
 ```
@@ -1002,6 +1227,8 @@ Use `merge()` when you need multiple columns or want join validation. Use `map()
 Before writing a result, check assumptions:
 
 ```python
+# assert raises an error immediately when a required data-quality assumption is
+# false, instead of allowing a bad result to be saved silently.
 assert not df.empty
 assert df["customer_id"].notna().all()
 assert pd.api.types.is_datetime64_any_dtype(df["order_date"])
@@ -1019,6 +1246,8 @@ print(df.describe(include="all"))
 ### Save to CSV
 
 ```python
+# index=False keeps pandas' row index out of the file. The index is useful while
+# working in pandas, but it is not normally a business-data column.
 df.to_csv("output/clean_orders.csv", index=False)
 ```
 
@@ -1033,6 +1262,8 @@ df.to_excel("output/clean_orders.xlsx", index=False, sheet_name="Clean Data")
 ### Save several DataFrames to one workbook
 
 ```python
+# ExcelWriter keeps the workbook open while each DataFrame writes to its own
+# worksheet. The with block closes and saves the workbook when it ends.
 with pd.ExcelWriter("output/report.xlsx") as writer:
     df.to_excel(writer, index=False, sheet_name="Clean Data")
     rejected_rows.to_excel(writer, index=False, sheet_name="Rejected Rows")
