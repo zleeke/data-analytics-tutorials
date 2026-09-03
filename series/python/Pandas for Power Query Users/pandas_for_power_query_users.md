@@ -7,6 +7,43 @@ import pandas as pd
 from pathlib import Path
 ```
 
+## Table of Contents
+
+- [Power Query to pandas Quick Map](#power-query-to-pandas-quick-map)
+- [The Mental Model](#the-mental-model)
+- [Python Function Basics](#python-function-basics)
+- [1. Get Data From a Folder or File](#1-get-data-from-a-folder-or-file)
+    - [`Folder.Files()` -> `pathlib.Path.glob()` or `rglob()`](#folderfiles---pathlibpathglob-or-rglob)
+    - [`Csv.Document()` -> `pd.read_csv()`](#csvdocument---pdread_csv)
+    - [`Excel.Workbook()` -> `pd.read_excel()` and `pd.ExcelFile()`](#excelworkbook---pdread_excel-and-pdexcelfile)
+- [2. Set Headers and Data Types](#2-set-headers-and-data-types)
+    - [`Table.Skip()` -> `skiprows`](#tableskip---skiprows)
+    - [Dynamically skip different numbers of junk rows](#dynamically-skip-different-numbers-of-junk-rows)
+    - [`Table.PromoteHeaders()` -> `header=0` or assign columns manually](#tablepromoteheaders---header0-or-assign-columns-manually)
+    - [`Table.TransformColumnTypes()` -> `astype()` and `pd.to_datetime()`](#tabletransformcolumntypes---astype-and-pddatetime)
+- [3. Add and Transform Columns](#3-add-and-transform-columns)
+    - [`Table.AddColumn()` -> assignment or `assign()`](#tableaddcolumn---assignment-or-assign)
+    - [`Table.TransformColumns()` -> Series methods, `map()`, `replace()`, and `apply()`](#tabletransformcolumns---series-methods-map-replace-and-apply)
+    - [Text extraction](#text-extraction---strsplit-strpartition-and-strextract)
+    - [Fill down and fill up](#fill-down-and-fill-up)
+    - [`Table.ReplaceValue()` -> `replace()`, `mask()`, and string methods](#tablereplacevalue---replace-mask-and-string-methods)
+- [4. Filter and Select Columns and Rows](#4-filter-and-select-columns-and-rows)
+    - [`Table.SelectRows()` -> Boolean filtering or `query()`](#tableselectrows---boolean-filtering-or-query)
+    - [Filter rows by the type of a column value](#filter-rows-by-the-type-of-a-column-value)
+    - [`Table.RenameColumns()` -> `.rename(columns={...})`](#tablerenamecolumns---renamecolumns)
+    - [`Table.SelectColumns()` -> column-list selection](#tableselectcolumns---column-list-selection)
+    - [`Table.ReorderColumns()` -> column-list selection](#tablereordercolumns---column-list-selection)
+    - [Additional row-cleaning functions](#additional-row-cleaning-functions)
+- [5. Join With Other Tables](#5-join-with-other-tables)
+    - [`Table.NestedJoin()` -> `merge()`](#tablenestedjoin---merge)
+    - [`Table.ExpandTableColumn()` -> select columns after `merge()`](#tableexpandtablecolumn---select-columns-after-merge)
+- [6. Validate and Save the Output](#6-validate-and-save-the-output)
+    - [Save to CSV](#save-to-csv)
+    - [Save to Excel](#save-to-excel)
+    - [Save several DataFrames to one workbook](#save-several-dataframes-to-one-workbook)
+- [7. A Complete Cleaning Pattern](#7-a-complete-cleaning-pattern)
+- [Practice Advice](#practice-advice)
+
 ## Power Query to pandas Quick Map
 
 | Power Query M | pandas equivalent |
@@ -57,6 +94,29 @@ df.shape                  # (number_of_rows, number_of_columns)
 df.columns.tolist()
 df.info()
 df.dtypes
+```
+
+Unlike Power Query, Python does not automatically show the result of every step. In a notebook, the last expression in a cell is usually rendered for you, so this displays the first five rows:
+
+```python
+df.head()
+```
+
+In a Python script, a bare `df.head()` calculates the result but does not display it. Ask Python to show the result explicitly:
+
+```python
+df = pd.read_excel("data/report.xlsx", sheet_name="Data")
+print(df.head())
+```
+
+When working in a notebook, `display(df.head())` can produce a more readable table. The important habit is to inspect the result after each meaningful step while developing, much like selecting an applied step in Power Query:
+
+```python
+df = df.drop_duplicates()
+print(df.head())
+
+df = df.rename(columns={"Old Name": "new_name"})
+print(df.head())
 ```
 
 ## Python Function Basics

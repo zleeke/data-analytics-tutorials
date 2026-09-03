@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerName,Email,City,State,Country,Category,Product,Quantity,UnitPrice,TotalPrice,Region,PaymentMethod
+1001,2025-07-14,Teresa Burch,raymondpugh@example.net,East Mary,Iowa,Singapore,Home & Kitchen,Toaster,7,185.91,1301.37,North,Bank Transfer
+1002,2024-08-30,Heather Burke,annaschmidt@example.org,Amberhaven,Hawaii,Holy See (Vatican City State),Home & Kitchen,Water Bottle,6,113.25,679.5,North,Debit Card
+1003,2024-12-12,Madison Trevino,meganpotter@example.org,Garrisonview,Arkansas,Yemen,Books,Sketchbook,6,17.9,107.4,South,PayPal
+1004,2025-06-07,Joseph Fisher,imcdonald@example.net,Aaronview,Virginia,Moldova,Electronics,USB-C Cable,7,127.16,890.12,South,Bank Transfer
+1005,2025-12-19,Nicholas Wheeler,brownrobert@example.org,Carsonbury,Montana,Solomon Islands,Books,Puzzle Book,3,121.05,363.15,East,PayPal
+1006,2024-12-12,Kevin Wright,chad42@example.com,Lake Jodiberg,Indiana,Kenya,Electronics,USB-C Cable,7,21.92,153.44,South,PayPal
+1007,2024-11-30,Garrett Walsh,alexandria97@example.org,Evansville,Ohio,Samoa,Sporting Goods,Water Bottle,4,107.38,429.52,South,Credit Card
+1008,2025-11-06,Spencer Webster,nancy06@example.com,Lake Stevenshire,Hawaii,Turkey,Home & Kitchen,Coffee Mug,4,183.09,732.36,West,Bank Transfer
+1009,2026-01-18,Katherine Carter,davisjessica@example.net,Johnfort,Vermont,Jersey,Electronics,Laptop Stand,9,35.04,315.36,East,Gift Card
+1010,2025-06-22,Sharon Ramirez,rebecca85@example.com,Tonyaland,Alabama,Bolivia,Books,Sketchbook,6,32.93,197.58,North,Bank Transfer
+1011,2026-01-21,Mr. Daniel Hamilton,dalton78@example.net,Obrienfurt,Arizona,Netherlands,Office Supplies,Notebook,1,94.57,94.57,Central,Credit Card
+1012,2024-11-04,Maria Garcia,wilsonkathryn@example.com,Ochoaton,Minnesota,Oman,Electronics,USB-C Cable,1,138.97,138.97,Central,Credit Card
+1013,2026-03-17,Laura Mills,oli@example.net,Caldwelltown,Indiana,Montenegro,Home & Kitchen,Toaster,1,25.1,25.1,East,Credit Card
+1014,2024-12-28,Erin Carter,upham@example.com,Michaelstad,Minnesota,Egypt,Books,Sketchbook,4,67.56,270.24,South,PayPal
+1015,2025-03-08,Erika Lyons,kayla23@example.net,Joystad,Wyoming,Suriname,Home & Kitchen,Water Bottle,6,155.68,934.08,North,PayPal
+1016,2024-12-21,Mr. Guy Medina PhD,leslietorres@example.net,Lake Richardfort,South Dakota,Colombia,Office Supplies,Notebook,5,27.31,136.55,Central,Bank Transfer
+1017,2026-02-22,Scott Washington,linda52@example.org,Allenborough,Pennsylvania,Georgia,Books,Notebook Journal,4,110.78,443.12,Central,PayPal
+1018,2026-06-13,Kristina Sherman,raymonddominguez@example.org,North Jenniferfurt,Kentucky,Cameroon,Home & Kitchen,Cutting Board,5,116.94,584.7,South,Credit Card
+1019,2026-01-23,Jennifer Morse,kirkjill@example.com,West Yvonnemouth,Arizona,Ecuador,Home & Kitchen,Water Bottle,6,110.4,662.4,North,Debit Card
+1020,2025-09-22,Denise Simpson,johnperez@example.net,East Alexander,Kansas,Angola,Electronics,Laptop Stand,1,25.65,25.65,North,Credit Card
+1021,2026-05-06,Mr. Justin Murillo,robertabbott@example.net,Burtonfurt,West Virginia,Eritrea,Sporting Goods,Running Shorts,3,142.4,427.2,Central,Gift Card
+1022,2026-01-16,Dr. Deborah Wood,lukekelly@example.net,West Michelle,Vermont,Egypt,Books,Sketchbook,5,69.79,348.95,South,Bank Transfer
+1023,2026-03-22,Anne Lowery,gnichols@example.net,Lake Michael,Vermont,Oman,Electronics,Laptop Stand,10,30.69,306.9,West,Credit Card
+1024,2026-08-01,Courtney Adams,stevenssamuel@example.net,Brownburgh,Alaska,Monaco,Sporting Goods,Water Bottle,8,96.75,774.0,South,Debit Card
+1025,2025-07-11,Stephanie Woods,brycegomez@example.net,Ashleytown,Virginia,Netherlands Antilles,Books,Sketchbook,6,81.44,488.64,East,PayPal
+1026,2025-08-11,Terri Andersen,dorothycollins@example.net,Markshire,North Carolina,Yemen,Sporting Goods,Running Shorts,1,17.74,17.74,North,PayPal
+1027,2025-06-11,Veronica Matthews,arellanobrian@example.com,Port Tiffanyland,North Dakota,Isle of Man,Sporting Goods,Running Shorts,3,60.03,180.09,East,Bank Transfer
+1028,2026-02-02,Danielle Guzman,maryjohnson@example.com,West Christopherfurt,Oregon,Reunion,Books,Planner,9,25.06,225.54,North,PayPal
+1029,2026-07-12,Jason Horton,melaniewhite@example.com,Gregorychester,Kentucky,Luxembourg,Books,Notebook Journal,5,108.88,544.4,West,Bank Transfer
+1030,2024-10-23,Curtis Bell,morgankaren@example.net,Andrewton,Oklahoma,Bahamas,Sporting Goods,Resistance Bands,10,52.51,525.1,South,Gift Card
+1031,2025-12-30,Aaron Galloway,smithpaul@example.org,Micheleburgh,Illinois,North Macedonia,Sporting Goods,Yoga Mat,6,45.6,273.6,Central,Gift Card
+1032,2025-11-14,Daniel Reed,carolberry@example.com,New Eduardo,New Hampshire,Antarctica (the territory South of 60 deg S),Sporting Goods,Jump Rope,6,111.17,667.02,South,Debit Card
+1033,2025-11-15,Stacy Leon,aguirrelarry@example.com,West Feliciashire,North Dakota,Chad,Electronics,Webcam,8,27.28,218.24,Central,Gift Card
+1034,2026-06-07,Mr. Zachary Mora DVM,hbowers@example.net,West Johnberg,Kansas,Svalbard & Jan Mayen Islands,Home & Kitchen,Water Bottle,2,165.28,330.56,South,PayPal
+1035,2025-08-11,Amanda Brown,qcochran@example.net,Port Aprilmouth,North Dakota,Mongolia,Sporting Goods,Yoga Mat,10,26.2,262.0,Central,Gift Card
+1036,2025-10-12,Jennifer Payne,justintaylor@example.org,Sherylchester,Montana,Jordan,Home & Kitchen,Toaster,1,22.64,22.64,South,Bank Transfer
+1037,2025-05-20,John Morris MD,ytorres@example.com,New Marieborough,Colorado,Gambia,Electronics,Bluetooth Speaker,3,93.32,279.96,East,Gift Card
+1038,2026-06-01,Laura Thompson,jocelyn80@example.org,Paulstad,Ohio,Austria,Books,Cookbook,8,43.14,345.12,East,PayPal
+1039,2026-04-12,Jessica Romero,williammaldonado@example.org,North Stephen,Idaho,Uganda,Books,Sketchbook,7,144.96,1014.72,East,Credit Card
+1040,2025-01-26,Miguel Simpson,williamspatrick@example.net,West Adambury,Texas,Suriname,Books,Notebook Journal,10,197.34,1973.4,West,Debit Card
+1041,2026-06-18,Christopher Price,nathanmonroe@example.org,East Carol,South Carolina,Paraguay,Home & Kitchen,Coffee Mug,6,180.7,1084.2,North,Credit Card
+1042,2025-02-22,Melanie Mckinney,jamie46@example.net,South Madisonfurt,Louisiana,Tajikistan,Books,Sketchbook,2,172.93,345.86,North,Debit Card
+1043,2026-06-07,Katherine Greene,xwilliams@example.com,Lake Hannah,California,Northern Mariana Islands,Sporting Goods,Jump Rope,7,126.91,888.37,West,Gift Card
+1044,2024-11-09,Rick Jones,gary46@example.com,Justinshire,Kentucky,Botswana,Sporting Goods,Running Shorts,9,46.18,415.62,South,Gift Card
+1045,2026-02-25,Stephen Harris,peterstyler@example.org,South Timothyville,Iowa,Argentina,Office Supplies,Notebook,9,79.99,719.91,East,Gift Card
+1046,2026-04-18,Phillip Drake,ryanwood@example.net,South Carla,Arizona,Panama,Office Supplies,Desk Organizer,3,31.17,93.51,North,Credit Card
+1047,2026-07-01,Chelsea Clark,bradley02@example.com,Sandrastad,New Jersey,Cook Islands,Office Supplies,Sticky Notes,7,195.11,1365.77,South,Credit Card
+1048,2026-06-08,James Arroyo,perezcourtney@example.com,Johnsonmouth,California,Tajikistan,Office Supplies,Sticky Notes,8,179.24,1433.92,Central,Gift Card
+1049,2025-02-13,Kristin Thomas,brian16@example.net,New Jennifermouth,Mississippi,Argentina,Books,Planner,8,104.33,834.64,Central,Gift Card
+1050,2024-11-30,David James,cervanteskayla@example.org,Port Courtney,Oregon,Mayotte,Sporting Goods,Water Bottle,4,41.22,164.88,Central,Credit Card
+1051,2024-10-11,Susan Pineda,ncampbell@example.com,Kentbury,Utah,Liechtenstein,Books,Puzzle Book,4,143.86,575.44,East,Gift Card
+1052,2025-11-08,William Gibson,shawnsuarez@example.org,West Dana,Idaho,Iceland,Books,Cookbook,6,11.52,69.12,North,Bank Transfer
+1053,2026-08-18,Isabel Smith,douglas76@example.net,South David,South Dakota,Guinea,Sporting Goods,Water Bottle,2,118.14,236.28,North,Debit Card
+1054,2025-01-17,Stephen Murray,ywallace@example.com,Matthewfurt,Florida,Saint Kitts and Nevis,Books,Sketchbook,8,105.8,846.4,Central,Bank Transfer
+1055,2025-09-09,Micheal Carroll,rachel86@example.com,Jasonberg,New Mexico,Botswana,Electronics,Bluetooth Speaker,8,127.97,1023.76,North,Bank Transfer
+1056,2025-09-18,Tanner Sosa,nwilliams@example.com,Lake Patrick,North Dakota,Jersey,Books,Sketchbook,10,15.28,152.8,East,Bank Transfer
+1057,2024-12-27,Michael Cruz,joshuareese@example.net,Lake Richard,Illinois,Canada,Electronics,Laptop Stand,8,104.96,839.68,West,Bank Transfer
+1058,2025-06-14,Sean Anderson,wstewart@example.net,Lake Coltonland,Colorado,Angola,Home & Kitchen,Toaster,6,192.3,1153.8,East,PayPal
+1059,2024-08-24,Amy Phelps,sarah53@example.net,East Kyle,California,Guyana,Office Supplies,Stapler,10,151.13,1511.3,Central,PayPal
+1060,2025-11-16,Tanner Griffin,jane44@example.org,East Frank,Delaware,Martinique,Electronics,Laptop Stand,10,37.96,379.6,North,PayPal
+1061,2026-06-14,Justin Fuller,hannah31@example.net,South Colton,Arizona,Burkina Faso,Books,Notebook Journal,5,99.52,497.6,South,Bank Transfer
+1062,2026-05-23,John Wang,sarah99@example.org,Shannonfort,Texas,Montenegro,Electronics,USB-C Cable,5,30.84,154.2,East,PayPal
+1063,2025-04-26,Bradley Wood,dennisevans@example.com,North Victoria,Texas,Congo,Home & Kitchen,Coffee Mug,2,122.74,245.48,Central,Debit Card
+1064,2026-07-21,Michael Rush,gomeztonya@example.com,New Patriciachester,Hawaii,Haiti,Sporting Goods,Water Bottle,3,55.93,167.79,South,Gift Card
+1065,2026-05-02,Douglas Meyer,burnsrebecca@example.org,Lake Kristopher,New Hampshire,Jersey,Office Supplies,Ballpoint Pens,1,71.85,71.85,North,Debit Card
+1066,2025-04-21,Zachary Douglas,cookanthony@example.net,Lake Ashleyport,Missouri,Cook Islands,Books,Planner,8,151.78,1214.24,West,Gift Card
+1067,2026-06-10,Andrew Powers,zrogers@example.net,Russellmouth,Florida,Western Sahara,Office Supplies,Sticky Notes,3,46.11,138.33,East,Credit Card
+1068,2025-04-28,Corey Campbell,gentrysamantha@example.org,Michelleville,Alaska,Sudan,Home & Kitchen,Coffee Mug,1,37.67,37.67,West,Gift Card
+1069,2024-11-19,Dana Thompson,moorelaurie@example.org,North Jennifermouth,South Carolina,Barbados,Home & Kitchen,Toaster,9,50.55,454.95,West,Gift Card
+1070,2024-12-10,Shelby Murray,kristi19@example.org,Lake Dominicland,Idaho,Bermuda,Home & Kitchen,Cutting Board,9,174.69,1572.21,North,PayPal
+1071,2026-01-25,Jeffrey Jennings,brendanmiller@example.com,South Lisa,Virginia,Lithuania,Sporting Goods,Running Shorts,6,192.53,1155.18,North,Credit Card
+1072,2025-11-03,Dwayne Lowe,ramoswilliam@example.org,East Jose,Ohio,Morocco,Books,Sketchbook,7,124.03,868.21,East,PayPal
+1073,2026-07-30,Michele Jones,melindaavila@example.org,South Cynthia,Pennsylvania,French Polynesia,Home & Kitchen,Blender,2,54.78,109.56,Central,Gift Card
+1074,2025-10-31,Donna Simmons,jill80@example.net,Juanburgh,California,Bahamas,Sporting Goods,Resistance Bands,10,155.24,1552.4,Central,PayPal
+1075,2024-10-02,Nicholas Harvey,wmiller@example.net,Smithland,Massachusetts,Namibia,Office Supplies,Desk Organizer,9,7.05,63.45,North,Credit Card
+1076,2026-03-04,Melissa Jacobs,carrolljessica@example.com,Howardfort,Mississippi,Luxembourg,Electronics,Laptop Stand,2,107.42,214.84,West,PayPal
+1077,2025-03-25,Joshua Mcgee II,bradgomez@example.com,Nguyenfurt,New Jersey,Trinidad and Tobago,Office Supplies,Desk Organizer,5,42.64,213.2,North,Bank Transfer
+1078,2026-06-06,Charles Christensen,iherring@example.com,Fritzberg,Montana,Haiti,Electronics,Wireless Mouse,10,133.03,1330.3,South,Bank Transfer
+1079,2024-08-28,Mary Thompson,jaysmith@example.com,West Matthew,Alaska,Luxembourg,Electronics,Wireless Mouse,2,172.0,344.0,South,Gift Card
+1080,2025-05-31,Tyler Dunn,jameslawson@example.com,Grahamburgh,New York,Papua New Guinea,Books,Planner,2,140.64,281.28,East,PayPal
+1081,2024-09-30,Andrea Morris,jfranklin@example.org,Larachester,New York,American Samoa,Sporting Goods,Yoga Mat,8,184.92,1479.36,East,Gift Card
+1082,2026-07-18,Gina Collins,mcarr@example.org,Matthewstad,Vermont,Tonga,Home & Kitchen,Blender,3,157.23,471.69,East,Credit Card
+1083,2024-11-19,Kara Smith,robert35@example.net,Port Rachel,South Dakota,United States Virgin Islands,Sporting Goods,Running Shorts,6,199.2,1195.2,East,PayPal
+1084,2026-06-08,Douglas Peterson,holly25@example.net,Lake Brittany,Kansas,Suriname,Office Supplies,Sticky Notes,2,100.88,201.76,South,Bank Transfer
+1085,2026-04-09,John Smith MD,cruzeddie@example.com,New Travisview,California,Korea,Sporting Goods,Resistance Bands,8,26.13,209.04,Central,Gift Card
+1086,2025-05-29,Randy Joseph,melanie07@example.org,Lake Aaron,Minnesota,Sweden,Office Supplies,Ballpoint Pens,2,182.95,365.9,East,Credit Card
+1087,2025-11-14,Rachel Frye,mgalloway@example.net,Port Lisa,Illinois,Uzbekistan,Electronics,Wireless Mouse,2,116.4,232.8,East,Gift Card
+1088,2025-10-28,Nicholas Moss,alexandragordon@example.org,Hendersontown,Maryland,Eritrea,Electronics,Laptop Stand,3,132.3,396.9,North,Credit Card
+1089,2025-01-14,Allen Schneider,dmiller@example.org,Garrettside,Hawaii,Nepal,Sporting Goods,Water Bottle,3,141.5,424.5,West,Bank Transfer
+1090,2025-07-08,Timothy Bryant,jasminechavez@example.org,West Stephanie,Delaware,Austria,Electronics,Webcam,8,98.23,785.84,West,Credit Card
+1091,2026-05-14,Jackie Stewart,opierce@example.com,Randallmouth,South Carolina,Taiwan,Books,Planner,1,79.95,79.95,West,Credit Card
+1092,2026-02-24,Erica Avila,warebrian@example.net,South Caleb,California,Burundi,Books,Cookbook,6,70.01,420.06,East,Gift Card
+1093,2024-12-06,Teresa Young,teresa51@example.com,Karenfort,Montana,Mayotte,Electronics,Wireless Mouse,6,109.24,655.44,East,Credit Card
+1094,2024-10-02,Richard Neal,olsenshane@example.org,Jeremyton,Tennessee,Pitcairn Islands,Sporting Goods,Water Bottle,4,39.43,157.72,North,Gift Card
+1095,2025-09-29,Ryan Perez,williamskatherine@example.org,New Luis,Missouri,Saudi Arabia,Office Supplies,Desk Organizer,7,179.8,1258.6,East,Gift Card
+1096,2025-11-24,Jordan Roberts,caldwellheidi@example.net,North Jameston,Indiana,Denmark,Electronics,Laptop Stand,4,32.28,129.12,South,Credit Card
+1097,2025-10-17,Michael Perkins,william26@example.org,New Adrian,South Dakota,Samoa,Books,Planner,8,80.8,646.4,Central,PayPal
+1098,2025-11-16,James Price,karenscott@example.org,Rachaelfurt,Delaware,Pakistan,Sporting Goods,Jump Rope,8,193.47,1547.76,North,Credit Card
+1099,2025-03-14,Larry Curtis,hharris@example.org,Ballardborough,Illinois,Senegal,Home & Kitchen,Coffee Mug,6,158.61,951.66,North,Gift Card
+1100,2025-10-08,Sandra Craig,michael03@example.net,Jaytown,Maryland,American Samoa,Electronics,Bluetooth Speaker,9,94.37,849.33,Central,Debit Card
+1101,2025-01-23,Geoffrey Porter,dcortez@example.com,South Timothy,Rhode Island,France,Books,Planner,2,12.18,24.36,South,Gift Card
+1102,2026-03-22,Teresa Jones,wilkersonmelissa@example.net,Port Alexview,Alabama,Gabon,Electronics,Laptop Stand,10,13.92,139.2,South,Credit Card
+1103,2025-07-09,Tonya Davis,jason36@example.net,Charleschester,Tennessee,Angola,Office Supplies,Stapler,5,165.03,825.15,North,Gift Card
+1104,2025-03-23,Bryan Thomas,zconrad@example.org,Lake Julietown,New Mexico,China,Books,Planner,10,17.46,174.6,North,Credit Card
+1105,2024-08-28,David Kane,joseph97@example.org,East Cameron,Utah,Honduras,Sporting Goods,Jump Rope,10,48.0,480.0,South,Gift Card
+1106,2024-09-08,Ronald Gutierrez DVM,douglassusan@example.com,Jenniferborough,Louisiana,Anguilla,Home & Kitchen,Toaster,6,28.55,171.3,Central,Bank Transfer
+1107,2025-12-21,Chelsea Norris,forbesbradley@example.net,Hansenfort,Iowa,Saint Barthelemy,Office Supplies,Desk Organizer,4,154.01,616.04,Central,Debit Card
+1108,2026-04-30,Jackson George,ihoover@example.org,Donnastad,Washington,Micronesia,Home & Kitchen,Coffee Mug,2,58.4,116.8,West,Debit Card
+1109,2025-09-17,Mark Russell,wwatson@example.com,Port Emily,New York,Peru,Home & Kitchen,Water Bottle,3,90.53,271.59,Central,Credit Card
+1110,2025-09-18,Jeffrey Guzman,marvinhoward@example.com,Molinaburgh,Arizona,Guam,Office Supplies,Stapler,10,78.34,783.4,South,Credit Card
+1111,2025-08-23,Lori George,melissaberry@example.org,Millerchester,Delaware,Macao,Sporting Goods,Yoga Mat,1,6.4,6.4,North,Bank Transfer
+1112,2025-09-19,Laura Scott,jodisutton@example.com,Wilsonstad,Oklahoma,Vietnam,Home & Kitchen,Toaster,8,140.0,1120.0,South,Debit Card
+1113,2025-06-02,Jenna Ray,gwatts@example.org,Mooreborough,Virginia,Afghanistan,Home & Kitchen,Water Bottle,8,85.34,682.72,South,Bank Transfer
+1114,2026-06-01,Rebecca Simpson,nealkristopher@example.com,Marciaside,South Dakota,Bhutan,Electronics,Webcam,3,144.84,434.52,Central,Credit Card
+1115,2026-07-14,Alan Phillips,jacobparsons@example.org,West Shaunville,Nevada,Western Sahara,Home & Kitchen,Blender,7,5.88,41.16,South,Debit Card
+1116,2025-05-06,Michael Evans,tbrooks@example.com,Reidshire,Arizona,Philippines,Electronics,Webcam,2,125.68,251.36,Central,Bank Transfer
+1117,2025-08-12,Francisco Johnson,ycallahan@example.net,South Haleystad,Utah,Liechtenstein,Office Supplies,Sticky Notes,4,58.89,235.56,South,Credit Card
+1118,2026-08-15,Victor Blake,wellsamy@example.org,Lake Maria,South Dakota,Uzbekistan,Office Supplies,Sticky Notes,8,39.37,314.96,North,Credit Card
+1119,2024-10-25,George Munoz,tjohnson@example.net,Robinsonchester,Connecticut,Algeria,Home & Kitchen,Blender,4,89.75,359.0,East,Bank Transfer
+1120,2025-12-30,Megan Johnson,ljones@example.com,Heidifurt,Ohio,Palau,Sporting Goods,Yoga Mat,2,149.37,298.74,Central,Debit Card
+1121,2026-01-29,Bruce Black,rachelcarter@example.org,West Carolynchester,Delaware,Poland,Office Supplies,Stapler,8,105.4,843.2,North,Debit Card
+1122,2024-12-09,Christina Tucker,hughesjulie@example.net,Port Nicholas,Maryland,Cocos (Keeling) Islands,Sporting Goods,Jump Rope,10,68.55,685.5,South,PayPal
+1123,2025-01-28,Lauren Snyder,hstokes@example.org,East David,Rhode Island,Mongolia,Office Supplies,Stapler,6,49.41,296.46,South,Gift Card
+1124,2024-09-04,Robert Jordan DDS,cynthia16@example.com,West Samuelchester,California,Bahrain,Office Supplies,Sticky Notes,4,19.33,77.32,Central,Gift Card
+1125,2024-10-20,Mary Wells,rebeccahutchinson@example.org,East Christopherburgh,Texas,Congo,Electronics,Laptop Stand,3,47.14,141.42,Central,Gift Card
+1126,2025-07-10,Jacqueline Baker MD,brandiwilson@example.org,East Dylan,Florida,San Marino,Office Supplies,Sticky Notes,6,31.59,189.54,South,PayPal
+1127,2026-01-12,Anthony French,warrenjoseph@example.net,West Nicoleberg,Massachusetts,Uruguay,Home & Kitchen,Cutting Board,6,29.8,178.8,Central,Credit Card
+1128,2025-02-12,Mr. Matthew Mendoza,coryhughes@example.net,East Elizabethhaven,Georgia,Tokelau,Home & Kitchen,Cutting Board,2,171.06,342.12,West,Gift Card
+1129,2026-02-24,William Jones,johnmolina@example.net,Sharonview,Nebraska,Bahamas,Office Supplies,Desk Organizer,4,177.84,711.36,Central,Debit Card
+1130,2026-02-18,Frank Foster,emilygalvan@example.com,Obrienbury,West Virginia,United States of America,Books,Planner,10,194.17,1941.7,South,Credit Card
+1131,2024-11-19,Rachel Oneal,johnboyd@example.com,South Carolchester,California,Monaco,Sporting Goods,Jump Rope,8,173.12,1384.96,South,Bank Transfer
+1132,2024-10-19,Brianna Davidson,joshua47@example.net,Kevinside,Rhode Island,Greece,Sporting Goods,Running Shorts,5,7.82,39.1,West,Debit Card
+1133,2026-06-21,Julie Freeman,taylordavis@example.com,Amandaland,Kentucky,Norfolk Island,Office Supplies,Desk Organizer,7,117.99,825.93,Central,Debit Card
+1134,2025-03-02,Dylan Palmer,sara53@example.net,West Teresa,Illinois,Sweden,Books,Notebook Journal,7,196.13,1372.91,North,Gift Card
+1135,2025-04-19,Diana Harper,kaylazamora@example.org,Jamesstad,Virginia,Mauritius,Books,Notebook Journal,7,108.56,759.92,West,Credit Card
+1136,2025-09-26,Joel Meyer,hardynancy@example.net,East Carly,South Dakota,Switzerland,Sporting Goods,Running Shorts,4,21.19,84.76,North,Gift Card
+1137,2025-04-21,Rhonda Brooks,rwashington@example.net,Medinaberg,Kentucky,New Caledonia,Office Supplies,Notebook,6,62.67,376.02,North,Credit Card
+1138,2024-10-09,James Pierce,msmith@example.com,Gibsonside,Pennsylvania,Swaziland,Sporting Goods,Water Bottle,3,142.13,426.39,Central,Bank Transfer
+1139,2025-03-08,Christina Williams,ffuller@example.net,South Samuelmouth,Delaware,Burundi,Electronics,Laptop Stand,8,155.5,1244.0,West,Debit Card
+1140,2024-12-28,Robert Brown,ramirezamy@example.com,Port Cody,West Virginia,Poland,Home & Kitchen,Toaster,1,172.76,172.76,North,Gift Card
+1141,2025-06-23,Matthew Brown,morganclaudia@example.com,Russellbury,Iowa,Niger,Home & Kitchen,Water Bottle,1,62.83,62.83,East,Bank Transfer
+1142,2025-11-02,Tanya Gomez,edwardspencer@example.com,East Linda,Missouri,Costa Rica,Books,Cookbook,4,158.59,634.36,North,Bank Transfer
+1143,2025-09-17,Christopher Duncan,lisa11@example.org,Walkermouth,South Carolina,Chad,Home & Kitchen,Coffee Mug,9,189.33,1703.97,East,Credit Card
+1144,2026-05-31,Diana Smith,ryan96@example.com,East Craig,Colorado,Ireland,Electronics,Laptop Stand,6,95.73,574.38,North,PayPal
+1145,2026-01-20,Patrick Cruz,wjohnson@example.com,Lake Travis,North Dakota,Guam,Home & Kitchen,Cutting Board,9,142.44,1281.96,Central,Debit Card
+1146,2025-04-10,Mr. Ryan Obrien MD,burkeholly@example.com,Port Richard,Indiana,Germany,Office Supplies,Desk Organizer,4,110.22,440.88,West,Bank Transfer
+1147,2025-05-03,Miguel Roach,eburke@example.org,Lake Heidi,New Hampshire,Rwanda,Office Supplies,Notebook,6,73.77,442.62,East,Bank Transfer
+1148,2026-03-25,Gregory James,cgraham@example.com,South Jonathanbury,Louisiana,Haiti,Sporting Goods,Water Bottle,1,17.35,17.35,East,Gift Card
+1149,2026-06-15,Christopher Robinson,meghanwerner@example.com,Port Jeremyburgh,Colorado,Nicaragua,Sporting Goods,Jump Rope,9,166.75,1500.75,West,Bank Transfer
+1150,2026-01-08,Bobby Frederick,jhernandez@example.com,Monicaburgh,Iowa,Ireland,Books,Sketchbook,8,126.08,1008.64,North,Debit Card
+1151,2025-04-02,Crystal Davis,armstrongkrista@example.net,West Amy,Nevada,Ukraine,Sporting Goods,Yoga Mat,2,81.17,162.34,South,PayPal
+1152,2024-12-18,Tyrone Morrison,jonescraig@example.org,Port Stevenstad,Washington,Christmas Island,Electronics,Wireless Mouse,3,58.8,176.4,South,Gift Card
+1153,2024-12-07,Danielle Smith,katiepalmer@example.org,South Denniston,New Mexico,Cape Verde,Office Supplies,Notebook,9,190.65,1715.85,North,PayPal
+1154,2026-04-28,Lee Richardson,steven72@example.net,Lake Johnton,California,Honduras,Sporting Goods,Jump Rope,3,97.4,292.2,West,Gift Card
+1155,2024-11-25,Joseph Burns,upierce@example.com,Haydenhaven,Minnesota,Solomon Islands,Electronics,USB-C Cable,4,17.27,69.08,South,Bank Transfer
+1156,2025-11-03,Nicole Walton,fjackson@example.org,East Charlesstad,Maryland,Brazil,Home & Kitchen,Toaster,10,71.83,718.3,East,Gift Card
+1157,2025-11-02,James Brooks,tony03@example.com,South Michelle,Wisconsin,San Marino,Books,Cookbook,9,91.81,826.29,East,Bank Transfer
+1158,2024-11-28,Jennifer Thomas,rebeccaking@example.com,Marquezstad,Indiana,Kyrgyz Republic,Office Supplies,Desk Organizer,3,158.9,476.7,South,Gift Card
+1159,2024-11-21,Danielle Thomas,phillipsbrian@example.com,Eatonchester,California,Netherlands Antilles,Home & Kitchen,Blender,1,33.92,33.92,East,Gift Card
+1160,2025-03-20,Kristen Williams,vjones@example.org,Sandraburgh,Alabama,Bolivia,Office Supplies,Ballpoint Pens,3,143.79,431.37,East,Debit Card
+1161,2024-12-02,Debra Johnson,crystalwatson@example.com,Cookmouth,Minnesota,Nigeria,Office Supplies,Notebook,3,51.38,154.14,North,PayPal
+1162,2025-04-13,Robert Richards,bblake@example.net,Lake Kimberlyshire,North Carolina,Bangladesh,Books,Planner,8,55.77,446.16,South,Debit Card
+1163,2026-08-18,Roger Rivera,osimon@example.com,East Kathleen,Illinois,Bermuda,Books,Notebook Journal,6,195.7,1174.2,South,PayPal
+1164,2025-11-11,Daniel Williams,mckayjames@example.net,South Lauren,Georgia,Japan,Sporting Goods,Jump Rope,3,109.05,327.15,North,Credit Card
+1165,2025-09-21,Thomas Smith,martinbenjamin@example.net,Buchananbury,New Jersey,United States Virgin Islands,Sporting Goods,Running Shorts,3,189.81,569.43,East,Debit Card
+1166,2026-08-05,Katherine Miller,vcain@example.net,Melissaview,Oregon,Moldova,Electronics,Webcam,9,69.59,626.31,East,Gift Card
+1167,2025-09-22,Natalie Welch,alison98@example.net,Lindabury,Iowa,Suriname,Home & Kitchen,Water Bottle,3,160.91,482.73,West,PayPal
+1168,2024-09-03,Mr. Jordan Porter,lwilliams@example.com,Danielberg,Oklahoma,Czech Republic,Electronics,Laptop Stand,1,32.18,32.18,Central,Credit Card
+1169,2026-04-27,Tyler Marshall,saraterry@example.net,Robertfurt,Nebraska,Montenegro,Home & Kitchen,Coffee Mug,7,125.41,877.87,South,Gift Card
+1170,2025-04-17,Christopher Olson,hamptonsara@example.org,Sullivanchester,Georgia,Israel,Home & Kitchen,Coffee Mug,6,15.72,94.32,South,Bank Transfer
+1171,2025-07-29,Timothy Wilson,tommycuevas@example.com,South Russell,Kansas,France,Books,Planner,5,43.15,215.75,North,Bank Transfer
+1172,2025-02-11,Gabriella Harper,gcastaneda@example.org,Port Joanberg,Ohio,Japan,Sporting Goods,Yoga Mat,9,81.9,737.1,West,PayPal
+1173,2025-08-13,Wayne Morton,victoriasmith@example.org,East Kellystad,Utah,Poland,Books,Cookbook,9,188.95,1700.55,East,Gift Card
+1174,2026-06-20,Mary Miller,patriciarivera@example.org,North Christinaborough,Hawaii,Ukraine,Office Supplies,Sticky Notes,6,80.28,481.68,North,PayPal
+1175,2025-05-30,Ashley Watkins DDS,deckerjustin@example.org,Obrienview,Hawaii,Norway,Home & Kitchen,Blender,5,195.61,978.05,Central,Credit Card
+1176,2026-03-08,Kathleen Walker,antonio52@example.net,Patrickstad,North Carolina,Gambia,Office Supplies,Sticky Notes,7,161.71,1131.97,East,Debit Card
+1177,2025-03-20,Jennifer Roman,lauraboone@example.net,Jasonmouth,Georgia,Romania,Sporting Goods,Running Shorts,3,167.91,503.73,Central,Credit Card
+1178,2024-12-09,Kevin Wilson,boltondavid@example.net,West Kayleemouth,Pennsylvania,Dominican Republic,Office Supplies,Notebook,5,97.54,487.7,Central,PayPal
+1179,2026-01-25,Bryan Newman,sharon37@example.net,West Ericborough,Minnesota,Bahrain,Electronics,Webcam,7,22.24,155.68,West,PayPal
+1180,2024-09-22,Regina Price,zford@example.net,Shannonmouth,West Virginia,Russian Federation,Sporting Goods,Resistance Bands,9,95.1,855.9,Central,Debit Card
+1181,2025-06-22,Thomas Knight,adrianlogan@example.com,Davismouth,Georgia,Armenia,Office Supplies,Notebook,7,61.44,430.08,West,Credit Card
+1182,2026-05-26,Larry Krueger,jenniferbutler@example.org,Jenniferstad,Michigan,Afghanistan,Home & Kitchen,Water Bottle,5,101.34,506.7,West,Debit Card
+1183,2024-11-02,Tracy Harris,marvinhopkins@example.net,Alyssahaven,Pennsylvania,New Zealand,Electronics,Wireless Mouse,3,56.21,168.63,West,Credit Card
+1184,2026-06-26,Randy Simon,gibsonjennifer@example.net,Ambermouth,Arizona,Finland,Home & Kitchen,Toaster,3,100.91,302.73,South,Credit Card
+1185,2025-04-18,Mark Conner,agallegos@example.com,West Mary,Iowa,Korea,Electronics,USB-C Cable,8,198.88,1591.04,North,Bank Transfer
+1186,2025-02-27,Sarah Montoya,ralph08@example.org,East Stephaniemouth,Kansas,Indonesia,Home & Kitchen,Water Bottle,8,115.28,922.24,East,Gift Card
+1187,2024-08-19,Billy Pratt,usmith@example.net,Kaylaton,New York,Mozambique,Electronics,USB-C Cable,9,147.92,1331.28,North,PayPal
+1188,2025-01-21,Donna Wilson,saraprice@example.net,Gregoryborough,Alabama,Poland,Office Supplies,Ballpoint Pens,1,33.49,33.49,West,Debit Card
+1189,2025-06-27,David Castillo,andersonkara@example.com,Lake Kelly,Kentucky,Israel,Home & Kitchen,Cutting Board,1,58.16,58.16,West,PayPal
+1190,2024-12-14,Nicholas Ward,kyle88@example.net,North Tonyaville,Alabama,Zimbabwe,Electronics,USB-C Cable,5,108.26,541.3,North,Bank Transfer
+1191,2025-02-09,Rebecca Blackburn,danielhayes@example.org,Dixonfort,Texas,Nicaragua,Office Supplies,Notebook,2,121.75,243.5,South,Bank Transfer
+1192,2025-03-09,Richard Gomez,idrake@example.com,New Lindaland,California,Central African Republic,Home & Kitchen,Blender,5,57.92,289.6,East,Credit Card
+1193,2024-12-02,Robert Nichols,writter@example.net,Anthonyfurt,Wisconsin,Jersey,Books,Cookbook,6,165.54,993.24,North,Debit Card
+1194,2024-11-01,Robin Lewis,christinewebb@example.net,Lake Jeremyfort,Oklahoma,Sierra Leone,Books,Sketchbook,6,156.86,941.16,West,PayPal
+1195,2025-07-18,Jacob Yoder,chavezadam@example.com,Lake Sarahmouth,Nebraska,San Marino,Office Supplies,Stapler,4,35.13,140.52,South,Debit Card
+1196,2026-04-22,Shannon Miller,wheeleranna@example.org,South Troy,Oklahoma,Saint Kitts and Nevis,Books,Cookbook,9,169.97,1529.73,Central,Credit Card
+1197,2026-02-25,Robert Hartman,john86@example.com,Port Danielport,Texas,Burundi,Sporting Goods,Running Shorts,2,27.72,55.44,South,Credit Card
+1198,2026-01-08,Yvonne Ramirez,hzavala@example.com,South Kyleport,Nebraska,Angola,Sporting Goods,Water Bottle,5,139.74,698.7,South,Gift Card
+1199,2024-09-06,Cody Davis,sarahmorrison@example.org,Danielview,Wyoming,Grenada,Books,Cookbook,6,38.57,231.42,East,Credit Card
+1200,2025-04-07,Kenneth Aguilar,halljoshua@example.net,Port Jennifershire,Vermont,Mayotte,Electronics,Bluetooth Speaker,3,172.07,516.21,South,Debit Card
+1201,2025-03-23,Elizabeth Woodard,collinsnatalie@example.org,Josephton,Florida,Bangladesh,Home & Kitchen,Cutting Board,4,30.38,121.52,North,Gift Card
+1202,2024-10-25,April Vance,harrisonmichael@example.net,West Erikside,Kansas,Belgium,Electronics,Wireless Mouse,1,156.06,156.06,West,Credit Card
+1203,2025-04-19,Thomas Haynes,mccoyandre@example.org,East Joann,Utah,Malawi,Office Supplies,Stapler,1,159.64,159.64,Central,Bank Transfer
+1204,2025-02-08,Michael Golden,travisyoung@example.com,New Elizabeth,Illinois,Sweden,Electronics,Laptop Stand,2,182.15,364.3,North,Credit Card
+1205,2025-09-07,Jared Garza,joseph91@example.net,Scottfort,Alabama,Brazil,Home & Kitchen,Coffee Mug,2,157.55,315.1,Central,Debit Card
+1206,2025-06-10,David Anderson,lisacarpenter@example.net,East Jennifer,Iowa,Egypt,Books,Planner,3,135.76,407.28,North,Credit Card
+1207,2026-02-13,Melinda Anderson,joshuarodriguez@example.org,Lake Daniel,Vermont,American Samoa,Office Supplies,Desk Organizer,10,72.82,728.2,South,Bank Transfer
+1208,2025-06-16,Jeremy Thomas,meltonmark@example.com,Kellerview,New Hampshire,Panama,Books,Planner,9,116.19,1045.71,North,Bank Transfer
+1209,2025-01-12,Christine Gomez,tracyavery@example.com,West Aaronmouth,Hawaii,Bahamas,Electronics,Webcam,4,144.57,578.28,East,Debit Card
+1210,2026-03-12,Nicole Warren,robertkeith@example.org,Joshuachester,Wyoming,American Samoa,Books,Notebook Journal,2,185.22,370.44,Central,Gift Card
+1211,2025-07-29,Ana Gibson,dawn73@example.net,Maryfurt,Louisiana,Central African Republic,Home & Kitchen,Water Bottle,3,90.72,272.16,North,Debit Card
+1212,2025-08-04,Casey Norman,jcruz@example.net,North Joseph,Mississippi,Mali,Home & Kitchen,Toaster,7,46.77,327.39,South,Gift Card
+1213,2025-02-20,Scott Black,julie01@example.net,East Rachelview,Kansas,Saudi Arabia,Electronics,USB-C Cable,2,95.84,191.68,Central,Debit Card
+1214,2026-07-19,Savannah Andrews,courtneymadden@example.org,North Mark,Vermont,Sierra Leone,Sporting Goods,Water Bottle,5,113.63,568.15,North,Credit Card
+1215,2025-09-26,April Lee,oconnorjennifer@example.com,Heatherview,Pennsylvania,Cook Islands,Home & Kitchen,Toaster,2,80.02,160.04,West,Bank Transfer
+1216,2025-11-20,Toni Cunningham,cody79@example.org,West Brandon,Michigan,Guinea-Bissau,Home & Kitchen,Toaster,4,113.0,452.0,East,Gift Card
+1217,2025-07-28,Gavin Perez,norrisdakota@example.org,South Michelle,Indiana,Lao People's Democratic Republic,Office Supplies,Stapler,8,188.11,1504.88,East,Debit Card
+1218,2025-06-15,Angel Becker DVM,ohiggins@example.net,East Nathan,Arizona,Equatorial Guinea,Electronics,Laptop Stand,2,82.28,164.56,Central,Credit Card
+1219,2024-08-26,Barbara Ramirez,forozco@example.com,New David,Kentucky,Somalia,Electronics,Bluetooth Speaker,7,83.11,581.77,Central,Credit Card
+1220,2025-10-29,Teresa Allen,ibarker@example.org,Port Tracyborough,Nebraska,Tuvalu,Office Supplies,Stapler,6,195.16,1170.96,East,Debit Card
+1221,2025-04-16,Kevin Buckley,aaron55@example.com,North Joanne,South Dakota,Montserrat,Books,Puzzle Book,2,50.4,100.8,West,Gift Card
+1222,2024-09-02,Christopher Moore,oconnorjames@example.org,East Kenneth,Arkansas,Panama,Home & Kitchen,Water Bottle,10,58.22,582.2,West,PayPal
+1223,2025-07-12,Amanda Swanson,michaelsherman@example.com,Mooreland,Hawaii,Lebanon,Sporting Goods,Jump Rope,7,197.56,1382.92,Central,PayPal
+1224,2025-05-21,Andrew Thompson,wrodriguez@example.org,North Eric,Connecticut,Jordan,Office Supplies,Sticky Notes,2,28.82,57.64,West,Gift Card
+1225,2025-02-01,Deborah Meyer,olivia29@example.net,South Roger,South Carolina,Taiwan,Office Supplies,Notebook,1,24.41,24.41,North,Credit Card
+1226,2026-03-21,David Lewis,gonzalezkenneth@example.net,Hoshire,Delaware,South Africa,Sporting Goods,Yoga Mat,3,79.6,238.8,East,Debit Card
+1227,2026-01-07,Crystal Graves,castroralph@example.net,North April,Ohio,Turkey,Home & Kitchen,Water Bottle,10,23.78,237.8,North,Bank Transfer
+1228,2025-02-03,Terry Romero,allenandrea@example.com,West Joseside,Florida,Sweden,Sporting Goods,Running Shorts,4,62.23,248.92,West,Gift Card
+1229,2024-12-26,Samuel Harris,hollydavis@example.org,Jonesside,Colorado,Saint Pierre and Miquelon,Books,Sketchbook,9,72.0,648.0,Central,Bank Transfer
+1230,2026-02-24,Michael Haney,anthony00@example.net,Port Lisatown,Colorado,Gibraltar,Electronics,Wireless Mouse,7,176.61,1236.27,North,Gift Card
+1231,2024-12-16,Mandy Miller,timothytrujillo@example.com,Briantown,Washington,Canada,Sporting Goods,Water Bottle,7,91.29,639.03,North,Credit Card
+1232,2026-08-10,Michael Norton,karen42@example.org,New Elizabeth,Ohio,Lesotho,Office Supplies,Ballpoint Pens,5,177.51,887.55,South,Gift Card
+1233,2025-03-15,Patricia Hernandez,walter05@example.com,Williamschester,New Jersey,Anguilla,Sporting Goods,Resistance Bands,5,144.56,722.8,West,Credit Card
+1234,2024-09-19,Matthew Blackwell,vreed@example.org,Jenniferview,North Dakota,Canada,Books,Puzzle Book,9,138.64,1247.76,Central,Gift Card
+1235,2025-06-10,Cynthia Hernandez,william55@example.net,West Kyleburgh,Oregon,Honduras,Sporting Goods,Jump Rope,3,103.79,311.37,West,PayPal
+1236,2026-02-02,Amanda Harrison,aclark@example.net,Montgomerytown,Wyoming,Nigeria,Sporting Goods,Jump Rope,7,125.29,877.03,East,PayPal
+1237,2026-03-10,Savannah Fox,calebadams@example.org,Port Peterhaven,Delaware,Tuvalu,Home & Kitchen,Coffee Mug,1,120.13,120.13,South,PayPal
+1238,2025-09-28,Abigail Garrett,suzanne28@example.com,Gilmorebury,North Dakota,Congo,Home & Kitchen,Water Bottle,1,154.2,154.2,East,Gift Card
+1239,2025-05-21,Kelsey Brown,john12@example.net,Montgomeryport,Washington,Chile,Electronics,Laptop Stand,6,198.42,1190.52,West,PayPal
+1240,2025-09-03,Mary Parker,eric36@example.net,West Jennifer,North Dakota,Jersey,Electronics,Bluetooth Speaker,4,50.74,202.96,East,Bank Transfer
+1241,2025-01-21,Richard Miller,shortkelly@example.net,Moorestad,Wisconsin,French Guiana,Electronics,Wireless Mouse,5,27.31,136.55,South,Credit Card
+1242,2026-05-13,Jamie Perez,matthew24@example.org,Lake Christopherfurt,Maryland,Isle of Man,Books,Sketchbook,1,94.87,94.87,West,Bank Transfer
+1243,2026-03-20,Kayla Choi,ingramjessica@example.com,New Heidi,North Dakota,Christmas Island,Books,Puzzle Book,5,8.97,44.85,West,Bank Transfer
+1244,2026-04-17,Nicholas Anderson,nunezmatthew@example.com,Port Kellyborough,Indiana,Cote d'Ivoire,Electronics,USB-C Cable,7,116.21,813.47,East,Bank Transfer
+1245,2026-07-27,Cheyenne Fox,nicole16@example.net,Port Donald,Connecticut,Bermuda,Electronics,Laptop Stand,2,139.71,279.42,South,PayPal
+1246,2024-10-26,Kelsey Griffith,stephenscatherine@example.org,New Christopher,Utah,Congo,Sporting Goods,Jump Rope,6,37.48,224.88,East,PayPal
+1247,2025-08-13,Mathew Key,khanmelissa@example.net,North Samanthahaven,New York,Senegal,Sporting Goods,Resistance Bands,8,128.9,1031.2,North,Bank Transfer
+1248,2026-07-22,Anna Yu DVM,smithjack@example.org,New Danielchester,Delaware,Mexico,Office Supplies,Desk Organizer,5,14.26,71.3,Central,Gift Card
+1249,2024-11-19,Tammy Sanchez,ocook@example.net,Bakerport,Rhode Island,British Indian Ocean Territory (Chagos Archipelago),Office Supplies,Ballpoint Pens,2,144.94,289.88,Central,Credit Card
+1250,2026-07-21,Sydney Khan,peterlynch@example.com,North Charles,Rhode Island,Barbados,Books,Sketchbook,5,18.11,90.55,Central,Gift Card
+1251,2026-04-01,Margaret Andrews,ryanjeremiah@example.com,Coopertown,Pennsylvania,Burundi,Sporting Goods,Resistance Bands,6,160.14,960.84,East,Bank Transfer
+1252,2026-02-22,Christopher Sharp,catherinewagner@example.org,South Joshua,Michigan,Italy,Home & Kitchen,Toaster,9,66.09,594.81,West,Gift Card
+1253,2024-10-13,Andrew Reese,david86@example.net,Port Michaeltown,Wyoming,Somalia,Home & Kitchen,Water Bottle,9,93.37,840.33,Central,Debit Card
+1254,2025-04-21,James Graham DDS,stonecody@example.net,South Kimberly,Alaska,Wallis and Futuna,Electronics,Webcam,3,117.47,352.41,South,Gift Card
+1255,2024-09-17,William Meyer,michaelsanders@example.net,Port Monicatown,Missouri,Cape Verde,Home & Kitchen,Water Bottle,10,171.28,1712.8,West,Bank Transfer
+1256,2025-12-31,Todd Lewis,katrinaking@example.com,Brettchester,North Carolina,Mexico,Electronics,Webcam,4,76.02,304.08,South,Debit Card
+1257,2024-12-30,Karina Boone,phines@example.org,New Marie,Maine,San Marino,Office Supplies,Desk Organizer,7,84.99,594.93,North,Debit Card
+1258,2026-07-23,Eric Spencer,vdeleon@example.com,South Michelle,Oklahoma,Saint Pierre and Miquelon,Sporting Goods,Water Bottle,5,130.97,654.85,East,Bank Transfer
+1259,2026-06-02,Angel Hall,christina10@example.org,Shannontown,Rhode Island,Swaziland,Office Supplies,Sticky Notes,4,27.13,108.52,South,Credit Card
+1260,2024-09-21,Justin Zimmerman,justin20@example.net,Braunshire,Hawaii,Iraq,Office Supplies,Desk Organizer,8,99.64,797.12,West,Gift Card
+1261,2026-02-21,Loretta Garrett,qkane@example.com,Davishaven,Maine,Cameroon,Electronics,Bluetooth Speaker,3,58.17,174.51,North,PayPal
+1262,2025-09-13,James Crane,dylancunningham@example.com,Port Vincentport,Oregon,Niger,Home & Kitchen,Water Bottle,3,130.63,391.89,North,Gift Card
+1263,2026-03-20,Tiffany Zamora,lopezkimberly@example.org,Kimberlychester,Montana,Mongolia,Electronics,Wireless Mouse,2,66.2,132.4,East,Credit Card
+1264,2025-10-01,Jennifer Lyons,omoore@example.org,Gallaghertown,Tennessee,Kenya,Sporting Goods,Water Bottle,2,82.38,164.76,South,Debit Card
+1265,2024-12-23,Justin Vang,abigailrobinson@example.net,Debrahaven,Florida,Palestinian Territory,Electronics,Webcam,9,186.91,1682.19,Central,Bank Transfer
+1266,2026-06-04,Sara Pollard,merrittsusan@example.net,East Rachelshire,South Carolina,Jordan,Books,Sketchbook,8,177.48,1419.84,South,Bank Transfer
+1267,2025-04-24,Sarah Thomas,amy26@example.net,Claytonside,Missouri,Montserrat,Electronics,USB-C Cable,6,167.3,1003.8,West,Debit Card
+1268,2025-05-21,Benjamin Calderon,hoffmanlindsey@example.org,Port James,North Dakota,Germany,Sporting Goods,Resistance Bands,3,25.82,77.46,South,PayPal
+1269,2025-10-09,Dr. Darlene Lee,raymond23@example.net,Melissaview,South Dakota,United Arab Emirates,Sporting Goods,Running Shorts,5,173.26,866.3,North,Gift Card
+1270,2024-09-16,Tyler Mendoza,aaroncontreras@example.net,Burkefurt,California,Azerbaijan,Books,Sketchbook,2,66.71,133.42,West,Gift Card
+1271,2024-11-11,Jasmine Harris,barnettlisa@example.com,North Sierrafurt,North Dakota,Azerbaijan,Office Supplies,Desk Organizer,3,75.77,227.31,East,PayPal
+1272,2025-11-08,Edward Obrien,brian62@example.net,Port Brandi,New Hampshire,Norway,Electronics,Webcam,1,169.08,169.08,North,Debit Card
+1273,2025-06-14,Nicholas Walker,joseph77@example.com,Peterton,Virginia,Western Sahara,Home & Kitchen,Water Bottle,7,65.3,457.1,East,Credit Card
+1274,2025-07-12,Jamie Roy,caitlyncooper@example.net,Lake Moniquefort,Missouri,Uzbekistan,Books,Planner,8,80.74,645.92,West,PayPal
+1275,2024-09-21,Michael Guzman,andrew88@example.com,East Jamesmouth,Iowa,Benin,Home & Kitchen,Coffee Mug,4,62.99,251.96,South,Gift Card
+1276,2026-07-04,Emily Espinoza,jamesmoon@example.com,South Amyland,New Jersey,Algeria,Home & Kitchen,Toaster,1,58.43,58.43,North,Gift Card
+1277,2025-01-14,Susan Gregory MD,aaronrodriguez@example.com,Port William,Texas,Ghana,Sporting Goods,Running Shorts,6,144.88,869.28,North,Debit Card
+1278,2024-11-22,Kenneth Cooper Jr.,sethvance@example.net,Kurtshire,Arkansas,Saint Kitts and Nevis,Home & Kitchen,Water Bottle,2,73.6,147.2,Central,Bank Transfer
+1279,2026-07-21,Erica Thomas,ccarter@example.org,Hillton,Kansas,Korea,Home & Kitchen,Toaster,1,153.58,153.58,South,Gift Card
+1280,2025-01-14,Brian Ruiz,penningtonrebecca@example.net,Contrerasburgh,Idaho,Belarus,Office Supplies,Stapler,7,44.0,308.0,East,PayPal
+1281,2024-08-28,Brandon Vasquez,curtislee@example.net,Jacksonside,Michigan,Saint Pierre and Miquelon,Books,Notebook Journal,2,35.77,71.54,Central,Debit Card
+1282,2026-04-16,Melissa Kim,odelacruz@example.net,North Melanie,Idaho,Mayotte,Books,Puzzle Book,6,93.03,558.18,South,PayPal
+1283,2025-12-29,Allen Perez,bmoyer@example.com,Powellville,New Jersey,Lesotho,Office Supplies,Ballpoint Pens,6,160.9,965.4,South,Credit Card
+1284,2026-01-11,Todd Young,zholmes@example.org,West Kathyfurt,Ohio,Cambodia,Sporting Goods,Water Bottle,3,81.72,245.16,West,Bank Transfer
+1285,2024-10-18,Catherine Soto,emily16@example.net,Alexismouth,Ohio,Kiribati,Office Supplies,Stapler,1,185.0,185.0,Central,Debit Card
+1286,2026-07-03,Jennifer Hernandez,millskayla@example.org,New Dominicshire,Montana,Korea,Electronics,Laptop Stand,4,56.04,224.16,South,Credit Card
+1287,2026-02-20,Kristin Ferguson,joe99@example.net,Kristatown,Hawaii,Brunei Darussalam,Sporting Goods,Jump Rope,7,122.07,854.49,South,Credit Card
+1288,2026-06-01,Gary Johnson,eileendaniels@example.net,Williamport,Tennessee,Bulgaria,Home & Kitchen,Cutting Board,10,27.87,278.7,Central,Gift Card
+1289,2025-03-23,Sarah Lynch,hollandjustin@example.com,Riverston,Vermont,Palau,Sporting Goods,Running Shorts,2,48.76,97.52,South,Debit Card
+1290,2025-07-06,Christopher Woodard,ewest@example.org,North Sarah,New Hampshire,Falkland Islands (Malvinas),Home & Kitchen,Blender,8,79.49,635.92,West,Debit Card
+1291,2025-05-23,Lucas Ball,isimpson@example.com,Weavershire,Nevada,Madagascar,Books,Planner,5,146.7,733.5,South,Gift Card
+1292,2025-08-16,Sara Anderson,troybrady@example.net,Erintown,Montana,Norway,Office Supplies,Sticky Notes,3,10.6,31.8,East,Debit Card
+1293,2025-01-01,Cynthia Williams,nicole56@example.com,Ginashire,Arizona,Antarctica (the territory South of 60 deg S),Books,Puzzle Book,4,77.07,308.28,West,Credit Card
+1294,2025-12-22,Steven Thompson,melissa44@example.org,Murrayfurt,Illinois,Burundi,Electronics,Laptop Stand,3,174.92,524.76,West,Debit Card
+1295,2025-05-03,Elizabeth Little,francesstevenson@example.com,Greerbury,Illinois,Mayotte,Sporting Goods,Running Shorts,10,54.95,549.5,North,Bank Transfer
+1296,2026-07-21,Taylor Peterson,josecohen@example.com,New Kathleen,Washington,Venezuela,Electronics,Wireless Mouse,6,186.55,1119.3,West,PayPal
+1297,2025-08-06,Gwendolyn Jackson,richardlawrence@example.net,West Alyssa,Utah,Heard Island and McDonald Islands,Books,Cookbook,1,6.04,6.04,Central,Bank Transfer
+1298,2024-10-31,Teresa Rodriguez,bwood@example.net,Stonefurt,Oklahoma,Greece,Sporting Goods,Water Bottle,7,135.89,951.23,South,Bank Transfer
+1299,2024-08-29,John Frazier,jeffrey34@example.net,Lake Patriciashire,California,Vanuatu,Electronics,Webcam,3,55.75,167.25,Central,Gift Card
+1300,2026-04-18,Linda Martin,adriennebush@example.net,West Laura,Colorado,Taiwan,Home & Kitchen,Toaster,3,22.47,67.41,Central,Gift Card
+1301,2025-05-11,Brandon Carter,murphymark@example.org,Lake Glenn,South Carolina,Turks and Caicos Islands,Office Supplies,Desk Organizer,2,66.08,132.16,South,Gift Card
+1302,2025-01-21,Nicholas Sampson,allenronald@example.com,North Susanview,Georgia,Qatar,Home & Kitchen,Blender,7,60.16,421.12,East,Bank Transfer
+1303,2026-05-11,Diane Carrillo,johnsonmichael@example.com,Gilbertville,Vermont,Nauru,Home & Kitchen,Water Bottle,6,89.97,539.82,South,PayPal
+1304,2025-09-04,Lisa Conley,xsmith@example.org,Port Willie,Oklahoma,Togo,Sporting Goods,Resistance Bands,9,171.33,1541.97,West,Credit Card
+1305,2026-03-01,Steve Mcconnell,ubutler@example.net,Sparksmouth,Ohio,Kenya,Office Supplies,Notebook,1,49.81,49.81,North,Gift Card
+1306,2025-03-10,Brenda Mccarthy,tonya48@example.net,Jessicachester,Mississippi,South Africa,Home & Kitchen,Cutting Board,8,90.09,720.72,West,Credit Card
+1307,2026-05-13,Sarah Roberts,kevinmendez@example.org,Port Heathermouth,Alaska,Burkina Faso,Sporting Goods,Water Bottle,9,99.6,896.4,West,Credit Card
+1308,2026-06-30,Andrew Moore,nathan39@example.net,North Susan,Florida,Norway,Office Supplies,Stapler,6,23.24,139.44,East,Debit Card
+1309,2026-05-21,Samantha Lloyd,chad05@example.com,Johnsonborough,South Dakota,North Macedonia,Office Supplies,Ballpoint Pens,5,114.82,574.1,Central,Debit Card
+1310,2025-06-25,Melanie Campbell,melissa89@example.com,Willisfort,Georgia,Luxembourg,Books,Notebook Journal,9,154.53,1390.77,South,Gift Card
+1311,2026-07-23,Taylor Henderson,sball@example.net,Hernandeztown,Florida,Haiti,Electronics,Bluetooth Speaker,8,136.99,1095.92,East,Credit Card
+1312,2026-04-28,Dr. Tamara Roberts,foxlinda@example.org,Lake Dennisland,Florida,Cook Islands,Home & Kitchen,Coffee Mug,7,77.83,544.81,North,PayPal
+1313,2025-11-04,Maria Sims,brownjoanna@example.org,South Jose,Hawaii,Costa Rica,Office Supplies,Stapler,2,94.74,189.48,West,Gift Card
+1314,2026-01-24,Alexander Martin,tpowell@example.org,Thompsonburgh,Minnesota,Lesotho,Home & Kitchen,Water Bottle,1,69.23,69.23,North,Bank Transfer
+1315,2025-07-23,William Hart,timothy62@example.net,West Douglasland,North Carolina,Svalbard & Jan Mayen Islands,Sporting Goods,Water Bottle,10,30.21,302.1,North,PayPal
+1316,2026-03-07,Jody Yoder,jessicalong@example.net,Lake Scott,Delaware,Oman,Home & Kitchen,Coffee Mug,2,111.69,223.38,Central,Gift Card
+1317,2025-07-26,Michael Gonzalez,sararios@example.org,West Hunterberg,Oregon,Zimbabwe,Electronics,Laptop Stand,5,39.7,198.5,West,Credit Card
+1318,2025-10-06,Natalie Keith,oconnorlauren@example.net,Lake Kevinside,Oklahoma,Cambodia,Electronics,Bluetooth Speaker,3,80.75,242.25,West,PayPal
+1319,2025-02-06,Matthew Park,kristinafoley@example.net,West Angela,Maryland,Ethiopia,Office Supplies,Stapler,5,100.7,503.5,West,PayPal
+1320,2025-06-19,Matthew Mclaughlin PhD,evanlong@example.org,New Marvinview,Oregon,Sudan,Books,Planner,6,134.77,808.62,East,Bank Transfer
+1321,2026-07-15,Dr. Bruce Barry DDS,ksmith@example.org,Joneston,Michigan,Egypt,Office Supplies,Sticky Notes,8,177.65,1421.2,West,PayPal
+1322,2025-12-18,Olivia Lozano,lewisjean@example.com,New Stephanie,North Dakota,Ecuador,Books,Cookbook,7,22.58,158.06,West,PayPal
+1323,2024-11-21,Michael Stanton,laurasanders@example.net,New Jacobton,Arizona,Estonia,Books,Planner,7,127.97,895.79,North,Credit Card
+1324,2026-02-25,Robert Parks MD,nbailey@example.net,Elizabethstad,Idaho,Dominica,Books,Sketchbook,8,136.9,1095.2,South,Gift Card
+1325,2025-11-26,Antonio Monroe,harrisjoshua@example.com,South Deanna,Oregon,Timor-Leste,Books,Cookbook,2,61.68,123.36,West,Credit Card
+1326,2026-03-21,Joe Reed,stephaniewiggins@example.net,North Kimberlyshire,Hawaii,Slovakia (Slovak Republic),Sporting Goods,Water Bottle,3,196.91,590.73,East,Debit Card
+1327,2026-06-26,Nicole Beck,turnertimothy@example.net,North Cheryl,Illinois,United States Minor Outlying Islands,Books,Puzzle Book,5,115.85,579.25,Central,Credit Card
+1328,2024-08-21,John Clark,hdavis@example.org,Williamsberg,Washington,Canada,Electronics,Webcam,2,104.57,209.14,West,Credit Card
+1329,2024-11-10,Sean Bradshaw,wortiz@example.net,North Darius,Wyoming,Samoa,Sporting Goods,Jump Rope,5,74.3,371.5,Central,Credit Card
+1330,2025-12-23,James Garcia,bobbywilliamson@example.org,Taylormouth,Texas,Samoa,Books,Notebook Journal,2,149.39,298.78,West,Debit Card
+1331,2026-06-25,Tara Gonzalez,benjaminarmstrong@example.com,Rogersside,Alabama,Panama,Office Supplies,Sticky Notes,1,21.23,21.23,East,PayPal
+1332,2024-12-26,Mary Turner,hernandezkristen@example.org,North Justinside,Utah,Indonesia,Books,Puzzle Book,8,126.63,1013.04,East,PayPal
+1333,2025-11-18,George Smith,tina29@example.com,Andersonshire,Illinois,Reunion,Office Supplies,Notebook,3,20.24,60.72,Central,PayPal
+1334,2026-04-29,Hannah James PhD,trujillojason@example.net,Davidshire,New York,Swaziland,Electronics,Laptop Stand,9,8.48,76.32,West,Credit Card
+1335,2024-08-30,Wayne Wilson,james58@example.com,Paulberg,Indiana,Tanzania,Electronics,Bluetooth Speaker,8,94.72,757.76,West,Bank Transfer
+1336,2024-09-06,Stacy Osborne,thomastimothy@example.org,Martinezburgh,New Mexico,Djibouti,Sporting Goods,Water Bottle,10,163.55,1635.5,Central,PayPal
+1337,2025-09-29,Christopher Harvey,fhiggins@example.com,Atkinstown,Nebraska,Denmark,Sporting Goods,Water Bottle,2,29.38,58.76,North,Debit Card
+1338,2024-11-21,Kiara Landry,petersonjose@example.org,East Jacquelineport,Arizona,Egypt,Electronics,Wireless Mouse,4,172.5,690.0,South,Gift Card
+1339,2024-09-29,Jack Stein,xelliott@example.net,Richardsonport,South Carolina,Bahrain,Office Supplies,Notebook,7,169.2,1184.4,Central,Debit Card
+1340,2025-05-16,Paula Bailey,ronald23@example.com,Skinnerberg,Kentucky,Kyrgyz Republic,Electronics,USB-C Cable,8,33.88,271.04,West,Credit Card
+1341,2025-07-01,Justin Hammond,williamsanthony@example.net,Spencerville,New Hampshire,Iran,Electronics,Bluetooth Speaker,3,149.05,447.15,West,Gift Card
+1342,2025-03-07,Katherine Coleman,stephenszachary@example.net,Sethberg,Pennsylvania,Antarctica (the territory South of 60 deg S),Sporting Goods,Yoga Mat,8,119.11,952.88,South,PayPal
+1343,2026-05-14,Grant Brown,gonzalezbrad@example.com,East Brianbury,Michigan,Belgium,Books,Puzzle Book,1,70.09,70.09,North,Gift Card
+1344,2026-07-27,Donna Booker,travis36@example.org,Lake Jamestown,Oregon,Jordan,Sporting Goods,Running Shorts,10,121.18,1211.8,Central,PayPal
+1345,2024-12-28,Kelsey Kelly,mwarner@example.com,Johnsonville,Oklahoma,Albania,Electronics,Laptop Stand,7,99.78,698.46,Central,Bank Transfer
+1346,2025-04-18,Dr. Paula Lawson MD,bweeks@example.com,Morrowland,Minnesota,Myanmar,Sporting Goods,Resistance Bands,1,108.01,108.01,West,Bank Transfer
+1347,2024-10-03,Charles Nash,johnsontina@example.com,Colemanport,Michigan,Niue,Home & Kitchen,Water Bottle,2,57.22,114.44,West,Gift Card
+1348,2025-10-22,Rebecca Williams,hestrada@example.com,North Kaitlynview,Pennsylvania,Dominica,Electronics,Laptop Stand,10,188.09,1880.9,East,Gift Card
+1349,2025-09-19,Andrea Espinoza,audrey53@example.net,West Kristenton,Kentucky,New Zealand,Sporting Goods,Yoga Mat,3,61.15,183.45,South,Gift Card
+1350,2025-11-06,Kevin Lucas,znoble@example.net,Fowlerland,Illinois,Kyrgyz Republic,Home & Kitchen,Toaster,4,103.98,415.92,Central,PayPal
+1351,2025-10-23,Robin Reyes,curtis61@example.org,South Justin,Arkansas,Libyan Arab Jamahiriya,Books,Puzzle Book,3,177.21,531.63,West,Gift Card
+1352,2025-08-03,David Thompson,samuel38@example.net,Brandiville,South Carolina,Kiribati,Home & Kitchen,Toaster,3,126.25,378.75,East,Credit Card
+1353,2026-03-30,Rodney Baker,qcharles@example.org,East Tannerhaven,New Jersey,Svalbard & Jan Mayen Islands,Sporting Goods,Resistance Bands,3,43.89,131.67,Central,Gift Card
+1354,2026-06-09,Ashley Jenkins,donnahopkins@example.net,Codyside,Colorado,Dominica,Electronics,Laptop Stand,8,64.2,513.6,South,Bank Transfer
+1355,2025-05-15,Lisa Palmer,hlester@example.org,Estesside,North Carolina,Niue,Electronics,Wireless Mouse,6,176.77,1060.62,East,Debit Card
+1356,2025-10-21,Matthew Johnson,wallersarah@example.com,Amandaburgh,Wisconsin,British Indian Ocean Territory (Chagos Archipelago),Office Supplies,Ballpoint Pens,1,162.32,162.32,East,Gift Card
+1357,2025-07-13,Heather Palmer,ashleyalexander@example.net,Samueltown,Ohio,China,Electronics,Webcam,4,28.52,114.08,South,Gift Card
+1358,2024-10-02,Joshua Barnes,thomas12@example.org,Elliottport,Rhode Island,Iraq,Home & Kitchen,Blender,6,155.02,930.12,Central,PayPal
+1359,2024-10-23,Angela Moore,lcraig@example.com,New Ellen,Oklahoma,United Kingdom,Office Supplies,Ballpoint Pens,10,135.54,1355.4,North,Gift Card
+1360,2025-08-21,Paul Lane,dbeck@example.com,New Michaelville,Kentucky,United Kingdom,Sporting Goods,Yoga Mat,2,157.41,314.82,Central,Credit Card
+1361,2026-03-18,Jessica Gomez,snyderandrea@example.org,South Justin,Vermont,Micronesia,Books,Notebook Journal,9,25.55,229.95,North,Debit Card
+1362,2025-09-30,James Rodriguez,zcarpenter@example.net,Whiteton,Rhode Island,Vanuatu,Home & Kitchen,Cutting Board,5,143.08,715.4,Central,Gift Card
+1363,2025-06-22,Sandy Bennett,jenniferwalls@example.com,West Shawnport,Georgia,Bahrain,Electronics,Bluetooth Speaker,6,70.24,421.44,South,Credit Card
+1364,2025-07-08,George Cruz,tinakelly@example.org,Hillside,Florida,Afghanistan,Office Supplies,Sticky Notes,7,154.99,1084.93,North,Debit Card
+1365,2025-08-20,Rachel Walker,gpatel@example.org,South Derrickview,Montana,Lesotho,Sporting Goods,Water Bottle,5,103.47,517.35,North,PayPal
+1366,2024-12-06,Ms. Lindsay Jones,hansonbryan@example.com,East Yolandaville,Pennsylvania,Ukraine,Home & Kitchen,Toaster,6,127.73,766.38,South,Debit Card
+1367,2026-02-22,Heather Campos,yolandamarks@example.net,Rodriguezborough,New Mexico,Saint Helena,Books,Puzzle Book,4,31.9,127.6,West,Gift Card
+1368,2025-06-11,Cody Wright,manuel81@example.com,Kimberlytown,Hawaii,Guyana,Sporting Goods,Running Shorts,9,159.94,1439.46,East,Credit Card
+1369,2026-06-11,Eric Thomas,jensenroy@example.net,Port Jamesport,Louisiana,Antarctica (the territory South of 60 deg S),Sporting Goods,Resistance Bands,1,144.93,144.93,Central,Credit Card
+1370,2026-03-16,Ryan Harrison,vmosley@example.org,Lake Jonathan,Ohio,Montserrat,Electronics,USB-C Cable,6,83.31,499.86,South,Gift Card
+1371,2026-02-19,Kimberly Huber,clinesteven@example.net,North Joseph,New Hampshire,Faroe Islands,Electronics,Laptop Stand,1,133.72,133.72,South,Bank Transfer
+1372,2025-06-16,Ashley Perez,cindy66@example.com,Jensenside,South Carolina,Sri Lanka,Electronics,Webcam,5,86.75,433.75,Central,PayPal
+1373,2026-06-17,Lauren Horton,gcollins@example.com,Haleyland,Massachusetts,Guam,Home & Kitchen,Blender,1,166.26,166.26,Central,Bank Transfer
+1374,2025-10-22,Regina Williams,austinjennifer@example.net,North Megan,Wyoming,Lesotho,Office Supplies,Sticky Notes,8,130.55,1044.4,Central,Bank Transfer
+1375,2026-08-15,Timothy Small,bellchad@example.org,Vegaton,Iowa,Syrian Arab Republic,Books,Puzzle Book,6,178.09,1068.54,West,Debit Card
+1376,2025-10-27,Kristi Foster,aedwards@example.net,North Xavier,Kentucky,Greece,Home & Kitchen,Coffee Mug,1,109.79,109.79,West,Debit Card
+1377,2025-05-17,John Williams,lindsay48@example.net,Haroldport,Missouri,Honduras,Books,Cookbook,5,46.67,233.35,Central,Bank Transfer
+1378,2025-12-29,Steven Hensley,areynolds@example.org,Kristinaview,Hawaii,American Samoa,Home & Kitchen,Water Bottle,6,152.61,915.66,South,Credit Card
+1379,2026-04-09,Emily Grimes,vavila@example.net,New Shannonport,Wyoming,Ghana,Electronics,Webcam,10,55.43,554.3,East,Gift Card
+1380,2026-07-24,Jonathan Franklin,yanderson@example.com,Laurenfurt,Florida,Timor-Leste,Books,Notebook Journal,1,169.1,169.1,East,Bank Transfer
+1381,2025-11-24,Gabrielle Roberts,sandersmatthew@example.net,Jeremyton,Alabama,Puerto Rico,Home & Kitchen,Coffee Mug,1,152.52,152.52,North,Gift Card
+1382,2026-06-30,Scott Wilson,kellyrichmond@example.com,Brandtfort,Vermont,Palestinian Territory,Home & Kitchen,Water Bottle,1,93.35,93.35,South,Bank Transfer
+1383,2025-07-30,Phillip Austin,fjohnson@example.org,Jennaville,Colorado,Holy See (Vatican City State),Books,Cookbook,10,50.59,505.9,East,PayPal
+1384,2026-06-14,Robin King,aholder@example.net,North Thomashaven,Montana,Liberia,Books,Planner,7,106.32,744.24,South,Credit Card
+1385,2026-01-19,Bethany Baxter MD,scott04@example.com,Lake Ricky,Kentucky,Timor-Leste,Home & Kitchen,Water Bottle,10,42.54,425.4,East,Gift Card
+1386,2024-12-15,Angela Cross,brianrice@example.org,Petersonchester,Minnesota,Qatar,Electronics,Bluetooth Speaker,7,166.54,1165.78,North,Credit Card
+1387,2025-10-22,Paul Williams,terri25@example.com,West David,Texas,Moldova,Electronics,Laptop Stand,3,97.86,293.58,West,Credit Card
+1388,2026-01-07,Frederick King,brandon64@example.com,Justinmouth,Michigan,Saint Vincent and the Grenadines,Home & Kitchen,Water Bottle,7,119.7,837.9,Central,Gift Card
+1389,2024-12-02,Spencer Rodriguez,ericmarquez@example.com,Kaylafort,Utah,Wallis and Futuna,Home & Kitchen,Water Bottle,8,129.1,1032.8,West,Gift Card
+1390,2025-11-14,Angela Gonzales,pduran@example.net,Deannaburgh,New York,Chile,Sporting Goods,Resistance Bands,3,103.62,310.86,West,Gift Card
+1391,2024-09-09,Kristen Gray,lorihurst@example.com,Lake Amyland,Rhode Island,Slovenia,Office Supplies,Ballpoint Pens,9,28.01,252.09,South,Gift Card
+1392,2025-05-27,Andrew Murphy,arthurlynch@example.org,Jenniferhaven,Georgia,Ethiopia,Sporting Goods,Yoga Mat,3,189.08,567.24,East,Credit Card
+1393,2025-11-17,Ryan Ibarra,johnsonsamantha@example.net,New Cesarfurt,New Hampshire,Lebanon,Books,Puzzle Book,2,28.56,57.12,Central,PayPal
+1394,2025-08-22,Andrea Coleman,joshuaking@example.net,Josechester,Arkansas,Sweden,Electronics,Webcam,3,27.95,83.85,East,PayPal
+1395,2025-09-10,Sherry Barker,nmorrison@example.com,North Darlenemouth,Kansas,Norway,Home & Kitchen,Blender,8,10.45,83.6,South,Debit Card
+1396,2025-10-27,Jesus Shaw,morgan69@example.net,Mcneilhaven,North Carolina,Singapore,Books,Puzzle Book,1,187.67,187.67,East,PayPal
+1397,2024-12-09,Melissa Brown,timothy27@example.org,Maryberg,Kentucky,Honduras,Office Supplies,Notebook,8,5.4,43.2,Central,PayPal
+1398,2025-02-03,Shannon Downs,lpage@example.com,East Marie,Tennessee,Czech Republic,Electronics,Wireless Mouse,7,98.82,691.74,East,Bank Transfer
+1399,2025-10-25,David Bradley,hernandezdaniel@example.net,Johnsonburgh,Oregon,Cote d'Ivoire,Sporting Goods,Water Bottle,7,97.66,683.62,Central,Debit Card
+1400,2026-08-06,Kayla Williams,garymartinez@example.org,East Jerrytown,Alaska,Bahrain,Office Supplies,Ballpoint Pens,8,153.52,1228.16,West,Debit Card
+1401,2026-01-05,Jeffrey Wilson,romerocrystal@example.net,Espinozaville,Alabama,Mexico,Home & Kitchen,Coffee Mug,10,134.57,1345.7,West,Gift Card
+1402,2024-10-18,Jake Robles,bryan38@example.com,Debraland,Pennsylvania,Malawi,Office Supplies,Sticky Notes,6,110.48,662.88,West,PayPal
+1403,2026-02-20,Desiree Logan,jamesparker@example.net,Marilynville,Arizona,Afghanistan,Electronics,Bluetooth Speaker,1,116.53,116.53,East,Bank Transfer
+1404,2025-01-10,Alice Conley,amoon@example.com,Sherryshire,Missouri,Kazakhstan,Electronics,Webcam,2,42.51,85.02,Central,Bank Transfer
+1405,2026-04-19,Steven Williams,qcompton@example.com,Adamsland,Alabama,United Kingdom,Books,Notebook Journal,10,106.73,1067.3,West,Bank Transfer
+1406,2025-12-04,Elizabeth Miller,padillapatricia@example.org,Aaronmouth,Ohio,Gibraltar,Electronics,Wireless Mouse,9,40.04,360.36,North,PayPal
+1407,2024-10-30,Tammy Vargas,nwilliams@example.org,Kendraborough,Nevada,Italy,Office Supplies,Notebook,10,91.61,916.1,Central,Bank Transfer
+1408,2025-09-22,Charles Ferguson,mmoore@example.com,New Jimchester,Oklahoma,Moldova,Home & Kitchen,Toaster,10,13.76,137.6,North,PayPal
+1409,2025-09-02,Bailey Rice,eharrington@example.com,West Leahchester,Idaho,Guyana,Sporting Goods,Resistance Bands,7,9.68,67.76,Central,PayPal
+1410,2025-07-15,Jesse Bennett,davidharding@example.org,Ibarrastad,New Jersey,Thailand,Sporting Goods,Water Bottle,2,27.35,54.7,North,Bank Transfer
+1411,2026-07-23,Kristin Salas,fsmith@example.net,Port Sherryshire,Mississippi,Vietnam,Office Supplies,Desk Organizer,3,40.61,121.83,North,Debit Card
+1412,2024-11-27,Joel Rogers,teresa17@example.com,Carterland,Texas,San Marino,Home & Kitchen,Toaster,3,16.48,49.44,East,Debit Card
+1413,2024-11-26,Lance Bowers,weaverlaura@example.net,West Christopher,Virginia,Nauru,Electronics,Wireless Mouse,5,81.03,405.15,East,Debit Card
+1414,2025-06-08,Derek Martin,lcook@example.org,Brownview,Washington,Saint Martin,Sporting Goods,Water Bottle,5,78.22,391.1,North,Credit Card
+1415,2025-05-12,Ashley Spencer,nathan05@example.com,North Megan,Georgia,Brunei Darussalam,Office Supplies,Notebook,10,119.27,1192.7,West,Bank Transfer
+1416,2026-04-27,Ronald Page,hurleybrandon@example.net,Robinsonmouth,Nebraska,Falkland Islands (Malvinas),Books,Puzzle Book,2,57.5,115.0,East,Gift Card
+1417,2026-07-13,Daniel Taylor,gbraun@example.org,Paigeview,Alabama,Azerbaijan,Books,Puzzle Book,2,99.4,198.8,West,Debit Card
+1418,2024-10-22,Theresa Montoya,eugenegreen@example.com,North Derek,Nebraska,Barbados,Electronics,USB-C Cable,9,192.87,1735.83,North,Debit Card
+1419,2025-05-29,Tammy Norton,adam10@example.com,North Darrenstad,Alabama,New Zealand,Books,Planner,5,115.8,579.0,West,Credit Card
+1420,2024-12-26,Robert Zavala,edwardsronald@example.net,Lake Michaelmouth,Arkansas,Swaziland,Books,Planner,3,77.78,233.34,South,Debit Card
+1421,2025-10-08,Andrew Jones,rwheeler@example.org,South Jonathanland,North Carolina,Montserrat,Books,Puzzle Book,9,93.08,837.72,North,Gift Card
+1422,2026-03-14,Erin Carter,laurenboyd@example.com,Port Meredith,Minnesota,Bulgaria,Books,Sketchbook,3,5.1,15.3,West,PayPal
+1423,2025-10-27,John Wilson,chunglaura@example.net,South James,Maryland,Sudan,Books,Sketchbook,7,199.84,1398.88,South,Bank Transfer
+1424,2025-09-15,Randy Ayala,scottbrandon@example.com,Walkerburgh,California,Lao People's Democratic Republic,Books,Sketchbook,1,36.47,36.47,Central,Bank Transfer
+1425,2026-06-01,Stephen Gibbs,samuel83@example.com,South Alyssa,Montana,Tokelau,Electronics,USB-C Cable,2,82.07,164.14,North,Debit Card
+1426,2025-03-05,Amanda Patterson,briannarobinson@example.net,Patriciaside,North Carolina,Congo,Books,Sketchbook,7,46.11,322.77,Central,PayPal
+1427,2025-09-21,Emily Perez,richard28@example.org,Matthewmouth,New Hampshire,Vanuatu,Home & Kitchen,Blender,8,58.23,465.84,East,PayPal
+1428,2025-03-08,Ian Harvey,christopher62@example.org,Lake Makayla,Rhode Island,Antigua and Barbuda,Office Supplies,Sticky Notes,10,69.04,690.4,South,Credit Card
+1429,2025-09-17,Ralph Rodriguez,tfuller@example.net,Lake Veronicaville,Iowa,Bolivia,Books,Puzzle Book,1,180.77,180.77,South,Gift Card
+1430,2026-07-14,Julie Romero MD,thomaslinda@example.net,Flemington,Utah,Reunion,Books,Puzzle Book,7,109.93,769.51,North,Bank Transfer
+1431,2024-12-25,Jennifer Oliver,lesliegillespie@example.com,Lake Gregorytown,Colorado,Papua New Guinea,Electronics,Laptop Stand,2,73.82,147.64,West,Bank Transfer
+1432,2024-11-24,Erik Leon,monica00@example.org,Maloneton,Colorado,Ghana,Home & Kitchen,Toaster,3,168.62,505.86,North,Credit Card
+1433,2024-11-07,Nathan White,tammy94@example.com,Antonioport,Arizona,Zimbabwe,Sporting Goods,Water Bottle,4,91.68,366.72,South,Credit Card
+1434,2026-04-20,Jeremy Lee,stevenpierce@example.com,Dawnbury,Texas,Sao Tome and Principe,Home & Kitchen,Blender,4,22.53,90.12,Central,PayPal
+1435,2026-04-16,William Roberts,taramejia@example.org,Lake Phyllis,Delaware,Afghanistan,Office Supplies,Notebook,8,193.61,1548.88,North,PayPal
+1436,2025-03-08,Andre Lewis,hunterholly@example.com,North Amyville,Iowa,Palau,Sporting Goods,Jump Rope,4,6.38,25.52,West,Credit Card
+1437,2025-04-21,Stephanie Moyer,michael35@example.net,Dwaynestad,Missouri,Barbados,Home & Kitchen,Water Bottle,9,101.32,911.88,Central,Debit Card
+1438,2024-09-11,John Shepard,schneiderraymond@example.com,North Amymouth,New Mexico,Estonia,Books,Cookbook,10,39.22,392.2,Central,Debit Card
+1439,2024-09-19,Dana Mendoza,heather23@example.net,New Melanie,Maryland,Mozambique,Electronics,Bluetooth Speaker,5,187.03,935.15,South,Bank Transfer
+1440,2026-01-10,Dr. Alicia Long,kbennett@example.com,Alanburgh,South Dakota,Guernsey,Home & Kitchen,Cutting Board,1,198.42,198.42,Central,Bank Transfer
+1441,2026-04-15,Daniel Gray,david62@example.com,South Amandaburgh,Pennsylvania,Bahamas,Home & Kitchen,Water Bottle,8,5.37,42.96,West,Credit Card
+1442,2025-11-19,Laura Maxwell,kristinaparker@example.org,North Joton,Oregon,Armenia,Home & Kitchen,Toaster,7,58.43,409.01,Central,Gift Card
+1443,2025-12-01,Sara Williams,adamduran@example.net,Dixonbury,Alabama,Canada,Sporting Goods,Water Bottle,9,153.0,1377.0,South,Credit Card
+1444,2026-05-27,James Wallace,christinasmith@example.net,Susanmouth,Michigan,Saudi Arabia,Home & Kitchen,Toaster,9,92.52,832.68,North,Gift Card
+1445,2026-05-20,Rachel Daniels,meredith21@example.org,Collinsfurt,Arizona,Djibouti,Office Supplies,Desk Organizer,2,176.61,353.22,North,Debit Card
+1446,2026-07-15,Michael Khan,dyerdonald@example.com,Abigailland,Kentucky,Kyrgyz Republic,Sporting Goods,Yoga Mat,4,43.38,173.52,East,PayPal
+1447,2026-08-06,Melissa Martinez,zwilson@example.com,East Jennifer,Oklahoma,Albania,Electronics,Wireless Mouse,1,98.58,98.58,North,Bank Transfer
+1448,2024-12-28,Tyler Garcia,carlosmeadows@example.net,New Ashleyfort,Washington,Albania,Home & Kitchen,Blender,4,26.02,104.08,South,PayPal
+1449,2026-01-01,Jessica Mejia,xlewis@example.com,Lake Briannamouth,Oregon,San Marino,Electronics,USB-C Cable,9,159.84,1438.56,North,Bank Transfer
+1450,2025-07-23,Carol Vazquez,chawkins@example.net,Port Victoriamouth,Kansas,Lesotho,Books,Puzzle Book,2,126.93,253.86,Central,Credit Card
+1451,2025-09-13,Lindsey Robinson,jfranklin@example.net,Nolanhaven,Louisiana,Greenland,Electronics,Wireless Mouse,1,78.58,78.58,North,Debit Card
+1452,2026-07-21,Anthony Davis,garywebster@example.org,North Gregoryborough,South Carolina,French Polynesia,Electronics,Laptop Stand,1,63.78,63.78,West,Credit Card
+1453,2025-09-14,Sara Perez,briandavis@example.com,Archerborough,Washington,Bulgaria,Electronics,Wireless Mouse,9,15.17,136.53,West,Gift Card
+1454,2026-06-24,Nicole Jones,barbara30@example.net,Lake Courtney,Alabama,Brunei Darussalam,Electronics,Webcam,7,50.45,353.15,Central,Bank Transfer
+1455,2024-09-13,Anthony Giles,jefferyanderson@example.net,Jimenezberg,Vermont,Turkey,Electronics,Laptop Stand,7,95.51,668.57,West,Bank Transfer
+1456,2024-11-01,Cory Roach,wesleybutler@example.org,Kingborough,Alabama,Pitcairn Islands,Books,Notebook Journal,6,131.92,791.52,North,Gift Card
+1457,2026-08-07,Mike Larson,wbryant@example.com,New Amandaberg,Wyoming,Barbados,Books,Sketchbook,10,42.52,425.2,North,Credit Card
+1458,2025-12-30,Wanda Davis,harrisonnicholas@example.net,Port Shirleyshire,West Virginia,Zimbabwe,Books,Notebook Journal,10,158.93,1589.3,South,Bank Transfer
+1459,2025-09-10,Richard Baker,carl66@example.org,New Christopher,Illinois,Wallis and Futuna,Office Supplies,Ballpoint Pens,5,74.29,371.45,West,Bank Transfer
+1460,2024-11-12,Mr. Jacob Grant,tanya66@example.com,South Jesusfurt,Georgia,Belize,Sporting Goods,Resistance Bands,4,31.84,127.36,North,Credit Card
+1461,2025-10-08,Heidi Brown,kimberly44@example.net,South Tammyfurt,Illinois,Poland,Office Supplies,Desk Organizer,10,89.98,899.8,East,PayPal
+1462,2025-03-29,Michelle Bradley,alan96@example.org,Lopezburgh,Missouri,Burkina Faso,Books,Cookbook,3,33.73,101.19,East,Bank Transfer
+1463,2025-07-01,Ann Schmitt,javier62@example.net,Shelleyside,Vermont,Gibraltar,Home & Kitchen,Blender,6,194.19,1165.14,Central,Bank Transfer
+1464,2025-02-28,Michael Horn,fergusontrevor@example.net,Lake Cindychester,Georgia,Northern Mariana Islands,Office Supplies,Stapler,4,103.88,415.52,Central,Credit Card
+1465,2025-02-09,Robert Miller,mbaker@example.net,Lindaberg,Washington,Finland,Sporting Goods,Water Bottle,4,195.41,781.64,South,Credit Card
+1466,2026-07-11,Chelsea Diaz,diazjoe@example.org,Stacyton,Vermont,Dominican Republic,Home & Kitchen,Cutting Board,8,140.47,1123.76,West,Bank Transfer
+1467,2024-10-13,Holly Barnett,xsullivan@example.net,Mitchellmouth,Wyoming,Saint Lucia,Home & Kitchen,Water Bottle,10,192.79,1927.9,Central,PayPal
+1468,2025-05-30,Megan Porter,tmorales@example.net,Jennifermouth,Illinois,Guyana,Sporting Goods,Water Bottle,3,25.44,76.32,North,Gift Card
+1469,2026-07-25,Justin Ritter,phillip98@example.com,South Jasonview,Florida,Belgium,Office Supplies,Stapler,4,140.17,560.68,West,Bank Transfer
+1470,2024-12-25,Alex Wolfe,armstrongsara@example.net,Williammouth,Idaho,Senegal,Office Supplies,Notebook,8,148.23,1185.84,East,Gift Card
+1471,2025-06-05,Richard Watson,csanders@example.org,Port Sandratown,New Jersey,Trinidad and Tobago,Office Supplies,Sticky Notes,3,166.08,498.24,North,PayPal
+1472,2026-08-04,Jacob Love,bakerpaul@example.com,Lake Stephanieside,Pennsylvania,Congo,Electronics,Wireless Mouse,6,10.84,65.04,North,Debit Card
+1473,2025-02-15,Teresa Velasquez,kimberly43@example.net,South Ashleybury,Texas,Sierra Leone,Home & Kitchen,Toaster,4,128.1,512.4,East,Credit Card
+1474,2025-07-18,Terry Mckee,fergusongina@example.org,Bentleystad,Hawaii,Cambodia,Electronics,Bluetooth Speaker,4,60.39,241.56,South,PayPal
+1475,2026-06-30,Nicholas Griffin,lucas35@example.net,Jocelynburgh,Nevada,Tuvalu,Office Supplies,Desk Organizer,9,52.95,476.55,South,Credit Card
+1476,2026-06-11,Debbie Richard,fwilliams@example.org,Port Deborah,Utah,Anguilla,Office Supplies,Desk Organizer,2,9.08,18.16,South,Gift Card
+1477,2026-01-05,Glenn Harmon,jeffreywallace@example.com,New Russell,Utah,Gibraltar,Electronics,USB-C Cable,4,64.48,257.92,South,PayPal
+1478,2025-06-11,Aaron Ramirez,brewerbrandon@example.net,Lisamouth,Ohio,Bahrain,Home & Kitchen,Cutting Board,9,195.52,1759.68,Central,Gift Card
+1479,2024-09-04,Erika Stone,johnsonsamantha@example.com,Lake David,Maryland,Colombia,Electronics,Wireless Mouse,3,177.12,531.36,South,Debit Card
+1480,2025-04-08,Theresa Wilson,munozjeremy@example.net,Port Samanthafurt,North Dakota,Sri Lanka,Office Supplies,Ballpoint Pens,7,140.39,982.73,East,Bank Transfer
+1481,2025-11-19,Wyatt Kerr,davidgray@example.com,Jennahaven,Wyoming,India,Sporting Goods,Resistance Bands,1,153.79,153.79,Central,Debit Card
+1482,2024-12-24,Lindsay Lopez,wbowers@example.org,Tammystad,Texas,Pitcairn Islands,Books,Sketchbook,3,68.89,206.67,North,PayPal
+1483,2025-01-20,Christopher Bowman,nperez@example.org,North Justin,New Mexico,Portugal,Office Supplies,Ballpoint Pens,10,177.73,1777.3,South,Credit Card
+1484,2026-01-06,Sandra Casey,davidhenderson@example.org,Teresafort,Montana,Bermuda,Sporting Goods,Jump Rope,2,37.64,75.28,West,Bank Transfer
+1485,2026-06-12,Judy Dixon,ylawson@example.org,Port Melissa,Missouri,Argentina,Home & Kitchen,Toaster,9,95.52,859.68,East,PayPal
+1486,2024-10-29,Christopher Garcia DDS,patriciagrant@example.net,Lake Christopher,New York,Papua New Guinea,Books,Puzzle Book,8,97.37,778.96,Central,Gift Card
+1487,2026-03-21,Tammy Gill,kimberly73@example.com,Molinaberg,Georgia,Cote d'Ivoire,Books,Notebook Journal,4,47.8,191.2,South,Gift Card
+1488,2026-08-04,Vickie Haas,stephaniegillespie@example.net,Lake Danielport,Kentucky,Cape Verde,Office Supplies,Sticky Notes,4,64.66,258.64,West,Bank Transfer
+1489,2025-04-28,Shannon Knight DDS,gregorymullen@example.com,South Isaacmouth,Indiana,Holy See (Vatican City State),Office Supplies,Desk Organizer,5,112.35,561.75,South,Credit Card
+1490,2025-12-10,Dana Prince,plin@example.org,New Brianfurt,Utah,South Africa,Home & Kitchen,Toaster,9,73.55,661.95,Central,Credit Card
+1491,2025-08-12,David Washington,jermaine84@example.org,Eddieland,Iowa,Singapore,Sporting Goods,Jump Rope,10,70.58,705.8,West,Gift Card
+1492,2025-05-26,Anthony Mueller,uperez@example.com,Paulmouth,Washington,Falkland Islands (Malvinas),Sporting Goods,Running Shorts,6,161.87,971.22,East,PayPal
+1493,2026-03-19,Fernando Carroll,sharonkeller@example.com,South Tiffanyview,California,Belarus,Sporting Goods,Yoga Mat,3,91.12,273.36,East,Credit Card
+1494,2025-10-05,Gloria Patterson,hudsonellen@example.net,Vargasborough,Pennsylvania,Gibraltar,Home & Kitchen,Coffee Mug,5,169.3,846.5,Central,Bank Transfer
+1495,2025-07-13,Robert Brown PhD,andrewjackson@example.org,North Cindyfort,Connecticut,Burkina Faso,Electronics,USB-C Cable,4,24.18,96.72,North,PayPal
+1496,2026-02-01,Eric Everett,karenjordan@example.net,Fordshire,Tennessee,Korea,Electronics,Webcam,4,70.07,280.28,East,PayPal
+1497,2025-06-10,Kelly Lewis,ronaldbarry@example.org,Port Carolynburgh,Florida,Kazakhstan,Home & Kitchen,Blender,4,142.59,570.36,South,Bank Transfer
+1498,2025-12-07,Alyssa Haley,awong@example.com,Port Dana,Indiana,Wallis and Futuna,Home & Kitchen,Coffee Mug,5,59.95,299.75,East,Gift Card
+1499,2025-11-22,Sydney Steele,dariusdavis@example.com,Kyletown,North Carolina,Peru,Sporting Goods,Jump Rope,1,97.03,97.03,Central,Debit Card
+1500,2026-01-30,Frances Hall,brandonmartinez@example.org,Meganstad,New York,Sri Lanka,Sporting Goods,Resistance Bands,4,146.04,584.16,South,Gift Card
+1501,2025-05-21,Kristine Bryant DVM,dsmith@example.org,South Tammy,New Jersey,Indonesia,Office Supplies,Ballpoint Pens,10,158.26,1582.6,West,Gift Card
+1502,2025-03-29,Pamela Crawford,ashley97@example.com,South Lisafurt,Minnesota,Japan,Home & Kitchen,Coffee Mug,6,169.92,1019.52,West,Gift Card
+1503,2026-01-04,Scott Johnson,usanchez@example.net,South James,Pennsylvania,Saint Vincent and the Grenadines,Office Supplies,Sticky Notes,8,171.31,1370.48,North,PayPal
+1504,2025-05-27,Jeffery Lopez,halexander@example.net,Derrickfurt,Iowa,Gibraltar,Office Supplies,Ballpoint Pens,3,64.58,193.74,North,Gift Card
+1505,2025-01-15,Linda Ball,michealrodriguez@example.net,South Robert,Indiana,Japan,Home & Kitchen,Blender,4,86.72,346.88,West,Bank Transfer
+1506,2025-03-25,Dr. Lisa Hendricks,cheryl54@example.com,Wrightmouth,Wisconsin,Estonia,Home & Kitchen,Blender,10,9.52,95.2,North,Debit Card
+1507,2026-05-19,Dorothy Walker,kristen49@example.org,Hudsonshire,Kansas,Sao Tome and Principe,Office Supplies,Desk Organizer,10,127.81,1278.1,Central,Bank Transfer
+1508,2025-11-05,Theresa Green,kmitchell@example.com,Bakerhaven,Wisconsin,Philippines,Books,Puzzle Book,7,44.81,313.67,West,Credit Card
+1509,2026-04-21,Carolyn Walker,vincent29@example.net,Cummingsborough,Oregon,Paraguay,Books,Puzzle Book,4,97.57,390.28,East,Bank Transfer
+1510,2026-04-07,Sonya Aguilar,cory21@example.org,Andersonburgh,Delaware,Tokelau,Sporting Goods,Water Bottle,2,38.42,76.84,Central,Debit Card
+1511,2025-08-02,Gabriel Lam,james65@example.com,Mcbrideberg,Wyoming,Brunei Darussalam,Electronics,Webcam,8,10.22,81.76,South,Credit Card
+1512,2024-09-14,Eric Knight,patrick12@example.net,New Brian,Alaska,Cambodia,Sporting Goods,Water Bottle,4,50.43,201.72,Central,Credit Card
+1513,2026-06-04,Ashley Maxwell,jessicamurray@example.com,Allisonfurt,Illinois,Greenland,Sporting Goods,Yoga Mat,6,106.1,636.6,South,PayPal
+1514,2025-10-17,Sara Maynard,farellano@example.net,North Jose,Mississippi,Micronesia,Sporting Goods,Running Shorts,3,197.96,593.88,South,Bank Transfer
+1515,2025-03-24,Garrett Hughes,jonessarah@example.net,Brandonborough,Maine,Tuvalu,Sporting Goods,Running Shorts,2,80.84,161.68,South,Debit Card
+1516,2024-12-30,Brooke Lambert,arthurwright@example.com,Carterview,Nebraska,Cote d'Ivoire,Office Supplies,Desk Organizer,7,164.48,1151.36,West,Debit Card
+1517,2025-12-10,David Hayes,sgordon@example.net,Harringtonside,Alaska,Antigua and Barbuda,Books,Cookbook,5,119.55,597.75,Central,Gift Card
+1518,2025-09-25,Tiffany Edwards,ashleyramirez@example.net,East Olivialand,Tennessee,Panama,Home & Kitchen,Cutting Board,1,198.25,198.25,West,Credit Card
+1519,2026-07-29,Dustin Owens,victoriaturner@example.com,East Jeremystad,Arkansas,Central African Republic,Sporting Goods,Jump Rope,4,107.53,430.12,Central,Gift Card
+1520,2024-12-14,Terry Henderson,howard52@example.org,East Abigail,Georgia,Nigeria,Sporting Goods,Running Shorts,10,12.61,126.1,North,PayPal
+1521,2026-03-20,Alan Rivera,lewisnatalie@example.org,East Jameschester,New Jersey,Kazakhstan,Sporting Goods,Water Bottle,5,81.25,406.25,South,Gift Card
+1522,2024-10-06,Meagan Patterson,adiaz@example.com,Thomasfort,South Carolina,New Zealand,Office Supplies,Notebook,10,147.97,1479.7,West,Gift Card
+1523,2025-04-28,Danielle Goodman,joshuawood@example.org,East Reneeshire,Oklahoma,Sierra Leone,Office Supplies,Ballpoint Pens,2,81.73,163.46,North,Debit Card
+1524,2025-02-22,David Robinson DDS,brandonfernandez@example.com,Port Bonnietown,Colorado,Korea,Office Supplies,Desk Organizer,9,61.91,557.19,North,Debit Card
+1525,2026-01-24,Mary Anderson,ibarrabrian@example.net,Hendricksview,Texas,Turks and Caicos Islands,Sporting Goods,Running Shorts,9,28.63,257.67,East,Credit Card
+1526,2025-09-21,Tina Decker,smay@example.com,Mallorychester,Connecticut,Nigeria,Electronics,Webcam,6,84.96,509.76,South,PayPal
+1527,2026-03-16,Shannon Frost,hughesdanielle@example.org,Moorefort,South Dakota,Cameroon,Office Supplies,Ballpoint Pens,1,95.11,95.11,North,Gift Card
+1528,2025-04-23,Amy Moore,langbrenda@example.net,Paulside,Maine,Rwanda,Sporting Goods,Water Bottle,7,171.87,1203.09,West,Credit Card
+1529,2025-02-20,Nancy Valentine,mwright@example.com,Port Jacobberg,Colorado,Benin,Electronics,USB-C Cable,2,143.26,286.52,South,PayPal
+1530,2026-08-03,Jimmy Palmer,heidihaas@example.net,Aguirreton,Texas,United States Virgin Islands,Sporting Goods,Running Shorts,8,18.3,146.4,Central,Debit Card
+1531,2026-05-31,Jordan Williams,ccarter@example.net,New Edward,Connecticut,Namibia,Sporting Goods,Resistance Bands,8,164.97,1319.76,South,Debit Card
+1532,2026-07-29,Melissa Thompson,jill17@example.org,East Douglas,New York,Yemen,Electronics,Webcam,2,39.55,79.1,North,Bank Transfer
+1533,2025-05-28,Daniel Gibson,andrewvincent@example.org,North Nicholas,Missouri,Philippines,Sporting Goods,Resistance Bands,2,135.91,271.82,North,PayPal
+1534,2025-04-09,Leslie Lucas,reginasingh@example.org,East Theresa,Maine,Gabon,Office Supplies,Sticky Notes,6,39.69,238.14,North,Bank Transfer
+1535,2025-07-07,Alicia Shaw,lromero@example.com,West Stevenburgh,Alabama,Tokelau,Office Supplies,Sticky Notes,1,168.11,168.11,Central,Credit Card
+1536,2025-05-18,Pamela Cohen,salazarnancy@example.org,Crawfordburgh,Montana,Japan,Sporting Goods,Water Bottle,8,15.21,121.68,North,Credit Card
+1537,2025-11-24,Travis Harper,robert42@example.com,Wellsburgh,Hawaii,United States Minor Outlying Islands,Sporting Goods,Resistance Bands,4,78.05,312.2,South,Debit Card
+1538,2025-05-07,Jason Blackwell,amy29@example.org,Lake Miguelburgh,Georgia,Nauru,Electronics,Wireless Mouse,7,10.44,73.08,North,PayPal
+1539,2025-03-14,Thomas Friedman,jrobinson@example.net,Leslieshire,Montana,Djibouti,Office Supplies,Stapler,4,191.95,767.8,North,Debit Card
+1540,2025-07-02,Nathan Moore,njackson@example.net,Elizabethburgh,Arizona,Jersey,Office Supplies,Stapler,7,104.93,734.51,East,PayPal
+1541,2025-05-20,David Robertson,colton31@example.org,North Josephside,Iowa,Romania,Books,Planner,10,45.38,453.8,Central,Gift Card
+1542,2026-05-05,Martin Thompson,clintonpoole@example.org,Karahaven,Texas,United States Minor Outlying Islands,Sporting Goods,Yoga Mat,4,46.68,186.72,East,PayPal
+1543,2026-05-25,Kimberly Kane,znichols@example.com,North Kathrynville,North Dakota,Greece,Office Supplies,Stapler,7,132.52,927.64,North,Gift Card
+1544,2025-02-25,Jean Zhang,marynunez@example.org,Thompsonhaven,New York,Kenya,Office Supplies,Sticky Notes,4,17.86,71.44,East,Bank Transfer
+1545,2025-11-27,Dr. Joseph Parsons,slittle@example.com,Kimberlyville,Rhode Island,Jordan,Home & Kitchen,Coffee Mug,2,177.65,355.3,West,PayPal
+1546,2026-01-29,Matthew Rodriguez,jennifergraham@example.org,North James,Alaska,Gambia,Books,Puzzle Book,2,143.93,287.86,Central,Debit Card
+1547,2026-01-04,Christopher King,laurarodriguez@example.net,Paceshire,Wyoming,Tokelau,Home & Kitchen,Coffee Mug,10,68.24,682.4,West,Debit Card
+1548,2026-01-11,John Gilbert,marciasullivan@example.net,Barbarahaven,Connecticut,Pakistan,Home & Kitchen,Cutting Board,6,195.7,1174.2,West,Credit Card
+1549,2024-12-13,Ashley Dunn,robinsonryan@example.com,Lake Haleyburgh,Virginia,Afghanistan,Home & Kitchen,Coffee Mug,10,182.85,1828.5,West,Gift Card
+1550,2024-10-02,Craig Martin,james63@example.org,West Crystalmouth,Idaho,Faroe Islands,Books,Planner,9,119.55,1075.95,North,Debit Card
+1551,2025-02-12,Cynthia Mckinney,angela26@example.net,Lake Kimberly,Wyoming,New Zealand,Electronics,Webcam,2,65.22,130.44,West,Debit Card
+1552,2024-10-02,Joseph Reynolds,pavila@example.org,Port Angela,Indiana,Turkmenistan,Books,Notebook Journal,1,31.81,31.81,West,PayPal
+1553,2026-05-17,Janice Clarke,jasonwebb@example.net,New Matthewville,South Dakota,Mauritius,Office Supplies,Notebook,7,44.85,313.95,North,Debit Card
+1554,2026-06-16,Patricia Thompson,bgarcia@example.net,Tammyville,Alabama,Belarus,Books,Puzzle Book,6,31.17,187.02,East,Credit Card
+1555,2025-01-03,Raven Harris,jenniferhernandez@example.net,West Rachael,New Jersey,Saint Pierre and Miquelon,Books,Puzzle Book,5,151.35,756.75,South,PayPal
+1556,2025-10-30,Kelsey Nguyen,sullivanpaula@example.com,Daviston,Nevada,Saudi Arabia,Home & Kitchen,Cutting Board,4,110.16,440.64,South,Debit Card
+1557,2025-11-20,Kevin Smith,chaselisa@example.org,New Davidmouth,Nebraska,Brazil,Books,Puzzle Book,9,67.71,609.39,West,Credit Card
+1558,2025-07-20,Ashley Booker,iriley@example.net,New Heather,Minnesota,Panama,Electronics,Laptop Stand,2,190.95,381.9,North,Debit Card
+1559,2025-08-16,Alice Moran,jacquelinebennett@example.net,Fergusonburgh,South Carolina,Trinidad and Tobago,Office Supplies,Notebook,2,38.86,77.72,Central,Debit Card
+1560,2025-05-03,Brenda West,christina99@example.org,Markview,Texas,Jordan,Office Supplies,Ballpoint Pens,2,88.11,176.22,West,PayPal
+1561,2025-11-20,Jeremy Evans,bethfranklin@example.com,Courtneyberg,Wisconsin,Niger,Office Supplies,Notebook,4,87.67,350.68,Central,Debit Card
+1562,2025-06-15,Yolanda Brown,zandrews@example.com,New Adammouth,Maryland,Poland,Home & Kitchen,Blender,10,92.4,924.0,South,PayPal
+1563,2025-12-27,Harold Williamson,richard18@example.org,Danielmouth,Kansas,France,Sporting Goods,Yoga Mat,6,82.65,495.9,South,Gift Card
+1564,2026-04-23,Lori Clark,osbornkelly@example.net,West Kellytown,Rhode Island,Chad,Sporting Goods,Running Shorts,9,123.82,1114.38,West,Debit Card
+1565,2025-12-15,Jennifer Smith,davidclay@example.org,South Donald,New Jersey,Armenia,Sporting Goods,Yoga Mat,7,88.33,618.31,North,PayPal
+1566,2025-06-03,Lance Brown,josephbass@example.com,Port Jeffreyside,Ohio,Montserrat,Books,Cookbook,3,112.8,338.4,South,PayPal
+1567,2025-09-28,Regina Rivera,elizabeth88@example.org,Greenville,Oklahoma,Guatemala,Sporting Goods,Running Shorts,5,93.44,467.2,West,Bank Transfer
+1568,2025-06-18,Alexis Schaefer,akramer@example.org,East Brandonstad,Washington,Iceland,Books,Puzzle Book,2,69.97,139.94,West,Debit Card
+1569,2026-02-24,Kevin Booth,deanna05@example.com,Coltonview,Wyoming,Mongolia,Office Supplies,Notebook,1,7.49,7.49,Central,PayPal
+1570,2025-01-05,Joshua Kirk,ryan90@example.net,Sloantown,Tennessee,British Indian Ocean Territory (Chagos Archipelago),Sporting Goods,Running Shorts,7,188.35,1318.45,East,Gift Card
+1571,2025-09-10,Shawn Lara,rodriguezkaren@example.com,Pamelaville,Arkansas,Djibouti,Sporting Goods,Water Bottle,10,18.88,188.8,North,Credit Card
+1572,2025-03-04,Travis King,longjoshua@example.com,Hansenfurt,Mississippi,Chad,Sporting Goods,Jump Rope,3,42.86,128.58,West,PayPal
+1573,2025-03-25,Charles Strickland,morrismax@example.net,Brennanberg,Massachusetts,Venezuela,Home & Kitchen,Water Bottle,8,128.81,1030.48,East,Credit Card
+1574,2025-06-25,Todd White,riverajason@example.net,Scotttown,Kentucky,Luxembourg,Sporting Goods,Running Shorts,4,52.25,209.0,North,PayPal
+1575,2025-03-30,Elizabeth Roberts,nathan39@example.com,Georgebury,Ohio,Czech Republic,Electronics,Bluetooth Speaker,5,123.05,615.25,South,PayPal
+1576,2025-04-03,Brad Taylor MD,jeffery29@example.org,Lake Johnberg,Texas,Colombia,Office Supplies,Ballpoint Pens,10,190.59,1905.9,South,Credit Card
+1577,2026-07-10,Andrea Love,xyoung@example.net,Lake Tara,New York,Cayman Islands,Electronics,Wireless Mouse,7,82.54,577.78,Central,Credit Card
+1578,2025-06-25,Marvin Dennis,angela58@example.com,East Breanna,Maryland,Chile,Books,Planner,7,37.33,261.31,West,PayPal
+1579,2025-12-29,Micheal Edwards,gwilson@example.com,Richardsonland,New Hampshire,Bangladesh,Home & Kitchen,Water Bottle,9,133.39,1200.51,West,Bank Transfer
+1580,2024-09-27,Kendra Walsh,kyle14@example.com,Parkerfort,Iowa,Serbia,Home & Kitchen,Toaster,2,26.3,52.6,Central,PayPal
+1581,2025-05-12,Raymond Evans,daniel71@example.com,Jacquelineshire,New Jersey,Cook Islands,Office Supplies,Desk Organizer,4,186.34,745.36,West,PayPal
+1582,2025-02-24,Lindsey Johnson,tracyferguson@example.org,North Alyssa,Nebraska,Belize,Electronics,Bluetooth Speaker,8,5.3,42.4,North,Gift Card
+1583,2026-05-18,Curtis Petersen,ronaldjohnson@example.com,Port Robin,California,Guinea,Books,Puzzle Book,5,147.93,739.65,South,Debit Card
+1584,2026-03-21,John Smith,rwhite@example.org,Huntermouth,Vermont,Gambia,Home & Kitchen,Cutting Board,3,43.6,130.8,South,Bank Transfer
+1585,2025-06-12,Christy Murphy,timothyshaffer@example.net,North Williamville,Minnesota,Jamaica,Electronics,Laptop Stand,10,163.79,1637.9,South,Debit Card
+1586,2026-01-01,Douglas James,mossscott@example.com,New Lisa,Pennsylvania,Venezuela,Electronics,Bluetooth Speaker,4,55.56,222.24,West,Gift Card
+1587,2024-10-04,Daniel Foster,pamela64@example.com,New Brianashire,Alaska,Portugal,Books,Notebook Journal,3,20.55,61.65,North,Gift Card
+1588,2024-09-13,Kyle Peterson,barbaraschmidt@example.org,Frankland,Ohio,Nepal,Electronics,USB-C Cable,2,71.71,143.42,Central,Debit Card
+1589,2025-06-13,Summer Jackson,peter88@example.com,Aguilarmouth,Hawaii,Monaco,Sporting Goods,Running Shorts,2,6.84,13.68,East,Credit Card
+1590,2026-06-14,Reginald Henry,karen28@example.net,Port Brittanyburgh,Georgia,Barbados,Books,Notebook Journal,2,46.15,92.3,North,Gift Card
+1591,2025-07-06,Monique Lynch,wilkinskevin@example.net,Lake Charlene,New Hampshire,United Arab Emirates,Books,Cookbook,5,186.76,933.8,West,PayPal
+1592,2024-10-16,Garrett Carpenter,ruth45@example.org,Lauraborough,Nevada,Luxembourg,Books,Puzzle Book,6,77.29,463.74,East,PayPal
+1593,2026-02-24,Zachary Hendrix,millerjessica@example.net,East Allisonmouth,Wisconsin,Jordan,Office Supplies,Desk Organizer,7,78.78,551.46,North,PayPal
+1594,2026-04-30,Bradley Sanchez,fflowers@example.com,Barbaratown,West Virginia,South Africa,Home & Kitchen,Coffee Mug,1,94.09,94.09,West,Debit Card
+1595,2025-11-12,Tracy Cortez,marthagriffin@example.net,West Leslieside,Nevada,Uzbekistan,Electronics,Webcam,2,174.45,348.9,East,Debit Card
+1596,2025-06-23,Rodney Brooks,julie80@example.net,Woodwardtown,Wyoming,Taiwan,Home & Kitchen,Toaster,10,138.8,1388.0,West,Bank Transfer
+1597,2025-12-19,Michael Smith,martinezjohn@example.net,North Johnside,Florida,Timor-Leste,Sporting Goods,Resistance Bands,1,197.3,197.3,East,Credit Card
+1598,2025-10-11,Chad Cline,david60@example.net,Lake Amandaside,Connecticut,Togo,Home & Kitchen,Coffee Mug,6,137.19,823.14,South,Bank Transfer
+1599,2025-08-20,Drew Brown,kevinespinoza@example.org,Jonesmouth,Vermont,South Africa,Sporting Goods,Running Shorts,10,159.81,1598.1,East,Gift Card
+1600,2026-03-16,James Morales DVM,robinsonmichael@example.net,Carrollborough,Minnesota,Dominican Republic,Sporting Goods,Yoga Mat,7,62.29,436.03,South,Debit Card
+1601,2026-03-24,Adam Cook,theresa61@example.com,Shannonbury,Colorado,Pakistan,Books,Cookbook,9,11.18,100.62,West,Credit Card
+1602,2025-04-19,James Richards,michaelclarke@example.org,South Kellyfurt,Utah,Nicaragua,Home & Kitchen,Water Bottle,8,37.76,302.08,West,Credit Card
+1603,2024-09-18,Jordan Allen,bwhite@example.org,Barajasfurt,Nebraska,Albania,Sporting Goods,Jump Rope,4,52.44,209.76,South,Credit Card
+1604,2025-04-25,Christopher Miller,jonathan61@example.org,New Yvettemouth,Massachusetts,North Macedonia,Electronics,Laptop Stand,1,36.24,36.24,East,Gift Card
+1605,2026-05-31,Shane Walters,robert40@example.com,North Jacobside,Ohio,Afghanistan,Home & Kitchen,Cutting Board,5,134.85,674.25,North,Debit Card
+1606,2024-11-24,Alejandra Thomas,iclark@example.net,West Cynthiaview,New Jersey,Brazil,Books,Puzzle Book,2,160.12,320.24,East,Debit Card
+1607,2025-09-08,Leslie Bauer,johnstonbarbara@example.org,Simpsonview,Vermont,Saudi Arabia,Books,Cookbook,2,130.57,261.14,West,Gift Card
+1608,2026-05-09,Lisa Sanford,hudsonglen@example.net,Sheenahaven,New Jersey,Serbia,Books,Puzzle Book,4,48.58,194.32,North,PayPal
+1609,2025-03-03,Tyler Rodriguez,mariahwang@example.net,Taylorfort,Delaware,Korea,Electronics,Wireless Mouse,2,71.34,142.68,Central,Debit Card
+1610,2025-02-28,Martin Coleman,mccormickkatherine@example.com,East Kevinborough,Pennsylvania,Macao,Electronics,Webcam,6,29.84,179.04,East,Gift Card
+1611,2026-02-24,Katie Harris,vramos@example.com,Lake Jim,Montana,Finland,Books,Notebook Journal,5,17.06,85.3,Central,Debit Card
+1612,2026-02-25,Ronald Davis,jacobscindy@example.org,Jameschester,Alaska,Colombia,Sporting Goods,Running Shorts,6,155.39,932.34,South,Bank Transfer
+1613,2025-09-20,Gregory Cobb,bradshawcarlos@example.org,North Cheryl,Washington,Palau,Books,Cookbook,4,25.77,103.08,North,Bank Transfer
+1614,2025-05-05,Adam Chang,smithjasmine@example.com,Coryborough,Hawaii,Faroe Islands,Sporting Goods,Water Bottle,3,164.14,492.42,East,Debit Card
+1615,2025-05-16,Sara Day,howelljennifer@example.com,Lake Sandraberg,Wisconsin,Falkland Islands (Malvinas),Sporting Goods,Running Shorts,3,122.28,366.84,South,Credit Card
+1616,2025-09-19,Kevin Moss,yhernandez@example.com,Harrisburgh,Mississippi,Belgium,Books,Sketchbook,5,102.95,514.75,North,PayPal
+1617,2026-08-13,Rebecca Lopez,bakerpamela@example.net,East Robert,Connecticut,Martinique,Books,Puzzle Book,4,101.52,406.08,West,Credit Card
+1618,2026-04-15,Corey Reyes,ygarcia@example.org,South Alexanderside,Montana,Kiribati,Home & Kitchen,Cutting Board,4,170.36,681.44,South,Credit Card
+1619,2026-01-07,Timothy Hernandez,johnsonmatthew@example.org,Barrychester,Washington,Burkina Faso,Office Supplies,Sticky Notes,7,63.31,443.17,South,Credit Card
+1620,2024-10-08,Jason Stephens,smithsteven@example.net,Anthonyville,New York,Ecuador,Books,Puzzle Book,6,87.37,524.22,West,PayPal
+1621,2024-11-25,Kristine Smith,drobinson@example.org,Port Kimberly,Tennessee,Korea,Sporting Goods,Running Shorts,2,107.92,215.84,East,PayPal
+1622,2024-12-21,Dan Hess,paulthomas@example.org,Simpsonburgh,Delaware,Anguilla,Office Supplies,Ballpoint Pens,7,23.97,167.79,East,Bank Transfer
+1623,2026-03-28,Sergio Mckinney,julia17@example.org,New Lindsey,California,Lebanon,Electronics,USB-C Cable,8,132.64,1061.12,Central,Debit Card
+1624,2026-04-19,Eric Russell,mandymalone@example.com,East Michael,Colorado,Oman,Sporting Goods,Running Shorts,5,179.95,899.75,South,Debit Card
+1625,2025-06-04,Christopher Pruitt,karina20@example.net,Kevinmouth,New Mexico,Turks and Caicos Islands,Office Supplies,Stapler,6,146.55,879.3,Central,Credit Card
+1626,2024-12-27,Christine White,leslie32@example.com,Millermouth,Rhode Island,Svalbard & Jan Mayen Islands,Office Supplies,Sticky Notes,7,137.48,962.36,South,Credit Card
+1627,2025-03-25,Tracy Byrd,stacy59@example.net,Danielton,Florida,Botswana,Electronics,USB-C Cable,8,40.02,320.16,North,Credit Card
+1628,2024-11-03,Emma Conrad,jacksonrussell@example.com,Jessicaside,Nebraska,Equatorial Guinea,Books,Sketchbook,10,89.59,895.9,South,Gift Card
+1629,2025-08-03,Shawn Hooper,dmartinez@example.com,North Vincentview,Maryland,Korea,Office Supplies,Stapler,2,51.96,103.92,West,PayPal
+1630,2025-02-23,Crystal Nicholson,daviladaniel@example.org,Cartershire,Florida,Belize,Books,Planner,7,156.28,1093.96,North,Gift Card
+1631,2025-07-03,Jamie Mclaughlin,philliphayden@example.net,Port James,Massachusetts,Denmark,Sporting Goods,Water Bottle,8,76.62,612.96,North,Credit Card
+1632,2025-03-09,Jeffrey Cole,gordondavid@example.net,Floreschester,Idaho,Cameroon,Electronics,Wireless Mouse,8,130.06,1040.48,Central,Debit Card
+1633,2026-01-22,Austin Jackson,vparks@example.org,West Raventown,Indiana,Senegal,Electronics,Webcam,10,197.52,1975.2,West,PayPal
+1634,2025-01-24,Albert Stone,lauramanning@example.com,Allenville,South Carolina,Albania,Electronics,Webcam,3,79.86,239.58,West,PayPal
+1635,2024-08-20,Patricia Carroll,martinezdavid@example.org,New Stephanieland,Missouri,Montenegro,Books,Planner,2,68.41,136.82,Central,Debit Card
+1636,2026-02-19,Samantha Taylor,dharris@example.net,Singhton,Missouri,Algeria,Sporting Goods,Yoga Mat,7,113.42,793.94,Central,Bank Transfer
+1637,2025-09-18,Elizabeth Zhang,bendermichelle@example.net,Castilloview,Missouri,Ecuador,Sporting Goods,Yoga Mat,9,168.23,1514.07,Central,Credit Card
+1638,2024-09-16,Kyle Randall,gabrielle36@example.org,Lake Marymouth,Colorado,Vanuatu,Office Supplies,Stapler,3,173.08,519.24,South,Credit Card
+1639,2024-10-27,Emily Bates,heather58@example.org,Edwardtown,Illinois,North Macedonia,Books,Puzzle Book,6,28.98,173.88,South,Bank Transfer
+1640,2025-02-23,Alexandria Cox,kathryn46@example.com,South Marcshire,Rhode Island,Nepal,Office Supplies,Notebook,2,114.68,229.36,North,Credit Card
+1641,2025-02-17,Michele Boyer,talexander@example.org,North Andreaview,Tennessee,Saint Helena,Electronics,Webcam,5,75.88,379.4,Central,Debit Card
+1642,2024-08-29,Randy Kent,samanthadelgado@example.net,Carlsonport,Alabama,Canada,Sporting Goods,Yoga Mat,4,63.61,254.44,Central,PayPal
+1643,2026-07-21,Andrew Reed,crawfordhaley@example.org,Perezstad,South Dakota,Congo,Books,Puzzle Book,3,117.52,352.56,East,Bank Transfer
+1644,2025-06-14,Timothy Cooper,ssmith@example.org,New Cody,Wyoming,Monaco,Home & Kitchen,Water Bottle,9,104.56,941.04,North,Credit Card
+1645,2026-07-13,Evelyn Dunn,omays@example.org,Michaeltown,Maine,Papua New Guinea,Office Supplies,Stapler,4,32.62,130.48,South,Debit Card
+1646,2026-05-13,Stephen Brown,jefferybaker@example.com,North Christopherside,Kansas,Mali,Books,Cookbook,4,120.39,481.56,East,Debit Card
+1647,2024-11-30,Brandon Koch,jamesstrong@example.net,Jonesland,Florida,Antarctica (the territory South of 60 deg S),Books,Puzzle Book,2,112.21,224.42,East,Gift Card
+1648,2025-12-09,Joseph Brooks,bmoss@example.com,Port Kelsey,Washington,United States Minor Outlying Islands,Office Supplies,Sticky Notes,8,21.22,169.76,East,Gift Card
+1649,2026-07-30,James Williams,diana27@example.com,Port Cynthia,Missouri,Sweden,Office Supplies,Ballpoint Pens,4,18.75,75.0,East,Debit Card
+1650,2026-07-25,Brandon Young,victor34@example.com,West Jimmy,Oklahoma,Italy,Home & Kitchen,Water Bottle,9,122.95,1106.55,West,Debit Card
+1651,2024-10-17,Ms. Carla Stewart MD,margaretbarnett@example.org,Chaveztown,North Carolina,India,Home & Kitchen,Toaster,7,10.04,70.28,Central,Debit Card
+1652,2026-04-29,Jasmine Bell,icisneros@example.com,New Natashachester,Ohio,Kenya,Electronics,USB-C Cable,2,108.63,217.26,Central,Gift Card
+1653,2025-08-26,Rachel Carter,qgallegos@example.org,Lake Jaredtown,Arizona,Isle of Man,Electronics,USB-C Cable,2,75.74,151.48,East,PayPal
+1654,2026-07-31,Jordan Mason,jholder@example.org,West Michelle,Indiana,Gambia,Office Supplies,Notebook,5,6.91,34.55,West,Debit Card
+1655,2024-09-26,Sherry Molina,staceyhernandez@example.com,Bridgesstad,Hawaii,Guinea-Bissau,Sporting Goods,Yoga Mat,2,39.26,78.52,East,Bank Transfer
+1656,2025-02-21,Alicia Ross,laurie11@example.org,Schroederside,Oklahoma,Belgium,Sporting Goods,Yoga Mat,9,73.03,657.27,Central,PayPal
+1657,2025-09-10,Aaron Barnett,kristopherrogers@example.net,Vincenthaven,Idaho,Saint Kitts and Nevis,Books,Sketchbook,10,24.31,243.1,North,Debit Card
+1658,2024-10-04,Laurie Barnes,kaiserrichard@example.org,Melanieville,Arizona,Cocos (Keeling) Islands,Home & Kitchen,Toaster,3,72.3,216.9,Central,Bank Transfer
+1659,2024-10-23,Jacqueline Gonzalez,christopher23@example.org,Lake Richardport,South Carolina,Samoa,Books,Puzzle Book,8,120.49,963.92,East,Credit Card
+1660,2026-07-14,Rodney Allen,craigblair@example.net,Brownton,Illinois,Central African Republic,Books,Planner,3,32.81,98.43,Central,PayPal
+1661,2024-10-02,Ashley Griffin,millerlindsey@example.org,East Kennethfort,Delaware,Dominican Republic,Electronics,USB-C Cable,4,137.24,548.96,West,Gift Card
+1662,2024-11-04,Nicole Lawrence,jgill@example.com,Port Karafurt,Georgia,Senegal,Office Supplies,Sticky Notes,6,160.69,964.14,Central,PayPal
+1663,2026-08-10,Mike Levine,bowenjonathan@example.net,Meganmouth,North Dakota,Greenland,Home & Kitchen,Toaster,9,188.62,1697.58,South,PayPal
+1664,2026-05-14,Lori Jones,vpeterson@example.net,Lake David,New Mexico,Uzbekistan,Electronics,USB-C Cable,7,155.25,1086.75,North,Credit Card
+1665,2024-12-17,Sharon Wallace,ruizkimberly@example.net,Lake Jeremyville,Nebraska,Botswana,Electronics,Bluetooth Speaker,2,37.19,74.38,North,Credit Card
+1666,2025-06-25,Kayla Maxwell,jdaugherty@example.org,Lake Caitlin,Wisconsin,Namibia,Home & Kitchen,Water Bottle,8,162.62,1300.96,North,Gift Card
+1667,2025-11-24,John Hampton,toddmonroe@example.org,Johnsside,Connecticut,United Arab Emirates,Books,Planner,8,102.06,816.48,Central,Credit Card
+1668,2026-06-09,Dustin Smith,kristen78@example.org,East Deniseport,Illinois,South Georgia and the South Sandwich Islands,Sporting Goods,Yoga Mat,10,42.08,420.8,North,Gift Card
+1669,2026-03-02,James Lopez,myersbenjamin@example.com,Arnoldmouth,Kentucky,Indonesia,Books,Sketchbook,4,198.86,795.44,Central,Bank Transfer
+1670,2025-12-18,Robert Fleming,carl91@example.org,Heidiberg,Colorado,Gibraltar,Electronics,Webcam,8,193.1,1544.8,Central,Debit Card
+1671,2024-09-27,Jason Evans,paulsmith@example.org,East Michael,Tennessee,Mali,Office Supplies,Stapler,6,168.67,1012.02,Central,PayPal
+1672,2026-03-01,Brooke Allison,harveymichelle@example.net,West Amber,Maine,Macao,Electronics,Laptop Stand,8,78.91,631.28,East,Credit Card
+1673,2024-10-05,Eric Rodriguez,zburke@example.org,West Micheleton,Georgia,Bolivia,Home & Kitchen,Cutting Board,9,170.89,1538.01,North,PayPal
+1674,2025-05-14,John Diaz,zwolfe@example.net,East Elizabeth,South Carolina,Tokelau,Home & Kitchen,Toaster,5,56.62,283.1,North,Bank Transfer
+1675,2025-04-16,Brandon Smith,wilkinsnicole@example.com,Fisherberg,New York,Madagascar,Sporting Goods,Resistance Bands,5,186.17,930.85,Central,Credit Card
+1676,2026-04-09,Jessica Haley,thomas85@example.com,East Amyland,New Hampshire,United States of America,Sporting Goods,Jump Rope,8,16.2,129.6,North,Bank Transfer
+1677,2025-08-13,Brandi Vargas,vhunter@example.com,Ericton,Wisconsin,Paraguay,Sporting Goods,Water Bottle,5,74.0,370.0,North,PayPal
+1678,2026-04-03,Darren Reyes,kennethcarter@example.net,Kelseychester,Wyoming,Kyrgyz Republic,Office Supplies,Sticky Notes,6,6.72,40.32,West,Gift Card
+1679,2025-07-26,Austin Garcia,gharris@example.com,West Patrickview,Wisconsin,Pakistan,Office Supplies,Stapler,9,105.28,947.52,South,Gift Card
+1680,2025-08-04,Nicole Olson DDS,connorstewart@example.org,Port Jacobmouth,Maine,Swaziland,Electronics,Laptop Stand,1,35.34,35.34,East,Debit Card
+1681,2024-10-10,Ryan Thornton,patrickmartin@example.org,Jordanfurt,Utah,Marshall Islands,Sporting Goods,Running Shorts,6,63.35,380.1,West,Debit Card
+1682,2025-06-08,Jerry Peters,wendy76@example.com,Derekmouth,Tennessee,Uganda,Books,Sketchbook,2,197.92,395.84,West,Debit Card
+1683,2025-05-20,John Jones,sherryclark@example.net,Alvarezberg,Minnesota,Netherlands,Office Supplies,Desk Organizer,7,6.12,42.84,South,Credit Card
+1684,2024-11-17,Jessica Gordon,alawson@example.net,Port Josehaven,Montana,Nauru,Office Supplies,Desk Organizer,1,31.06,31.06,West,PayPal
+1685,2025-12-27,Michael Deleon,jordanreed@example.org,South James,Nebraska,Samoa,Electronics,Bluetooth Speaker,4,189.92,759.68,East,Credit Card
+1686,2024-10-18,Linda Cole,kimberly53@example.net,Robertton,West Virginia,Lebanon,Sporting Goods,Running Shorts,9,101.63,914.67,South,PayPal
+1687,2025-08-18,Kathryn Morgan,erik19@example.net,East Mariehaven,Kentucky,Cameroon,Sporting Goods,Jump Rope,7,30.62,214.34,North,Credit Card
+1688,2026-04-27,Scott Brady,stanleyclark@example.org,East Sherry,Georgia,Liberia,Office Supplies,Notebook,6,102.49,614.94,South,Credit Card
+1689,2024-11-01,Sara Greer,hsimmons@example.com,South Frankport,Hawaii,Nicaragua,Home & Kitchen,Toaster,10,148.79,1487.9,West,Gift Card
+1690,2026-05-25,Dylan Hood,oray@example.org,Gregoryville,Nevada,Zimbabwe,Home & Kitchen,Blender,8,21.1,168.8,West,Debit Card
+1691,2025-10-14,Scott White,roachjulie@example.net,North Wendyview,Idaho,Philippines,Books,Planner,9,41.43,372.87,East,Credit Card
+1692,2025-06-04,Billy Henderson Jr.,hayesnicole@example.org,Port Whitney,Montana,Uzbekistan,Home & Kitchen,Cutting Board,7,43.68,305.76,North,Bank Transfer
+1693,2025-01-06,Amanda Peterson,pughkelly@example.org,East Robert,New Jersey,Cocos (Keeling) Islands,Books,Planner,4,198.54,794.16,Central,Debit Card
+1694,2025-02-19,Kenneth Farrell,rmoore@example.com,Wernerside,Alabama,Mauritius,Office Supplies,Stapler,3,83.24,249.72,East,Debit Card
+1695,2025-01-27,Natalie Avila,jordan25@example.net,Danielbury,West Virginia,Netherlands,Office Supplies,Sticky Notes,1,125.2,125.2,North,Credit Card
+1696,2025-01-29,Christopher Chang,ambermiller@example.net,Port Paulstad,Tennessee,Australia,Sporting Goods,Running Shorts,9,64.75,582.75,South,Debit Card
+1697,2025-03-24,Ruth Brown,chiggins@example.com,Madisonmouth,Hawaii,Micronesia,Home & Kitchen,Toaster,8,16.95,135.6,West,Credit Card
+1698,2025-12-02,Daniel Burns,andrew08@example.net,Turnertown,Nebraska,San Marino,Home & Kitchen,Coffee Mug,5,75.89,379.45,East,Gift Card
+1699,2025-08-14,Jason Pitts,bradleysmith@example.net,New Susanburgh,Rhode Island,Aruba,Office Supplies,Desk Organizer,1,40.43,40.43,North,Credit Card
+1700,2024-12-17,Sue Frank,nicole39@example.org,Jonathonshire,Arizona,Myanmar,Home & Kitchen,Cutting Board,5,97.04,485.2,Central,Credit Card
+1701,2025-01-29,Hannah Lee,glennbernard@example.org,Carlosberg,Mississippi,United Kingdom,Sporting Goods,Resistance Bands,5,189.91,949.55,East,PayPal
+1702,2025-12-07,Scott Brown,veronicacampbell@example.net,East Melissashire,North Carolina,Suriname,Home & Kitchen,Coffee Mug,2,135.43,270.86,Central,Debit Card
+1703,2025-09-27,Melissa Clark,karisanchez@example.org,Melissafurt,Hawaii,Nauru,Home & Kitchen,Blender,6,149.86,899.16,Central,Bank Transfer
+1704,2025-06-25,Joshua Reed,daviddecker@example.com,Christophershire,Arkansas,Kenya,Books,Sketchbook,4,131.79,527.16,South,Bank Transfer
+1705,2026-03-11,Jenna Velez,stephaniewilson@example.org,Moralesland,New Mexico,Kuwait,Sporting Goods,Yoga Mat,2,30.43,60.86,Central,Credit Card
+1706,2025-03-31,Christopher Escobar,xwhite@example.com,New Jamesmouth,Michigan,Nigeria,Electronics,Webcam,4,42.61,170.44,West,Credit Card
+1707,2026-08-08,Casey Foster,warnercory@example.com,Lake Richard,Nevada,Timor-Leste,Electronics,Webcam,10,71.86,718.6,West,Debit Card
+1708,2026-07-14,Chris Farrell,gking@example.org,New Ronaldmouth,Wyoming,Denmark,Books,Planner,1,29.92,29.92,West,Bank Transfer
+1709,2024-09-06,Brooke Harmon,leslie24@example.org,East Janet,California,Guinea,Home & Kitchen,Water Bottle,6,179.5,1077.0,West,Credit Card
+1710,2026-01-05,Heather Stewart,jason21@example.net,West Johnton,North Dakota,Thailand,Sporting Goods,Yoga Mat,8,86.7,693.6,Central,Credit Card
+1711,2025-07-06,Julia Taylor,ijacobs@example.com,Michelleberg,Colorado,Macao,Office Supplies,Ballpoint Pens,5,140.85,704.25,South,PayPal
+1712,2025-09-20,Dawn Yates,isabella81@example.net,Lake Sara,Alabama,Gabon,Electronics,Webcam,1,159.9,159.9,South,Gift Card
+1713,2026-03-05,Mr. Johnathan Reyes,suzannegilmore@example.org,Gomezstad,South Carolina,Western Sahara,Sporting Goods,Jump Rope,9,194.44,1749.96,South,Gift Card
+1714,2024-09-28,Mitchell Wade,hhill@example.com,Jillhaven,Illinois,Switzerland,Books,Puzzle Book,9,156.97,1412.73,West,Bank Transfer
+1715,2026-02-09,Reginald Lyons,ytaylor@example.org,Lake Williamfurt,New Mexico,Brunei Darussalam,Home & Kitchen,Cutting Board,3,5.69,17.07,Central,Debit Card
+1716,2025-12-12,Heidi Bradshaw,jillian19@example.com,New Erik,Idaho,Trinidad and Tobago,Books,Notebook Journal,9,93.8,844.2,Central,PayPal
+1717,2025-05-01,Kim Gomez,tjackson@example.com,New Robert,Pennsylvania,Senegal,Home & Kitchen,Cutting Board,5,143.1,715.5,Central,Credit Card
+1718,2025-02-18,Adam Rosales,laurasanchez@example.com,West Ashleyburgh,Rhode Island,Algeria,Office Supplies,Notebook,1,109.04,109.04,East,Credit Card
+1719,2026-03-17,Mary Foster,awilliams@example.com,West Samanthamouth,Arkansas,Mozambique,Office Supplies,Desk Organizer,3,57.72,173.16,North,Debit Card
+1720,2025-05-09,Austin Huff,smithjesse@example.org,Lake Kathleenshire,Iowa,Ecuador,Office Supplies,Ballpoint Pens,2,5.26,10.52,East,Bank Transfer
+1721,2025-05-16,Manuel Taylor,mary11@example.net,South Melissa,Vermont,Aruba,Home & Kitchen,Blender,2,189.54,379.08,Central,PayPal
+1722,2025-06-20,Joseph Murray,floresjuan@example.org,Guerraton,New Mexico,Jordan,Office Supplies,Sticky Notes,10,62.49,624.9,North,Credit Card
+1723,2026-05-16,Daniel Fox,alex95@example.org,Thompsonview,Nevada,Bermuda,Home & Kitchen,Cutting Board,5,39.45,197.25,North,Bank Transfer
+1724,2025-07-09,Charles Walker,harrismichelle@example.org,Wilsonview,Maine,Rwanda,Books,Notebook Journal,7,189.39,1325.73,East,Bank Transfer
+1725,2024-10-25,Chad Gonzalez,pricejoshua@example.com,Lake Jamesburgh,New Jersey,Latvia,Books,Planner,8,48.01,384.08,East,Debit Card
+1726,2025-12-12,Ivan Tapia,hendersonheather@example.com,Hectorton,Louisiana,Turkmenistan,Books,Puzzle Book,3,91.97,275.91,West,PayPal
+1727,2025-06-27,Garrett Peterson,fsmith@example.com,East Kevin,Idaho,Armenia,Office Supplies,Sticky Notes,2,101.7,203.4,West,Debit Card
+1728,2026-05-24,Daniel Parker,christian72@example.org,Michaelmouth,Illinois,Macao,Office Supplies,Notebook,10,100.64,1006.4,South,PayPal
+1729,2026-04-12,Joan Hodges,martinmorgan@example.net,Juliefurt,Wisconsin,Burundi,Electronics,USB-C Cable,3,177.61,532.83,West,Bank Transfer
+1730,2025-06-19,Diana Mcdonald,zacharygross@example.com,Lake Alexandertown,Rhode Island,Guadeloupe,Office Supplies,Stapler,3,19.04,57.12,South,Gift Card
+1731,2025-01-31,Lori Edwards,greg64@example.org,Kimberlytown,Arizona,Mozambique,Sporting Goods,Yoga Mat,9,31.76,285.84,North,Bank Transfer
+1732,2026-03-11,Billy Powers,torresmeghan@example.net,Mclaughlinport,Iowa,Korea,Electronics,Laptop Stand,7,9.03,63.21,North,Credit Card
+1733,2025-08-22,Deborah Lewis,fosternicholas@example.net,Bridgesstad,Nebraska,Equatorial Guinea,Office Supplies,Notebook,2,57.18,114.36,Central,Credit Card
+1734,2026-06-04,Bonnie Mcdowell,richardmiddleton@example.org,Donnaland,North Dakota,Holy See (Vatican City State),Electronics,Wireless Mouse,9,148.54,1336.86,East,Credit Card
+1735,2026-04-06,Laura Mays,shawnmiddleton@example.org,North Kimberlyport,Michigan,Armenia,Office Supplies,Notebook,8,153.13,1225.04,West,Debit Card
+1736,2026-01-09,Sara Cruz,theresa56@example.com,West Rachelbury,Virginia,Egypt,Home & Kitchen,Blender,8,35.12,280.96,North,Bank Transfer
+1737,2025-07-08,Leslie Sanchez,sandersdeanna@example.net,North Lisa,New Mexico,Reunion,Home & Kitchen,Water Bottle,2,9.13,18.26,North,Credit Card
+1738,2026-03-19,Kimberly Taylor,robertbarron@example.com,Kimberlytown,Wyoming,Malaysia,Books,Sketchbook,2,104.74,209.48,West,Debit Card
+1739,2025-07-14,Jessica Robinson,erica06@example.com,New Robert,Maryland,Pitcairn Islands,Electronics,Bluetooth Speaker,1,49.19,49.19,West,Debit Card
+1740,2026-04-04,Melissa Oneill,barcher@example.net,Laurenmouth,Alaska,Tanzania,Home & Kitchen,Blender,4,184.72,738.88,West,Credit Card
+1741,2025-12-21,Charles Poole,pbrown@example.net,Hubbardland,Ohio,Tonga,Sporting Goods,Resistance Bands,2,48.77,97.54,East,PayPal
+1742,2025-06-07,Alyssa Myers,maryfarmer@example.com,New Sarah,Utah,Ukraine,Electronics,Webcam,6,28.07,168.42,North,Credit Card
+1743,2026-05-23,Tony Carpenter,katiehicks@example.net,Lake Wandaside,Hawaii,Liechtenstein,Books,Planner,3,88.57,265.71,East,Bank Transfer
+1744,2024-11-13,Michael Church,kendrahall@example.org,Mclaughlintown,Ohio,Jamaica,Office Supplies,Sticky Notes,3,179.15,537.45,East,Bank Transfer
+1745,2026-04-11,Dennis Sullivan,eric39@example.net,North Emily,Kansas,Greece,Home & Kitchen,Blender,2,57.85,115.7,West,PayPal
+1746,2025-03-27,Lindsay Smith MD,ycole@example.net,North Christina,Ohio,Kazakhstan,Home & Kitchen,Coffee Mug,1,173.02,173.02,South,Debit Card
+1747,2025-01-03,Zachary Moreno,jesse84@example.net,Port Brian,Georgia,Slovenia,Home & Kitchen,Cutting Board,7,92.1,644.7,West,Credit Card
+1748,2026-05-17,Natalie Owens,perrywayne@example.org,Waltersview,Texas,Cyprus,Electronics,Webcam,7,192.11,1344.77,East,Debit Card
+1749,2025-12-26,Matthew Carpenter,garciadebra@example.com,Port Destiny,Colorado,Greenland,Electronics,USB-C Cable,3,40.46,121.38,West,PayPal
+1750,2024-08-19,Patricia Wilson,gilestiffany@example.com,Bradton,Indiana,Antarctica (the territory South of 60 deg S),Home & Kitchen,Toaster,7,98.84,691.88,West,Bank Transfer
+1751,2025-08-28,Kelly Villanueva,gibsonrichard@example.net,New Sonya,Oklahoma,China,Home & Kitchen,Cutting Board,4,79.71,318.84,Central,Gift Card
+1752,2025-12-07,Sandra Kirby,karen00@example.com,New William,Pennsylvania,Guadeloupe,Books,Cookbook,8,108.82,870.56,South,Gift Card
+1753,2026-07-14,Matthew Welch,jonesamber@example.com,Lake Carolfurt,Delaware,Chile,Electronics,Webcam,7,107.74,754.18,South,Credit Card
+1754,2026-03-25,Casey Grant,maryallen@example.org,Brownburgh,Nebraska,Congo,Office Supplies,Desk Organizer,1,44.63,44.63,North,PayPal
+1755,2025-12-22,Diana Robinson,lmccoy@example.net,Matthewhaven,Utah,Swaziland,Books,Puzzle Book,3,184.57,553.71,North,PayPal
+1756,2026-05-19,Angela Smith,lisa24@example.org,Jasontown,Pennsylvania,Bermuda,Home & Kitchen,Cutting Board,5,94.77,473.85,Central,Gift Card
+1757,2026-07-05,Daniel Diaz,whiteregina@example.net,Sullivanton,Kansas,New Zealand,Office Supplies,Notebook,4,15.88,63.52,South,Credit Card
+1758,2025-05-20,April Hull,john52@example.net,Bobbystad,Iowa,Qatar,Office Supplies,Sticky Notes,1,140.73,140.73,West,PayPal
+1759,2026-02-27,Paul Graves,xclarke@example.com,East Morganview,North Carolina,Mayotte,Electronics,Wireless Mouse,10,19.38,193.8,Central,Debit Card
+1760,2024-12-03,Mitchell Hayes,xwright@example.com,Jenkinsborough,Florida,Djibouti,Electronics,Bluetooth Speaker,6,32.54,195.24,South,Credit Card
+1761,2025-06-26,Robert Munoz,ecampbell@example.org,Bonnieshire,New York,United States Minor Outlying Islands,Electronics,Webcam,7,34.18,239.26,South,Gift Card
+1762,2026-05-05,Carrie Goodman,jacob86@example.org,South Anne,Florida,Algeria,Office Supplies,Ballpoint Pens,5,96.68,483.4,East,Gift Card
+1763,2025-05-25,Vincent Fry,wthompson@example.com,New Robin,Rhode Island,Somalia,Electronics,USB-C Cable,2,35.39,70.78,North,Bank Transfer
+1764,2026-07-14,Cindy Walton,zgrimes@example.net,Mckinneymouth,South Carolina,Colombia,Office Supplies,Ballpoint Pens,3,7.11,21.33,West,Gift Card
+1765,2025-05-17,Alexandria Martinez,alicia08@example.com,North Mark,Rhode Island,Marshall Islands,Books,Sketchbook,10,102.86,1028.6,South,Gift Card
+1766,2026-02-14,Linda Moore,richardjohnson@example.org,Kennethmouth,Montana,Cameroon,Office Supplies,Desk Organizer,2,106.68,213.36,South,Debit Card
+1767,2026-04-24,Terri Frye,joyce30@example.com,East Kevintown,Indiana,Maldives,Sporting Goods,Jump Rope,1,47.68,47.68,South,Bank Transfer
+1768,2026-04-03,Christian Reid MD,antoniosalazar@example.com,Marissafurt,Maryland,Cayman Islands,Books,Notebook Journal,8,98.09,784.72,West,Gift Card
+1769,2026-02-11,Melissa Phillips,riveratara@example.net,North April,Iowa,Guadeloupe,Office Supplies,Stapler,6,131.09,786.54,South,PayPal
+1770,2026-04-17,Timothy Holder,zfranklin@example.org,Angelicafurt,Florida,United States Virgin Islands,Electronics,Wireless Mouse,2,75.72,151.44,East,Credit Card
+1771,2026-07-04,Samantha Gardner,banksmeredith@example.com,North Christopher,Texas,Haiti,Office Supplies,Desk Organizer,3,110.6,331.8,North,Debit Card
+1772,2025-02-13,Joan Ortiz,mayerryan@example.com,Hernandezport,Alabama,Georgia,Books,Notebook Journal,5,41.6,208.0,South,Credit Card
+1773,2025-02-15,Katherine Martinez,louisbrandt@example.net,South Donna,Massachusetts,Thailand,Office Supplies,Desk Organizer,2,195.44,390.88,Central,Credit Card
+1774,2025-06-09,Jon Simpson,charlesewing@example.com,East Robertshire,Wisconsin,Panama,Books,Puzzle Book,1,14.36,14.36,North,PayPal
+1775,2024-12-27,Michael Whitaker,garzazachary@example.org,South Billy,Maryland,Saint Martin,Electronics,USB-C Cable,5,191.94,959.7,Central,Debit Card
+1776,2024-12-30,Zachary Hill,mmitchell@example.org,Trevortown,New Hampshire,San Marino,Home & Kitchen,Toaster,6,194.89,1169.34,North,PayPal
+1777,2026-07-19,Carl Perez,leblancnicole@example.net,Gutierrezland,Wyoming,Saudi Arabia,Sporting Goods,Jump Rope,2,102.91,205.82,South,Credit Card
+1778,2025-11-05,Lori Madden,christopher32@example.net,Christianstad,Missouri,Congo,Books,Puzzle Book,8,119.33,954.64,North,PayPal
+1779,2026-07-29,Robert Grant,william55@example.net,Lake Jillville,Massachusetts,Ukraine,Office Supplies,Notebook,8,20.35,162.8,North,Debit Card
+1780,2026-04-20,Nathan Harvey,john16@example.org,Nicholsontown,Arkansas,Finland,Office Supplies,Notebook,3,198.71,596.13,Central,Bank Transfer
+1781,2024-08-26,Ronald Smith,luis41@example.net,Tracibury,Rhode Island,Uzbekistan,Books,Cookbook,6,92.25,553.5,South,PayPal
+1782,2026-03-17,Cassandra Brock,beckerbrianna@example.com,Port Shelby,Washington,Armenia,Home & Kitchen,Blender,10,171.9,1719.0,West,Credit Card
+1783,2025-02-08,Robert Spencer,courtney07@example.net,East Peterburgh,Rhode Island,Qatar,Sporting Goods,Resistance Bands,4,199.41,797.64,Central,Credit Card
+1784,2025-04-22,Janet Holt,michellebowen@example.com,Andersonton,Illinois,Netherlands,Office Supplies,Ballpoint Pens,8,23.98,191.84,North,Debit Card
+1785,2026-08-08,Samuel Gordon,gillmary@example.com,New Jenniferside,New Mexico,Armenia,Home & Kitchen,Water Bottle,2,102.28,204.56,West,PayPal
+1786,2025-10-28,Michael Wilson,fernandezjennifer@example.net,Michelleland,Colorado,Cook Islands,Office Supplies,Desk Organizer,3,18.28,54.84,Central,PayPal
+1787,2025-12-28,Rita Gray,rogersjoshua@example.com,West Frankfurt,Kansas,Colombia,Home & Kitchen,Coffee Mug,2,39.93,79.86,West,PayPal
+1788,2025-12-12,Matthew Johnson,rlindsey@example.org,North Lawrence,Rhode Island,United Kingdom,Sporting Goods,Water Bottle,8,131.8,1054.4,South,Credit Card
+1789,2025-07-27,John Nelson,kenneth08@example.net,Lake Paula,Colorado,Kenya,Books,Puzzle Book,1,75.87,75.87,East,Gift Card
+1790,2026-02-17,Patrick Carson,jessica94@example.com,Larachester,Florida,Tunisia,Sporting Goods,Jump Rope,3,90.95,272.85,Central,Bank Transfer
+1791,2025-06-11,Michael Johnston,coxtheresa@example.org,Jonesside,Maryland,Andorra,Home & Kitchen,Blender,2,138.02,276.04,Central,Gift Card
+1792,2024-11-20,Mr. Jerry Robinson,dblack@example.com,South Joelfurt,Montana,Dominican Republic,Home & Kitchen,Coffee Mug,10,195.59,1955.9,North,Debit Card
+1793,2025-07-01,Andrew Simon,hollandroy@example.org,North Micheleshire,Arizona,Nauru,Books,Notebook Journal,3,171.34,514.02,East,Gift Card
+1794,2024-11-12,Robert Young,thomasderek@example.net,Matthewborough,Wyoming,Western Sahara,Office Supplies,Ballpoint Pens,7,171.49,1200.43,South,Gift Card
+1795,2025-07-20,John Harper,meredithandrews@example.org,Williamsside,Nevada,Aruba,Sporting Goods,Yoga Mat,6,95.84,575.04,Central,Gift Card
+1796,2024-11-23,Hannah Briggs,qmichael@example.com,Lisashire,Florida,Aruba,Electronics,Wireless Mouse,3,147.69,443.07,West,Gift Card
+1797,2025-04-08,Tonya Campbell,sara38@example.org,New Allenside,Delaware,Saint Barthelemy,Office Supplies,Sticky Notes,6,17.56,105.36,East,Bank Transfer
+1798,2025-09-22,Mark Moreno,olivia45@example.com,Mooreburgh,Rhode Island,South Africa,Sporting Goods,Resistance Bands,8,27.28,218.24,West,Credit Card
+1799,2026-01-01,Johnny Simpson,holly60@example.org,Garciachester,Florida,Georgia,Books,Planner,8,33.37,266.96,South,PayPal
+1800,2025-09-18,Adam Cole,katherinewinters@example.com,East Jamesland,Mississippi,Madagascar,Books,Notebook Journal,10,155.96,1559.6,North,PayPal
+1801,2025-05-11,Troy Becker,alexandererin@example.net,South Tylerville,Massachusetts,Jamaica,Sporting Goods,Running Shorts,4,15.54,62.16,North,Gift Card
+1802,2024-09-26,Laura Brooks,jonathanjones@example.org,Kyleshire,Kentucky,Azerbaijan,Home & Kitchen,Blender,3,21.29,63.87,North,PayPal
+1803,2026-01-18,Monique Diaz,frazierluis@example.com,West Jenniferville,Oregon,Venezuela,Sporting Goods,Yoga Mat,5,175.38,876.9,West,Gift Card
+1804,2026-02-06,Tara Walsh,vgraham@example.com,Carpenterchester,Michigan,Iceland,Books,Planner,5,40.89,204.45,North,Credit Card
+1805,2026-05-27,Chloe Morris,qbaker@example.net,Fostertown,Mississippi,Poland,Sporting Goods,Water Bottle,5,37.07,185.35,East,Gift Card
+1806,2025-07-26,Tracy Chaney,zabbott@example.net,New Josephtown,Tennessee,Bolivia,Sporting Goods,Running Shorts,9,139.31,1253.79,South,Gift Card
+1807,2025-10-04,Larry Reynolds,jayjefferson@example.org,Lewisberg,Indiana,Mongolia,Home & Kitchen,Water Bottle,7,165.48,1158.36,Central,Bank Transfer
+1808,2026-08-17,David Lopez,marcohines@example.com,Bennettshire,Tennessee,Colombia,Office Supplies,Stapler,10,125.21,1252.1,East,PayPal
+1809,2025-02-22,Thomas Howell,jeffreynichols@example.com,North Derrick,Utah,Cocos (Keeling) Islands,Electronics,Bluetooth Speaker,8,187.08,1496.64,West,PayPal
+1810,2024-09-02,Michael Smith,ojensen@example.org,Kellyborough,Maryland,Lithuania,Electronics,Laptop Stand,5,106.52,532.6,North,Gift Card
+1811,2025-12-13,Kelly Preston,marshtimothy@example.com,West Meganmouth,Florida,Ukraine,Office Supplies,Sticky Notes,10,23.99,239.9,South,Debit Card
+1812,2025-05-29,Jessica Graham,harrissusan@example.org,North Jenniferfurt,Maine,Ecuador,Sporting Goods,Jump Rope,3,122.17,366.51,South,PayPal
+1813,2025-01-21,Raymond Reynolds,robinvasquez@example.com,Robinsonland,Nebraska,Turks and Caicos Islands,Office Supplies,Notebook,10,191.24,1912.4,East,PayPal
+1814,2026-01-30,Amanda Ross,jessica07@example.org,New Michael,Kansas,Honduras,Electronics,USB-C Cable,5,102.9,514.5,North,Gift Card
+1815,2026-03-24,Erik Hanson,derek41@example.net,Lake Thomasport,Washington,Austria,Sporting Goods,Running Shorts,7,73.58,515.06,Central,Gift Card
+1816,2024-11-22,Albert Wong MD,william67@example.com,West Ashley,Alabama,Tajikistan,Books,Sketchbook,2,185.63,371.26,West,Gift Card
+1817,2026-06-25,Alexis Williams,glee@example.net,Cynthiafurt,Kentucky,Yemen,Home & Kitchen,Cutting Board,9,120.99,1088.91,Central,Gift Card
+1818,2025-06-14,Kenneth Adams,nbrewer@example.org,New Holly,Oregon,Philippines,Sporting Goods,Water Bottle,7,128.64,900.48,Central,Credit Card
+1819,2025-08-07,Kimberly Ramirez,scottrobin@example.net,Johnsonmouth,Massachusetts,American Samoa,Electronics,Wireless Mouse,2,131.67,263.34,Central,Gift Card
+1820,2026-05-13,Rebecca Clark,bhampton@example.com,East David,Iowa,Nauru,Electronics,Laptop Stand,10,185.8,1858.0,North,Gift Card
+1821,2025-02-22,Carlos Moore,guerrerorenee@example.com,Annamouth,Iowa,El Salvador,Books,Cookbook,1,135.19,135.19,West,Debit Card
+1822,2024-08-29,Catherine Cole,derricklee@example.net,Sheilaport,Idaho,Sweden,Office Supplies,Sticky Notes,9,79.3,713.7,South,Gift Card
+1823,2026-05-30,Glenda Espinoza,gbrown@example.net,East Jamie,North Dakota,Norway,Electronics,USB-C Cable,8,85.51,684.08,West,Credit Card
+1824,2025-09-21,Mr. Joshua Abbott,hughesbrandon@example.net,Lake Jamesview,Oregon,Norway,Home & Kitchen,Cutting Board,9,60.29,542.61,East,PayPal
+1825,2025-05-15,Paul Andrews,peter58@example.com,Hansonshire,Wyoming,South Africa,Sporting Goods,Resistance Bands,1,180.53,180.53,West,Credit Card
+1826,2025-05-27,Kimberly Maddox,zmoore@example.org,Port Amyshire,Georgia,Israel,Electronics,Wireless Mouse,3,159.14,477.42,Central,Bank Transfer
+1827,2024-10-18,Adam Barnes,rachel78@example.com,Markhaven,Montana,Gibraltar,Home & Kitchen,Blender,3,192.03,576.09,West,Debit Card
+1828,2025-04-14,Stacy Bell,jonathanjordan@example.org,North Paulmouth,Michigan,Mali,Books,Puzzle Book,4,125.16,500.64,West,Credit Card
+1829,2026-03-16,Joseph Anderson,howardrobert@example.com,Markberg,Idaho,Uganda,Books,Puzzle Book,3,188.17,564.51,West,Debit Card
+1830,2025-02-21,Barry Hunt,afitzpatrick@example.org,East Allison,Ohio,Japan,Sporting Goods,Water Bottle,9,35.89,323.01,South,Credit Card
+1831,2024-08-30,Sara Hoover,crossshawn@example.org,Leeport,Louisiana,Cape Verde,Office Supplies,Ballpoint Pens,2,128.12,256.24,West,PayPal
+1832,2026-06-18,Jennifer Thompson,jessica89@example.net,North Tonya,Wyoming,Tunisia,Books,Planner,6,44.72,268.32,North,Credit Card
+1833,2025-03-09,Derrick Lane,mlittle@example.com,Parrishshire,New York,Burkina Faso,Sporting Goods,Yoga Mat,10,34.83,348.3,Central,Bank Transfer
+1834,2026-04-24,Christian Adams,michaellynch@example.net,West Louiston,New Jersey,Costa Rica,Electronics,Webcam,7,9.92,69.44,South,Gift Card
+1835,2025-05-03,Nicole Vasquez,berrytyrone@example.net,New John,Alaska,Tuvalu,Home & Kitchen,Cutting Board,4,132.23,528.92,South,PayPal
+1836,2025-04-21,Pam Williams,tsmith@example.net,Josephton,Iowa,Bermuda,Office Supplies,Ballpoint Pens,4,146.62,586.48,West,PayPal
+1837,2025-05-03,Vanessa Taylor,cheryl07@example.org,Ericbury,Connecticut,Mongolia,Electronics,USB-C Cable,2,187.31,374.62,North,Bank Transfer
+1838,2026-02-12,Kaitlin Patel,xcox@example.org,Carlchester,West Virginia,Ethiopia,Electronics,Wireless Mouse,8,185.79,1486.32,North,Credit Card
+1839,2026-08-14,Mikayla Harris,maryflores@example.net,Hortonview,Connecticut,Montserrat,Office Supplies,Desk Organizer,5,179.44,897.2,North,Credit Card
+1840,2025-06-21,Randall Jackson,pjohnson@example.com,Moranview,Hawaii,Kuwait,Sporting Goods,Water Bottle,4,81.2,324.8,West,Credit Card
+1841,2025-06-21,Dr. Daniel Sweeney,alee@example.com,Whiteshire,Indiana,Palestinian Territory,Sporting Goods,Yoga Mat,8,192.04,1536.32,North,Debit Card
+1842,2026-07-25,Angelica Davis,harrisonvincent@example.com,South Madeline,Michigan,Mongolia,Sporting Goods,Running Shorts,6,128.53,771.18,West,Debit Card
+1843,2025-04-03,Linda Johnson,preilly@example.org,Hardybury,Tennessee,Lebanon,Office Supplies,Desk Organizer,1,181.2,181.2,Central,Bank Transfer
+1844,2024-11-13,Theresa Johnson,nicoleperez@example.net,North Jeanettechester,Massachusetts,Swaziland,Electronics,Wireless Mouse,6,198.77,1192.62,West,Bank Transfer
+1845,2025-03-05,Kimberly Little,lambertandrea@example.com,Carpenterview,California,Niue,Books,Cookbook,1,35.88,35.88,East,Credit Card
+1846,2026-03-19,Erik Harris,zhangnatalie@example.net,Port Shaunborough,New Jersey,Malaysia,Office Supplies,Ballpoint Pens,1,109.5,109.5,Central,Bank Transfer
+1847,2024-10-05,Erica Morrison,mike96@example.org,Serranoborough,North Carolina,Estonia,Office Supplies,Notebook,6,27.37,164.22,South,Credit Card
+1848,2025-09-24,Daniel Johnson,susanjennings@example.com,East Johnfurt,Utah,Botswana,Home & Kitchen,Cutting Board,4,21.26,85.04,South,PayPal
+1849,2024-12-27,Rachel Morrison,joanna88@example.org,New Deborah,Ohio,Mali,Home & Kitchen,Toaster,4,190.87,763.48,East,Bank Transfer
+1850,2025-12-01,Rachel Garcia,lisajohnson@example.com,South Paulton,Delaware,Australia,Home & Kitchen,Toaster,8,90.02,720.16,West,Debit Card
+1851,2025-07-16,John Thomas,paullawson@example.org,West Rebecca,North Carolina,Panama,Home & Kitchen,Cutting Board,4,138.97,555.88,East,Gift Card
+1852,2026-06-28,Eric Barrera,sanchezleslie@example.com,Murphyhaven,South Carolina,Isle of Man,Electronics,Webcam,10,65.75,657.5,South,Gift Card
+1853,2026-05-10,Sharon Barajas,matthewvaughn@example.org,Ramosville,Wyoming,Chile,Sporting Goods,Running Shorts,7,121.27,848.89,East,PayPal
+1854,2026-04-23,Sheryl Garcia,matthew05@example.com,West Davidland,North Dakota,Lesotho,Books,Notebook Journal,10,79.68,796.8,South,Bank Transfer
+1855,2025-11-12,Nancy Black,jose45@example.net,North Teresa,Maryland,Bahrain,Home & Kitchen,Blender,2,92.62,185.24,North,Bank Transfer
+1856,2025-03-31,Mr. Thomas Garcia,sharonlevine@example.com,East Richardmouth,Delaware,Greece,Home & Kitchen,Water Bottle,7,62.22,435.54,Central,PayPal
+1857,2025-11-19,Timothy Ferguson,manningbrandi@example.com,Williamsonside,Arkansas,Tunisia,Sporting Goods,Yoga Mat,2,40.07,80.14,East,Gift Card
+1858,2026-05-25,William Brock,michael84@example.com,Cherryshire,Maine,Anguilla,Office Supplies,Desk Organizer,4,19.15,76.6,East,PayPal
+1859,2026-06-17,Sabrina Henderson DVM,lisa16@example.org,New Luis,Indiana,Senegal,Office Supplies,Desk Organizer,2,6.87,13.74,North,PayPal
+1860,2025-08-17,Sheila Kelly,tdiaz@example.org,Lake Scott,Connecticut,Malawi,Office Supplies,Sticky Notes,10,160.06,1600.6,South,Bank Transfer
+1861,2025-06-01,Natalie Page,annettedavis@example.net,Sandraport,Tennessee,Central African Republic,Electronics,Laptop Stand,5,122.34,611.7,Central,Debit Card
+1862,2026-08-16,Christopher Davis,casey54@example.net,New Ryan,Missouri,Anguilla,Electronics,Webcam,5,144.66,723.3,North,Bank Transfer
+1863,2026-07-11,Elizabeth Norton,yfletcher@example.org,West Juliashire,Minnesota,Mayotte,Sporting Goods,Running Shorts,6,163.6,981.6,South,Debit Card
+1864,2025-03-13,Mark Adams,colemanscott@example.com,East Priscillaland,North Carolina,Papua New Guinea,Electronics,Laptop Stand,8,14.11,112.88,East,Gift Card
+1865,2024-10-25,Andrea Flowers,patricia13@example.com,Elizabethfurt,Vermont,Tuvalu,Electronics,Wireless Mouse,8,38.36,306.88,East,Bank Transfer
+1866,2024-09-29,Ruth Harris,scochran@example.org,New Lisa,Florida,Mauritania,Sporting Goods,Resistance Bands,10,9.14,91.4,North,Bank Transfer
+1867,2025-06-10,Yesenia Maddox,cainroger@example.net,Tanyatown,Oregon,Saint Kitts and Nevis,Electronics,Laptop Stand,5,30.55,152.75,West,Credit Card
+1868,2025-12-03,Robert Wilson,robertchavez@example.org,Fritzchester,Nevada,Zambia,Books,Cookbook,1,70.78,70.78,North,Credit Card
+1869,2024-10-13,Erik Long,joshuashepherd@example.org,Port Melinda,Florida,Burkina Faso,Sporting Goods,Yoga Mat,7,146.02,1022.14,East,PayPal
+1870,2025-12-28,Debra Chapman,jonesvanessa@example.net,Stantonside,Iowa,Uganda,Home & Kitchen,Toaster,2,113.5,227.0,East,Gift Card
+1871,2025-06-21,Patrick Davis,umendez@example.org,Joshuafurt,Delaware,Falkland Islands (Malvinas),Books,Notebook Journal,7,63.19,442.33,West,Gift Card
+1872,2025-03-20,Christine Frank,bryan46@example.com,Keithberg,Missouri,Suriname,Electronics,USB-C Cable,10,25.03,250.3,South,Credit Card
+1873,2024-09-25,Danielle Walton,krobinson@example.net,Jillfurt,South Carolina,North Macedonia,Electronics,Bluetooth Speaker,2,198.73,397.46,West,Debit Card
+1874,2025-04-19,Brooke White,qbennett@example.org,Cathytown,Indiana,Vanuatu,Office Supplies,Stapler,4,146.19,584.76,East,Bank Transfer
+1875,2026-05-07,Robin Morris,juliacook@example.org,Port Sharon,Louisiana,Slovakia (Slovak Republic),Electronics,Wireless Mouse,5,177.24,886.2,North,Credit Card
+1876,2025-03-16,Sheri Ross,henrylozano@example.org,West Taylorbury,Iowa,Bahrain,Electronics,USB-C Cable,2,56.42,112.84,Central,Gift Card
+1877,2025-02-18,James Stevenson,brookstimothy@example.net,East Michael,Delaware,Eritrea,Home & Kitchen,Cutting Board,3,118.76,356.28,North,Debit Card
+1878,2026-01-09,Kelly Owens,jason20@example.com,New Marcobury,New Hampshire,Lithuania,Home & Kitchen,Cutting Board,10,178.11,1781.1,West,Gift Card
+1879,2025-12-06,Jose Williams,wayne01@example.net,Hannaland,Maryland,Costa Rica,Electronics,Webcam,9,51.89,467.01,West,Gift Card
+1880,2025-10-17,Todd Wright,aolson@example.org,Port Alexisside,California,Mexico,Home & Kitchen,Blender,8,49.03,392.24,East,PayPal
+1881,2025-07-17,Michael Mccoy,rodney25@example.com,South Dawntown,Georgia,Tonga,Electronics,USB-C Cable,9,167.92,1511.28,South,Debit Card
+1882,2025-06-26,Christina Middleton,watsonjose@example.net,North Richard,Arkansas,Colombia,Electronics,Wireless Mouse,8,16.74,133.92,North,Debit Card
+1883,2025-01-07,Jonathan Sawyer,renee05@example.org,West Joyce,Connecticut,French Guiana,Sporting Goods,Running Shorts,4,100.08,400.32,East,Debit Card
+1884,2026-03-17,Jason Johnson,charles59@example.net,North Cody,Montana,Jamaica,Books,Cookbook,9,172.39,1551.51,East,Gift Card
+1885,2026-06-01,Patrick Taylor,melissaramirez@example.org,Jesseshire,Florida,Colombia,Office Supplies,Ballpoint Pens,2,183.24,366.48,South,PayPal
+1886,2025-12-16,James Pena,woodwardjocelyn@example.org,North Katherineview,Ohio,Gambia,Sporting Goods,Running Shorts,10,105.12,1051.2,West,Debit Card
+1887,2025-01-17,Cheryl May,hunter61@example.org,East Jessica,Kentucky,Grenada,Electronics,USB-C Cable,7,37.01,259.07,East,Bank Transfer
+1888,2026-04-18,Drew Martinez,jacob64@example.com,Pattersontown,Idaho,Estonia,Electronics,Bluetooth Speaker,8,175.85,1406.8,North,Debit Card
+1889,2025-10-18,Corey Thompson,blairbrandy@example.com,South Karen,South Dakota,Paraguay,Electronics,Laptop Stand,3,57.01,171.03,West,Bank Transfer
+1890,2025-07-30,Samantha Hill,gregory73@example.com,Davenportland,Michigan,Portugal,Sporting Goods,Water Bottle,5,28.06,140.3,Central,Credit Card
+1891,2024-12-25,Tyler Watson,anna14@example.com,Hornestad,Kansas,Tunisia,Home & Kitchen,Toaster,4,34.36,137.44,Central,Gift Card
+1892,2025-11-28,Thomas Butler,adamskirsten@example.com,East Richard,Pennsylvania,Qatar,Books,Sketchbook,1,91.05,91.05,East,Credit Card
+1893,2025-05-16,Jeremy Riddle,sandra66@example.net,Elizabethmouth,Indiana,Monaco,Electronics,Laptop Stand,7,42.81,299.67,South,Gift Card
+1894,2025-10-16,Tammy Martinez,julie24@example.org,Snydershire,Georgia,French Southern Territories,Office Supplies,Ballpoint Pens,5,108.25,541.25,West,Bank Transfer
+1895,2024-11-01,Christopher Ellis,vtapia@example.net,West Joseph,Texas,France,Sporting Goods,Yoga Mat,1,131.03,131.03,North,Debit Card
+1896,2025-06-14,Paul Sanchez,gutierrezcraig@example.net,West Ariana,Pennsylvania,Northern Mariana Islands,Electronics,Wireless Mouse,1,117.16,117.16,South,Credit Card
+1897,2025-02-06,Stacy Payne,perrymichael@example.org,North Philliphaven,Tennessee,Congo,Books,Notebook Journal,5,49.15,245.75,Central,Gift Card
+1898,2026-01-07,David Crawford,thomasgray@example.com,Port Maria,Alabama,Western Sahara,Sporting Goods,Running Shorts,2,47.87,95.74,East,Gift Card
+1899,2024-10-26,Jessica Olson,petersdonald@example.net,Audreyville,Florida,British Virgin Islands,Office Supplies,Notebook,4,72.78,291.12,East,Bank Transfer
+1900,2026-08-03,Craig Tate,usanders@example.net,Maryshire,South Dakota,Chad,Home & Kitchen,Coffee Mug,2,41.08,82.16,Central,Gift Card
+1901,2025-05-29,Haley Sullivan,carlastevens@example.net,Alexanderfurt,Oregon,Estonia,Home & Kitchen,Cutting Board,3,66.44,199.32,North,Debit Card
+1902,2025-08-22,Wendy Rodriguez,ypark@example.net,Ashleyland,South Carolina,Ireland,Office Supplies,Desk Organizer,8,32.65,261.2,North,Gift Card
+1903,2025-07-14,Jennifer Small,jefferywalker@example.org,North Stephanieville,Hawaii,Guernsey,Sporting Goods,Water Bottle,1,39.61,39.61,East,Credit Card
+1904,2026-03-15,Ashley Parsons,ashleynelson@example.net,Port Karenborough,Iowa,Djibouti,Office Supplies,Stapler,10,73.66,736.6,West,Bank Transfer
+1905,2025-03-04,John Wade,ndouglas@example.net,Amandaville,Maine,Aruba,Electronics,Laptop Stand,4,97.14,388.56,North,Credit Card
+1906,2026-04-13,Melissa Davis,friedmanmichelle@example.com,North Charles,Kentucky,United States of America,Books,Sketchbook,4,107.42,429.68,South,Debit Card
+1907,2025-09-19,Adam Campbell,ingrambrandon@example.com,North Edward,Oklahoma,Switzerland,Electronics,Wireless Mouse,5,161.75,808.75,East,Gift Card
+1908,2026-05-24,Tammy Powell,adkinscharles@example.net,East Kellyville,Wyoming,Cook Islands,Sporting Goods,Water Bottle,9,55.17,496.53,West,PayPal
+1909,2025-02-22,Taylor Turner,pamela03@example.com,North Ronald,Vermont,Lesotho,Home & Kitchen,Toaster,1,166.4,166.4,East,PayPal
+1910,2025-10-05,Karla Crosby,harrisamy@example.org,West Kristinville,Vermont,Turks and Caicos Islands,Books,Cookbook,8,26.98,215.84,Central,Credit Card
+1911,2024-10-20,Dalton Taylor DDS,sara02@example.com,Caldwelltown,Hawaii,Venezuela,Office Supplies,Sticky Notes,4,133.57,534.28,South,PayPal
+1912,2025-09-02,Anita Davis,marystevens@example.net,Loganfort,Vermont,Belarus,Sporting Goods,Yoga Mat,4,117.62,470.48,West,PayPal
+1913,2026-03-05,Tracy Alvarez,travis46@example.org,East Angelaland,Arizona,Uruguay,Office Supplies,Stapler,4,184.52,738.08,West,Credit Card
+1914,2025-11-26,Wesley Sandoval,kmartinez@example.com,East Darlene,Delaware,Guernsey,Home & Kitchen,Water Bottle,8,197.52,1580.16,Central,Debit Card
+1915,2025-03-13,Michael Miller,jeff06@example.net,Churchburgh,Missouri,Bangladesh,Home & Kitchen,Blender,6,81.24,487.44,West,PayPal
+1916,2025-06-11,Gregory Jackson,gregory74@example.org,East Cynthiaport,New York,Saint Helena,Home & Kitchen,Cutting Board,1,118.0,118.0,East,Bank Transfer
+1917,2026-04-01,Julie Daniels,abigail56@example.com,Williambury,Arkansas,Antarctica (the territory South of 60 deg S),Electronics,Laptop Stand,8,115.49,923.92,East,PayPal
+1918,2025-05-14,Lori Cross,qhayes@example.com,West Michael,North Carolina,French Polynesia,Electronics,Wireless Mouse,8,185.8,1486.4,South,Gift Card
+1919,2026-05-28,Cathy Little,bryantpeter@example.org,Richardtown,Kentucky,Hong Kong,Office Supplies,Ballpoint Pens,5,126.63,633.15,South,PayPal
+1920,2026-05-18,Matthew Miller,daniel30@example.com,Callahanview,Arizona,Solomon Islands,Sporting Goods,Water Bottle,2,160.95,321.9,North,Gift Card
+1921,2026-01-12,Robert Mcdowell,schmitttina@example.com,Weaverton,Utah,Faroe Islands,Electronics,Bluetooth Speaker,5,165.96,829.8,North,Credit Card
+1922,2026-08-10,Ariel Taylor,adrianrussell@example.org,North Michaelburgh,Florida,Denmark,Sporting Goods,Water Bottle,1,88.9,88.9,North,Credit Card
+1923,2024-11-30,Christopher Moore,herrerathomas@example.org,West Zoe,Pennsylvania,Nepal,Home & Kitchen,Cutting Board,6,176.34,1058.04,Central,Bank Transfer
+1924,2025-03-23,Brandon Barber,shaun13@example.com,Lake Darrellbury,Minnesota,Papua New Guinea,Office Supplies,Stapler,5,32.81,164.05,South,Gift Card
+1925,2024-09-08,Patricia Lee,kpennington@example.net,Port Adrian,Nevada,French Guiana,Books,Notebook Journal,5,47.67,238.35,West,PayPal
+1926,2024-11-12,Mary Huber,georgesteven@example.org,East Saratown,California,Anguilla,Office Supplies,Sticky Notes,7,82.82,579.74,North,PayPal
+1927,2026-06-03,Dwayne Delacruz,john19@example.com,Port Kathleen,Wisconsin,United States of America,Home & Kitchen,Water Bottle,5,38.78,193.9,West,PayPal
+1928,2024-10-26,Donna Peters,oroberts@example.org,East Christopherhaven,Utah,Moldova,Books,Planner,4,53.74,214.96,West,Bank Transfer
+1929,2026-06-26,James Avila,jzavala@example.net,Lake Wandamouth,Oklahoma,Myanmar,Office Supplies,Desk Organizer,5,21.68,108.4,Central,Gift Card
+1930,2026-03-06,Anne Holloway,pking@example.net,Carlsontown,Massachusetts,Suriname,Books,Planner,7,157.56,1102.92,West,Credit Card
+1931,2025-04-17,Gregory Vasquez,brittany40@example.net,Jacobtown,Nebraska,Netherlands,Office Supplies,Ballpoint Pens,8,140.35,1122.8,Central,PayPal
+1932,2026-07-24,Amber Evans,aprilowen@example.com,South Carlton,Missouri,Greenland,Sporting Goods,Water Bottle,7,95.97,671.79,West,Gift Card
+1933,2025-06-21,Jesse Hill,fenglish@example.com,Douglaschester,Colorado,Vanuatu,Electronics,Webcam,1,191.7,191.7,West,Credit Card
+1934,2025-01-27,Andrea Matthews,taylorjeffrey@example.org,Jamesfurt,South Carolina,Nicaragua,Office Supplies,Ballpoint Pens,5,158.38,791.9,Central,Bank Transfer
+1935,2024-12-13,Jennifer Adams,fayala@example.org,Leahtown,Ohio,Finland,Home & Kitchen,Cutting Board,10,110.93,1109.3,Central,PayPal
+1936,2025-12-24,Charles King,kevinsmith@example.org,Christopherberg,Maryland,Bouvet Island (Bouvetoya),Electronics,Laptop Stand,3,83.56,250.68,North,Gift Card
+1937,2026-01-26,Tom Sanders,murphymatthew@example.com,Meghanshire,Alaska,Hungary,Books,Puzzle Book,1,21.5,21.5,East,Credit Card
+1938,2024-12-23,Dr. Adrian Ramirez MD,allenkathryn@example.org,New Laura,Utah,Netherlands Antilles,Home & Kitchen,Water Bottle,2,165.27,330.54,Central,Gift Card
+1939,2025-03-18,Daniel Miller,aliciaperez@example.com,Port Donaldchester,Montana,Colombia,Home & Kitchen,Coffee Mug,2,149.38,298.76,Central,Credit Card
+1940,2026-06-10,Lindsay Ramos,washingtonstephanie@example.net,Port David,Maryland,Benin,Office Supplies,Ballpoint Pens,3,114.59,343.77,West,Debit Card
+1941,2025-06-11,Patricia Stein,gabrielle92@example.com,Munozfort,Alabama,Indonesia,Office Supplies,Notebook,5,127.5,637.5,North,Gift Card
+1942,2025-01-26,Henry Johnson,davidhall@example.org,West Amandastad,Alabama,Colombia,Books,Planner,2,18.08,36.16,South,Bank Transfer
+1943,2024-12-06,Michael Williams,dawnlewis@example.net,South Cassandra,Colorado,Netherlands,Electronics,Webcam,2,53.2,106.4,North,Gift Card
+1944,2024-10-02,Alex Erickson,russell62@example.org,Nicholasview,Vermont,Lithuania,Electronics,Webcam,8,81.18,649.44,North,PayPal
+1945,2024-10-03,Heather Greene,acostabeth@example.net,East Aaron,Wyoming,Guatemala,Sporting Goods,Running Shorts,3,164.94,494.82,Central,PayPal
+1946,2026-01-31,Breanna Young,dcurtis@example.com,West Martinport,New Hampshire,Saint Martin,Books,Puzzle Book,10,29.01,290.1,South,Credit Card
+1947,2025-03-16,Adam Singh,sierra53@example.net,North Elizabethfort,Nevada,Italy,Office Supplies,Notebook,4,38.29,153.16,Central,Debit Card
+1948,2026-01-20,Gregory Hopkins,bjones@example.net,New Christopher,Vermont,Oman,Sporting Goods,Running Shorts,5,61.43,307.15,North,Bank Transfer
+1949,2025-04-09,Jennifer Jones,moorejohn@example.net,South Timothyside,Utah,Vanuatu,Sporting Goods,Water Bottle,5,81.27,406.35,North,Gift Card
+1950,2025-07-06,Roger Chen,matthewtaylor@example.org,Martinezstad,Pennsylvania,Cape Verde,Sporting Goods,Running Shorts,3,10.44,31.32,West,Credit Card
+1951,2024-10-09,Robert Black,deborah56@example.org,Millerport,Georgia,New Caledonia,Books,Puzzle Book,1,118.19,118.19,North,Bank Transfer
+1952,2025-04-02,Allen Francis,xgreer@example.org,Port John,Vermont,Barbados,Sporting Goods,Yoga Mat,6,192.74,1156.44,West,Gift Card
+1953,2025-01-16,Gregory Hopkins,njames@example.org,Fischerside,Virginia,Eritrea,Home & Kitchen,Coffee Mug,3,74.75,224.25,Central,Debit Card
+1954,2024-11-01,Christina Vega,epeterson@example.com,New Donald,Connecticut,Bolivia,Home & Kitchen,Water Bottle,7,105.03,735.21,South,Debit Card
+1955,2026-03-10,Amanda Hughes,frank66@example.com,South Sean,Iowa,Tunisia,Home & Kitchen,Water Bottle,6,94.59,567.54,South,PayPal
+1956,2026-05-28,Charles White,leslie53@example.org,Clementsstad,Utah,India,Home & Kitchen,Toaster,2,183.64,367.28,West,Gift Card
+1957,2025-04-04,Lisa Madden,allison84@example.net,Mooreview,Oregon,France,Sporting Goods,Jump Rope,3,117.32,351.96,Central,Bank Transfer
+1958,2026-01-17,Alison Russell,lesliebenjamin@example.net,New Robert,Missouri,Martinique,Home & Kitchen,Cutting Board,6,119.82,718.92,Central,PayPal
+1959,2026-06-27,Brenda Chambers,wcannon@example.com,Dawsonburgh,Rhode Island,Western Sahara,Books,Cookbook,7,18.17,127.19,North,Debit Card
+1960,2025-02-03,Alex Alexander,jonathanwiley@example.org,East Barbaraport,Nevada,Trinidad and Tobago,Office Supplies,Stapler,2,102.38,204.76,West,PayPal
+1961,2026-03-13,Aaron Hernandez,kellysnyder@example.net,West Reneefort,Washington,Montenegro,Office Supplies,Notebook,2,180.45,360.9,South,Gift Card
+1962,2025-07-22,Jacqueline Shields,helen07@example.org,East Debra,North Dakota,Burkina Faso,Sporting Goods,Yoga Mat,1,124.31,124.31,North,Credit Card
+1963,2024-10-25,Michael Arroyo,kimlee@example.net,Lake Brian,Oregon,Qatar,Electronics,Laptop Stand,6,123.26,739.56,North,Debit Card
+1964,2026-01-14,Mitchell Foster,ccannon@example.org,Gonzalezbury,Texas,Burundi,Home & Kitchen,Coffee Mug,8,78.63,629.04,Central,Bank Transfer
+1965,2026-04-30,Rhonda Simmons,rodriguezvanessa@example.org,Port Stacyton,Washington,Philippines,Office Supplies,Notebook,5,100.76,503.8,East,Debit Card
+1966,2025-08-31,Debra Hughes,kerri83@example.org,South Melinda,Utah,Morocco,Office Supplies,Notebook,7,163.69,1145.83,South,Credit Card
+1967,2025-05-23,Katrina Mays,vjimenez@example.net,Lake Jamietown,Michigan,Northern Mariana Islands,Books,Notebook Journal,2,44.68,89.36,South,Credit Card
+1968,2025-12-26,Donna Graham,andrewgalloway@example.com,Ashleyton,Delaware,Tonga,Home & Kitchen,Toaster,10,111.57,1115.7,North,PayPal
+1969,2025-01-02,Jacob Camacho,neilsummers@example.org,North Rachelport,Montana,Bouvet Island (Bouvetoya),Office Supplies,Ballpoint Pens,8,42.07,336.56,South,Bank Transfer
+1970,2025-07-31,Kerry Vazquez,fernandezbrandon@example.net,West Jonathanland,Arkansas,Finland,Sporting Goods,Jump Rope,6,74.5,447.0,Central,Debit Card
+1971,2024-10-01,Gregory Cruz,charles35@example.org,West Zacharyborough,New Mexico,Georgia,Electronics,Laptop Stand,7,126.96,888.72,North,Bank Transfer
+1972,2025-07-18,Anthony Williams,garciarichard@example.com,Campbellville,New York,Tajikistan,Electronics,Bluetooth Speaker,9,63.14,568.26,North,Gift Card
+1973,2026-04-06,Amanda Hayden,mooresteven@example.net,South Phyllishaven,Vermont,Monaco,Office Supplies,Stapler,10,110.39,1103.9,North,Debit Card
+1974,2025-12-03,Michael Graham,diazsarah@example.com,Rodriguezshire,Oregon,Latvia,Home & Kitchen,Blender,7,142.13,994.91,North,Debit Card
+1975,2026-04-14,Henry Fitzgerald,elizabethmoore@example.org,Kanemouth,Alaska,Grenada,Home & Kitchen,Coffee Mug,9,117.18,1054.62,Central,Bank Transfer
+1976,2026-07-27,Jade Scott,chapmanrobert@example.com,New Mike,Mississippi,Zambia,Books,Sketchbook,7,125.63,879.41,Central,Credit Card
+1977,2025-02-09,Matthew Townsend,justinhughes@example.net,North Taylor,Wyoming,Reunion,Books,Puzzle Book,5,132.37,661.85,North,PayPal
+1978,2025-08-05,Andrea Rivera,sarah68@example.com,North Lisa,Wyoming,Cook Islands,Sporting Goods,Water Bottle,4,70.23,280.92,North,Debit Card
+1979,2024-08-22,Glenda Moore,wwhite@example.com,Watkinsbury,Kentucky,Ghana,Office Supplies,Ballpoint Pens,6,185.2,1111.2,North,Debit Card
+1980,2024-10-07,Parker Brown,david85@example.com,Rodriguezbury,Alabama,Spain,Sporting Goods,Yoga Mat,10,181.33,1813.3,North,PayPal
+1981,2025-09-19,Teresa Smith,umartinez@example.org,Cannonbury,Oklahoma,Tonga,Electronics,Laptop Stand,10,149.15,1491.5,North,Bank Transfer
+1982,2026-01-22,John Alvarez,wgillespie@example.org,Port Walterberg,Massachusetts,Brunei Darussalam,Sporting Goods,Resistance Bands,5,146.04,730.2,North,Credit Card
+1983,2026-01-06,Mr. James Smith,smithrebecca@example.org,North Margaretview,Georgia,Congo,Sporting Goods,Jump Rope,4,131.81,527.24,West,Gift Card
+1984,2025-03-21,Daniel Byrd,baileydonna@example.net,Dukeville,Wisconsin,Niger,Home & Kitchen,Cutting Board,1,186.58,186.58,North,Debit Card
+1985,2026-04-19,Stephanie Michael,xrodriguez@example.net,Baileyfurt,Montana,Sierra Leone,Books,Cookbook,7,137.97,965.79,North,Bank Transfer
+1986,2025-07-16,Lawrence Cummings,pwarren@example.org,Kimberlytown,Alaska,Nicaragua,Sporting Goods,Yoga Mat,7,154.3,1080.1,South,Gift Card
+1987,2026-01-21,Timothy Franco,valeriejames@example.net,Jamesmouth,South Carolina,Cook Islands,Sporting Goods,Jump Rope,3,27.53,82.59,North,Bank Transfer
+1988,2026-07-18,Ryan Riley,john90@example.com,West Heatherfort,Texas,Ecuador,Home & Kitchen,Blender,4,71.9,287.6,North,Debit Card
+1989,2025-06-21,Felicia Kramer,millershirley@example.org,North Chadberg,Nebraska,Algeria,Office Supplies,Stapler,10,6.95,69.5,West,Bank Transfer
+1990,2024-09-09,James Castro,elizabethkirk@example.com,Boyerborough,Iowa,Ghana,Books,Notebook Journal,1,175.27,175.27,South,Credit Card
+1991,2025-03-17,Christine Vasquez,greenedaniel@example.net,Kennedyland,Kentucky,Hungary,Electronics,Wireless Mouse,3,90.51,271.53,East,Credit Card
+1992,2025-02-11,Kathy Gutierrez,rfarrell@example.org,North Nancy,Colorado,Western Sahara,Home & Kitchen,Blender,10,132.76,1327.6,South,PayPal
+1993,2026-08-15,Charles Sandoval MD,kimberlythomas@example.com,Josephshire,Hawaii,Saint Helena,Office Supplies,Ballpoint Pens,7,98.34,688.38,North,Credit Card
+1994,2025-08-17,Aaron Cochran,andrewmyers@example.org,West Elizabethfurt,Alaska,Ghana,Electronics,USB-C Cable,9,45.13,406.17,East,Debit Card
+1995,2024-10-19,Ralph Ramirez,tylerwilson@example.net,Lake Brian,Tennessee,Qatar,Sporting Goods,Water Bottle,6,157.13,942.78,East,Debit Card
+1996,2026-01-30,Erica Fisher DDS,patrickmarquez@example.org,North Rebeccaton,Washington,Argentina,Books,Sketchbook,6,141.06,846.36,Central,Credit Card
+1997,2025-10-22,Linda Young,umeyer@example.org,Melissaside,Arizona,China,Electronics,USB-C Cable,7,142.56,997.92,Central,Gift Card
+1998,2025-09-07,Mrs. Melissa Ramirez,amy92@example.net,New Joditon,Kentucky,Romania,Home & Kitchen,Coffee Mug,4,182.84,731.36,Central,Debit Card
+1999,2025-01-26,Jeff Sanchez,ilong@example.net,New Kristinaland,Florida,Burundi,Home & Kitchen,Water Bottle,4,28.93,115.72,South,Credit Card
+2000,2025-12-23,Austin Farrell,kimberly47@example.org,Rhondabury,California,Switzerland,Office Supplies,Sticky Notes,8,190.83,1526.64,North,Gift Card
