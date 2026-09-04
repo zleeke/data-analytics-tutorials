@@ -54,3 +54,4 @@ ENV/
 
 # --- Local DuckDB databases ---
 *.duckdb
+*.duckdb.wal

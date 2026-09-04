@@ -1,0 +1,128 @@
+employee_id,employee_name,department,hire_date,leader_id
+EMP001,Allison Hill,Claims,2008-01-04,
+EMP002,Megan Mcclain,Underwriting,2006-10-13,
+EMP003,Allen Robinson,Customer Service,2010-07-19,
+EMP004,Cristian Santos,Claims,2014-11-26,EMP001
+EMP005,Kevin Pacheco,Underwriting,2010-01-22,EMP002
+EMP006,Melissa Peterson,Customer Service,2011-05-26,EMP003
+EMP007,Gabrielle Davis,Claims,2010-11-14,EMP001
+EMP008,Lindsey Roman,Underwriting,2016-07-25,EMP002
+EMP009,Valerie Gray,Customer Service,2014-12-20,EMP003
+EMP010,Lisa Hensley,Claims,2019-03-13,EMP004
+EMP011,Amber Perez,Underwriting,2016-08-08,EMP005
+EMP012,David Garcia,Customer Service,2016-07-02,EMP006
+EMP013,Holly Wood,Claims,2015-11-20,EMP007
+EMP014,Timothy Wong,Underwriting,2019-06-25,EMP008
+EMP015,Nicholas Martin,Customer Service,2017-05-31,EMP009
+EMP016,Margaret Hawkins DDS,Claims,2021-08-01,EMP004
+EMP017,Crystal Johnson,Underwriting,2016-11-02,EMP005
+EMP018,Daniel Hahn,Customer Service,2021-11-19,EMP006
+EMP019,Matthew Foster,Claims,2022-03-25,EMP007
+EMP020,Derek Wright,Underwriting,2019-01-19,EMP008
+EMP021,Kevin Hurst,Customer Service,2017-08-05,EMP009
+EMP022,Zachary Hicks,Claims,2014-10-26,EMP004
+EMP023,Brian Burton,Underwriting,2021-02-15,EMP005
+EMP024,Arthur James,Customer Service,2022-12-18,EMP006
+EMP025,Tricia Valencia,Claims,2014-02-07,EMP007
+EMP026,Melanie Herrera,Underwriting,2016-05-26,EMP008
+EMP027,Ashley Graham,Customer Service,2018-01-30,EMP009
+EMP028,Sherri Baker,Claims,2022-11-02,EMP010
+EMP029,Thomas Harrell,Underwriting,2021-04-15,EMP011
+EMP030,Lisa Hernandez,Customer Service,2024-11-04,EMP012
+EMP031,Paula Moreno,Claims,2019-01-02,EMP013
+EMP032,Alec Hickman,Underwriting,2025-09-25,EMP014
+EMP033,Elizabeth Brown,Customer Service,2025-09-23,EMP015
+EMP034,Angelica Tucker,Claims,2019-07-13,EMP016
+EMP035,Pamela Anderson,Underwriting,2022-08-23,EMP017
+EMP036,Deborah Brennan,Customer Service,2022-03-30,EMP018
+EMP037,Joshua Blair,Claims,2020-07-17,EMP019
+EMP038,Zachary Santos,Underwriting,2022-05-11,EMP020
+EMP039,Barbara Walker,Customer Service,2021-08-04,EMP021
+EMP040,Crystal Robinson,Claims,2019-07-18,EMP022
+EMP041,Crystal Whitehead,Underwriting,2025-08-03,EMP023
+EMP042,David Caldwell,Customer Service,2020-08-22,EMP024
+EMP043,Timothy Duncan,Claims,2022-08-16,EMP025
+EMP044,Rhonda Lee,Underwriting,2019-09-29,EMP026
+EMP045,Jeff Owens,Customer Service,2024-08-02,EMP027
+EMP046,Victoria Garcia,Claims,2022-01-31,EMP010
+EMP047,Scott Wright,Underwriting,2020-06-16,EMP011
+EMP048,Javier Ramirez,Customer Service,2020-11-30,EMP012
+EMP049,Jessica Callahan,Claims,2023-03-21,EMP013
+EMP050,Zachary Huff,Underwriting,2026-06-05,EMP014
+EMP051,Sarah Martin,Customer Service,2022-09-21,EMP015
+EMP052,James Brown,Claims,2021-11-26,EMP016
+EMP053,Mrs. Rachel Gibson,Underwriting,2022-03-29,EMP017
+EMP054,Whitney Peters,Customer Service,2024-07-03,EMP018
+EMP055,Edward Novak,Claims,2023-06-10,EMP019
+EMP056,Nicole Brown,Underwriting,2023-06-24,EMP020
+EMP057,Sarah Moore,Customer Service,2026-05-13,EMP021
+EMP058,Cody Larson,Claims,2024-03-04,EMP022
+EMP059,Bryan Zamora,Underwriting,2020-11-20,EMP023
+EMP060,Lisa Barnes,Customer Service,2023-06-22,EMP024
+EMP061,Taylor Harris,Claims,2024-06-27,EMP025
+EMP062,James Powers,Underwriting,2021-04-19,EMP026
+EMP063,Paul Jones,Customer Service,2022-07-06,EMP027
+EMP064,Dr. Angel Lewis MD,Claims,2026-02-25,EMP010
+EMP065,Sherry Wood,Underwriting,2020-03-17,EMP011
+EMP066,Michele Carr,Customer Service,2026-07-26,EMP012
+EMP067,Aimee Montoya,Claims,2021-04-17,EMP013
+EMP068,Teresa Taylor,Underwriting,2019-11-20,EMP014
+EMP069,Juan Nelson,Customer Service,2023-08-20,EMP015
+EMP070,Christina Walters,Claims,2021-01-08,EMP016
+EMP071,Taylor Mathis Jr.,Underwriting,2022-03-31,EMP017
+EMP072,Aaron Wise,Customer Service,2023-11-19,EMP018
+EMP073,Patrick Arnold,Claims,2022-04-12,EMP019
+EMP074,Benjamin Ware,Underwriting,2025-12-05,EMP020
+EMP075,Sandra Aguilar,Customer Service,2020-02-19,EMP021
+EMP076,Eric Nolan,Claims,2025-02-06,EMP022
+EMP077,Stephanie Clark,Underwriting,2020-11-29,EMP023
+EMP078,Richard Henson,Customer Service,2022-02-11,EMP024
+EMP079,Brittany Spears,Claims,2025-08-17,EMP025
+EMP080,Rita Keith,Underwriting,2019-03-11,EMP026
+EMP081,Evelyn Galvan,Customer Service,2025-02-23,EMP027
+EMP082,Rita Adams,Claims,2025-01-12,EMP010
+EMP083,Shane Garrison,Underwriting,2020-09-14,EMP011
+EMP084,Julia Torres,Customer Service,2025-02-04,EMP012
+EMP085,Alexander Lee,Claims,2021-07-07,EMP013
+EMP086,Tracy Ramirez,Underwriting,2023-12-01,EMP014
+EMP087,William Herrera,Customer Service,2026-03-13,EMP015
+EMP088,Wesley White,Claims,2026-05-18,EMP016
+EMP089,Brian Hamilton,Underwriting,2024-08-01,EMP017
+EMP090,Larry Dixon,Customer Service,2021-12-14,EMP018
+EMP091,Dawn Fletcher,Claims,2019-01-05,EMP019
+EMP092,Kimberly Ball,Underwriting,2024-09-07,EMP020
+EMP093,Helen Jones,Customer Service,2024-02-03,EMP021
+EMP094,Erik Charles,Claims,2024-07-07,EMP022
+EMP095,Eric Ortiz,Underwriting,2022-01-31,EMP023
+EMP096,Cameron Fisher,Customer Service,2026-03-17,EMP024
+EMP097,Stephanie Gilbert,Claims,2021-04-22,EMP025
+EMP098,April Mitchell,Underwriting,2022-04-18,EMP026
+EMP099,Mary Marshall,Customer Service,2022-05-22,EMP027
+EMP100,John Santana,Claims,2025-02-06,EMP010
+EMP101,Bradley Robertson,Underwriting,2023-11-07,EMP011
+EMP102,Robert Potter,Customer Service,2024-02-27,EMP012
+EMP103,Curtis Johnson,Claims,2020-11-16,EMP013
+EMP104,Samuel Jones,Underwriting,2022-03-06,EMP014
+EMP105,Cheyenne Horton,Customer Service,2022-10-15,EMP015
+EMP106,Matthew Smith,Claims,2024-10-02,EMP016
+EMP107,Ashley Coleman,Underwriting,2020-05-07,EMP017
+EMP108,Kelly Williams,Customer Service,2020-11-28,EMP018
+EMP109,Joyce Solis,Claims,2024-02-12,EMP019
+EMP110,Linda Dodson DVM,Underwriting,2023-09-11,EMP020
+EMP111,Kathy Rivas,Customer Service,2023-03-14,EMP021
+EMP112,Natasha Wells,Claims,2020-12-26,EMP022
+EMP113,Mark Cannon,Underwriting,2022-12-30,EMP023
+EMP114,Denise Jones,Customer Service,2021-03-10,EMP024
+EMP115,Francisco Fernandez,Claims,2020-01-23,EMP025
+EMP116,Michael Mccarthy,Underwriting,2019-06-29,EMP026
+EMP117,Joshua Perry,Customer Service,2020-08-01,EMP027
+EMP118,Taylor Silva,Claims,2024-04-30,EMP010
+EMP119,Pamela James,Underwriting,2019-01-17,EMP011
+EMP120,Paul Castaneda,Customer Service,2026-04-22,EMP012
+EMP121,Paul Payne,Claims,2023-08-16,EMP013
+EMP122,Daniel Graham,Underwriting,2019-03-23,EMP014
+EMP123,Michael Powell,Customer Service,2020-04-06,EMP015
+EMP124,Cameron Dean,Claims,2019-03-17,EMP016
+EMP125,Justin Johnson,Underwriting,2023-12-05,EMP017
+EMP126,Joel Williams,Customer Service,2021-11-27,EMP018
+EMP127,Gabriel Juarez,Claims,2021-11-27,EMP019
