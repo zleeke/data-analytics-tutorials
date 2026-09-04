@@ -97,7 +97,7 @@ df.info()
 df.dtypes
 ```
 
-Unlike Power Query, Python does not automatically show the result of every step. In a notebook, the last expression in a cell is usually rendered for you, so this displays the first five rows:
+Unlike Power Query, Python does not automatically show the result of every step. In a notebook, you must explicitly evaluate an expression that returns the data you want to inspect. For example, this displays the first five rows when it is the last expression in the cell:
 
 ```python
 df.head()
