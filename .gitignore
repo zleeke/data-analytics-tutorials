@@ -38,6 +38,7 @@ ENV/
 
 # --- Videos and Thumbnails ---
 *.mp4
+*.mp4*
 *.mov
 *.avi
 *.mkv
