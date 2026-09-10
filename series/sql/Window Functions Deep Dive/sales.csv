@@ -1,0 +1,97 @@
+sale_id,employee_name,department,sale_date,sale_amount
+1,Allison Hill,Electronics,2026-01-05,1652.65
+2,Allison Hill,Electronics,2026-01-12,1892.64
+3,Allison Hill,Electronics,2026-01-20,674.55
+4,Allison Hill,Electronics,2026-01-27,1740.24
+5,Allison Hill,Electronics,2026-02-07,354.31
+6,Allison Hill,Electronics,2026-02-17,224.69
+7,Allison Hill,Electronics,2026-02-24,663.8
+8,Allison Hill,Electronics,2026-03-07,1564.74
+9,Noah Rhodes,Electronics,2026-01-05,617.27
+10,Noah Rhodes,Electronics,2026-01-16,1135.87
+11,Noah Rhodes,Electronics,2026-01-26,1534.77
+12,Noah Rhodes,Electronics,2026-02-02,1933.2
+13,Noah Rhodes,Electronics,2026-02-10,1790.63
+14,Noah Rhodes,Electronics,2026-02-19,803.0
+15,Noah Rhodes,Electronics,2026-02-27,2399.45
+16,Noah Rhodes,Electronics,2026-03-08,390.19
+17,Angie Henderson,Electronics,2026-01-05,377.28
+18,Angie Henderson,Electronics,2026-01-14,1568.76
+19,Angie Henderson,Electronics,2026-01-21,1864.87
+20,Angie Henderson,Electronics,2026-02-01,443.34
+21,Angie Henderson,Electronics,2026-02-11,335.18
+22,Angie Henderson,Electronics,2026-02-20,2099.1
+23,Angie Henderson,Electronics,2026-03-03,2399.45
+24,Angie Henderson,Electronics,2026-03-12,1506.78
+25,Daniel Wagner,Electronics,2026-01-05,257.69
+26,Daniel Wagner,Electronics,2026-01-13,1966.71
+27,Daniel Wagner,Electronics,2026-01-20,2160.0
+28,Daniel Wagner,Electronics,2026-01-27,1043.3
+29,Daniel Wagner,Electronics,2026-02-06,1643.86
+30,Daniel Wagner,Electronics,2026-02-15,532.24
+31,Daniel Wagner,Electronics,2026-02-24,642.34
+32,Daniel Wagner,Electronics,2026-03-05,1799.28
+33,Cristian Santos,Home & Garden,2026-01-05,1581.46
+34,Cristian Santos,Home & Garden,2026-01-13,1405.23
+35,Cristian Santos,Home & Garden,2026-01-21,534.0
+36,Cristian Santos,Home & Garden,2026-01-31,784.38
+37,Cristian Santos,Home & Garden,2026-02-11,666.1
+38,Cristian Santos,Home & Garden,2026-02-20,2130.7
+39,Cristian Santos,Home & Garden,2026-02-27,688.26
+40,Cristian Santos,Home & Garden,2026-03-06,2041.86
+41,Connie Lawrence,Home & Garden,2026-01-05,779.19
+42,Connie Lawrence,Home & Garden,2026-01-13,2295.87
+43,Connie Lawrence,Home & Garden,2026-01-24,2209.46
+44,Connie Lawrence,Home & Garden,2026-02-02,649.67
+45,Connie Lawrence,Home & Garden,2026-02-12,1079.73
+46,Connie Lawrence,Home & Garden,2026-02-22,485.75
+47,Connie Lawrence,Home & Garden,2026-03-02,729.57
+48,Connie Lawrence,Home & Garden,2026-03-13,1416.6
+49,Abigail Shaffer,Home & Garden,2026-01-05,1156.82
+50,Abigail Shaffer,Home & Garden,2026-01-16,1088.59
+51,Abigail Shaffer,Home & Garden,2026-01-24,2493.72
+52,Abigail Shaffer,Home & Garden,2026-02-01,1347.39
+53,Abigail Shaffer,Home & Garden,2026-02-08,1926.09
+54,Abigail Shaffer,Home & Garden,2026-02-15,509.18
+55,Abigail Shaffer,Home & Garden,2026-02-23,2011.39
+56,Abigail Shaffer,Home & Garden,2026-03-05,1551.56
+57,Gina Moore,Home & Garden,2026-01-05,1046.81
+58,Gina Moore,Home & Garden,2026-01-15,1393.42
+59,Gina Moore,Home & Garden,2026-01-26,2172.83
+60,Gina Moore,Home & Garden,2026-02-02,1748.67
+61,Gina Moore,Home & Garden,2026-02-09,1752.02
+62,Gina Moore,Home & Garden,2026-02-20,1914.56
+63,Gina Moore,Home & Garden,2026-03-01,412.15
+64,Gina Moore,Home & Garden,2026-03-11,521.67
+65,Gabrielle Davis,Apparel,2026-01-05,2391.47
+66,Gabrielle Davis,Apparel,2026-01-14,2433.94
+67,Gabrielle Davis,Apparel,2026-01-22,1343.05
+68,Gabrielle Davis,Apparel,2026-01-29,2195.72
+69,Gabrielle Davis,Apparel,2026-02-07,2127.92
+70,Gabrielle Davis,Apparel,2026-02-18,1581.08
+71,Gabrielle Davis,Apparel,2026-02-26,1028.7
+72,Gabrielle Davis,Apparel,2026-03-06,1417.54
+73,Ryan Munoz,Apparel,2026-01-05,2308.46
+74,Ryan Munoz,Apparel,2026-01-16,911.77
+75,Ryan Munoz,Apparel,2026-01-23,412.89
+76,Ryan Munoz,Apparel,2026-02-01,2215.0
+77,Ryan Munoz,Apparel,2026-02-10,712.71
+78,Ryan Munoz,Apparel,2026-02-18,2213.32
+79,Ryan Munoz,Apparel,2026-02-25,351.29
+80,Ryan Munoz,Apparel,2026-03-07,2067.65
+81,Monica Herrera,Apparel,2026-01-05,1949.71
+82,Monica Herrera,Apparel,2026-01-13,1700.41
+83,Monica Herrera,Apparel,2026-01-24,538.05
+84,Monica Herrera,Apparel,2026-02-04,2200.22
+85,Monica Herrera,Apparel,2026-02-14,2416.25
+86,Monica Herrera,Apparel,2026-02-25,1924.87
+87,Monica Herrera,Apparel,2026-03-05,1825.43
+88,Monica Herrera,Apparel,2026-03-15,2488.6
+89,Jamie Arnold,Apparel,2026-01-05,1179.54
+90,Jamie Arnold,Apparel,2026-01-16,1210.99
+91,Jamie Arnold,Apparel,2026-01-24,678.04
+92,Jamie Arnold,Apparel,2026-02-02,199.43
+93,Jamie Arnold,Apparel,2026-02-13,690.77
+94,Jamie Arnold,Apparel,2026-02-21,166.9
+95,Jamie Arnold,Apparel,2026-02-28,688.01
+96,Jamie Arnold,Apparel,2026-03-07,2170.14
