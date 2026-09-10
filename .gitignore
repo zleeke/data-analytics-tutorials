@@ -7,7 +7,7 @@
 # --- Within series/, ignore planning notes but keep code, data, workbooks ---
 series/**/README.md
 series/**/script.md
-series/**/transcript.txt
+series/**/*transcript*
 series/**/thumbnail_prompt.md
 series/**/linkedin_post.md
 
